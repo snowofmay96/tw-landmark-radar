@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台灣地標與軌道建設情報雷達｜每日 08:00 自動更新</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>body{font-family:'Noto Sans TC',-apple-system,sans-serif;background:#F8FAFC;color:#0F172A;}</style>
+</head>
+<body class="min-h-screen antialiased">
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+      <div>
+        <div class="flex flex-wrap items-center gap-2">
+          <h1 class="text-lg sm:text-xl font-bold tracking-tight">台灣地標與軌道建設情報雷達</h1>
+          <span id="dataModeBadge" class="inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">載入中…</span>
+        </div>
+        <div class="text-xs text-slate-500 mt-1 flex flex-wrap gap-x-3 gap-y-1">
+          <span>台北時間：<strong id="taipeiClock" class="text-slate-700">--</strong></span>
+          <span>最後更新：<strong id="lastUpdatedText" class="text-slate-700">--</strong></span>
+          <span>距離下次 08:00 更新：<strong id="countdownText" class="text-indigo-600">--</strong></span>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="btnRefresh" class="px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-300 bg-white hover:bg-slate-50">重新讀取資料</button>
+        <button id="btnLiveRss" class="px-3 py-1.5 text-xs font-medium rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-700">即時補抓新聞</button>
+        <button id="btnExportMd" class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-900 hover:bg-slate-800 text-white">匯出開寫清單 (.md)</button>
+        <button id="btnOpenSettings" class="px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-300 bg-white hover:bg-slate-50">設定與協作</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <button data-kpi="all" class="kpi-card text-left bg-white p-4 rounded-xl border border-slate-200 hover:border-slate-400 shadow-sm">
+        <div class="text-xs text-slate-500">監測情報總數</div>
+        <div class="mt-1 flex items-baseline gap-2"><span id="kpiTotal" class="text-2xl font-bold">0</span><span id="kpiLiveSub" class="text-xs text-emerald-600"></span></div>
+      </button>
+      <button data-kpi="gradeS" class="kpi-card text-left bg-white p-4 rounded-xl border border-slate-200 hover:border-rose-300 shadow-sm">
+        <div class="text-xs text-slate-500">S 級必寫重點</div>
+        <div class="mt-1 flex items-baseline gap-2"><span id="kpiGradeS" class="text-2xl font-bold text-rose-600">0</span><span class="text-xs text-slate-400">高流量／模擬圖</span></div>
+      </button>
+      <button data-kpi="hotel" class="kpi-card text-left bg-white p-4 rounded-xl border border-slate-200 hover:border-amber-300 shadow-sm">
+        <div class="text-xs text-slate-500">國際飯店 Pipeline</div>
+        <div class="mt-1 flex items-baseline gap-2"><span id="kpiHotel" class="text-2xl font-bold text-amber-600">0</span><span class="text-xs text-slate-400">集團官網專案</span></div>
+      </button>
+      <button data-kpi="planned" class="kpi-card text-left bg-white p-4 rounded-xl border border-slate-200 hover:border-indigo-300 shadow-sm">
+        <div class="text-xs text-slate-500">已排定開寫清單</div>
+        <div class="mt-1 flex items-baseline gap-2"><span id="kpiPlanned" class="text-2xl font-bold text-indigo-600">0</span><span class="text-xs text-indigo-500">點擊快篩</span></div>
+      </button>
+    </section>
+
+    <section class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm space-y-3">
+      <div id="categoryTabs" class="flex flex-wrap gap-2"></div>
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-2 border-t border-slate-100">
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="filterGrade" class="text-xs border border-slate-300 rounded-lg px-2.5 py-1.5 bg-white">
+            <option value="ALL">全部評級</option><option value="S">S 級必寫</option><option value="A">A 級推薦</option><option value="B">B 級觀察</option>
+          </select>
+          <select id="filterRegion" class="text-xs border border-slate-300 rounded-lg px-2.5 py-1.5 bg-white">
+            <option value="ALL">全台地區</option><option value="雙北">雙北</option><option value="桃園">桃園</option><option value="台中">台中</option><option value="台南">台南</option><option value="高雄">高雄</option><option value="全台">全台跨區</option>
+          </select>
+          <label class="inline-flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-lg border border-slate-200 cursor-pointer"><input id="togglePlannedOnly" type="checkbox" />僅看排定開寫</label>
+          <label class="inline-flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-lg border border-slate-200 cursor-pointer"><input id="toggleLiveOnly" type="checkbox" />僅看自動抓取新訊</label>
+        </div>
+        <input id="searchInput" type="text" placeholder="搜尋關鍵字（故宮、凱悅、LaLaport…）" class="w-full md:w-72 text-xs px-3 py-1.5 border border-slate-300 rounded-lg" />
+      </div>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <section class="lg:col-span-8 space-y-4">
+        <div class="flex items-center justify-between text-xs text-slate-500 px-1">
+          <span>顯示 <strong id="visibleCount" class="text-slate-900">0</strong> 筆情報（點擊按鈕直達確切來源頁）</span>
+          <button id="btnResetFilters" class="text-indigo-600 hover:underline hidden">清除篩選</button>
+        </div>
+        <div id="intelList" class="space-y-4"></div>
+      </section>
+      <aside class="lg:col-span-4 space-y-5">
+        <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="px-4 py-3 border-b border-slate-100 bg-slate-50 flex items-center justify-between">
+            <h2 class="text-sm font-bold">國際飯店 Pipeline 追蹤表</h2>
+            <span class="text-[11px] text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">官網深連結</span>
+          </div>
+          <div id="hotelPipelineList" class="divide-y divide-slate-100"></div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="px-4 py-3 border-b border-slate-100 bg-slate-50 flex items-center justify-between">
+            <h2 class="text-sm font-bold">一鍵巡檢官方傳送門</h2><span class="text-[11px] text-slate-500">免經首頁直達</span>
+          </div>
+          <div id="portalList" class="p-3 space-y-3"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div id="outlineModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200">
+      <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
+        <div><span class="text-[11px] font-semibold text-indigo-600">SEO 寫作大綱生成器</span><h3 id="outlineModalTitle" class="text-base font-bold mt-0.5"></h3></div>
+        <button id="closeOutlineModal" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100">✕</button>
+      </div>
+      <div id="outlineModalBody" class="p-5 overflow-y-auto space-y-4 text-sm text-slate-700"></div>
+      <div class="px-5 py-3.5 border-t border-slate-200 bg-slate-50 rounded-b-2xl flex justify-end">
+        <button id="btnCopyOutlineMd" class="px-4 py-2 text-xs font-semibold rounded-lg bg-slate-900 hover:bg-slate-800 text-white">一鍵複製完整 Markdown 大綱</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="settingsModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full flex flex-col shadow-2xl border border-slate-200">
+      <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
+        <h3 class="text-base font-bold">資料源設定與編輯協作</h3>
+        <button id="closeSettingsModal" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100">✕</button>
+      </div>
+      <div class="p-5 space-y-4 text-xs text-slate-600">
+        <div><label class="block font-semibold text-slate-800 mb-1">編輯署名（匯出 .md 自動帶入）</label><input id="inputEditorName" type="text" placeholder="例如：編輯部" class="w-full px-3 py-2 border border-slate-300 rounded-lg" /></div>
+        <div><label class="block font-semibold text-slate-800 mb-1">自訂資料源 JSON 網址（留空預設讀 ./data.json）</label><input id="inputDataUrl" type="url" placeholder="./data.json" class="w-full px-3 py-2 border border-slate-300 rounded-lg" /></div>
+        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+          <div class="font-semibold text-slate-800">多人認領進度分享（免帳號快速同步）</div>
+          <div class="flex flex-wrap gap-2">
+            <button id="btnCopyStateJson" class="px-3 py-1.5 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 font-medium">複製我的進度代碼</button>
+            <button id="btnImportStateJson" class="px-3 py-1.5 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-medium">貼上同事進度代碼</button>
+          </div>
+        </div>
+      </div>
+      <div class="px-5 py-3.5 border-t border-slate-200 bg-slate-50 rounded-b-2xl flex justify-between">
+        <button id="btnRestoreDefault" class="text-xs text-slate-500 underline">還原預設</button>
+        <button id="btnSaveSettings" class="px-4 py-2 text-xs font-semibold rounded-lg bg-slate-900 text-white">儲存並套用</button>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white text-xs px-4 py-2.5 rounded-xl shadow-lg"></div>
+
+  <script>
+    const FALLBACK_DATA = {   "updatedAt": "2026-11-27T08:00:00+08:00",   "updateSource": "內建基準快照（啟用 GitHub Actions 後每日 08:00 自動抓取最新新聞）",   "items": [     {       "id": "base-y28-palace", "grade": "S", "category": "軌道交通", "region": "雙北", "date": "2026-11-27",       "milestone": "北環段施工中・故宮大廳升級", "hasRenders": true, "isLive": false,       "title": "台北捷運環狀線北環段 Y28「故宮站」設計亮點與新故宮入口大廳",       "summary": "Y28 故宮站設於士林至善路二段地下，以「走入山水」為主題並規劃地下連通道銜接國立故宮博物院，同步串連淡水信義線士林站與文湖線劍南路站。",       "seoTitle": "台北捷運「故宮站」搶先看！地下連通道直達新大廳，串連環狀線北環段與士林站",       "renderNote": "官方 3D 模擬示意圖（北捷局／故宮）",       "sourceName": "臺北市捷運工程局最新消息", "sourceLabel": "直達：北市捷運局新聞公告列表",       "sourceUrl": "https://www.dorts.gov.taipei/News.aspx?n=41977EB83537C82B&sms=72544237BBE4C5F6",       "secondaryLabel": "參考：相關媒體專題整理",       "secondaryUrl": "https://www.bella.tw/articles/design&gadget/61233/taipei-new-mrt-national-palace-museum-station",       "highlights": ["Y28 故宮站站體位置與「走入山水」空間美學亮點", "環狀線北環段 14.93 公里、12 座地下車站路網效益", "串連淡水信義線（士林）、文湖線（劍南路）與中和新蘆線轉乘方式", "新故宮計畫挑高自然採光入口大廳與地下無障礙連通道規劃"],       "faqs": [         {"q": "目前前往台北故宮最方便的捷運轉乘方式是什麼？", "a": "目前可搭淡水信義線至士林站或劍潭站轉乘紅30、255、304 等公車；未來 Y28 故宮站完工後可走地下連通道直達。"},         {"q": "捷運故宮站規劃幾個出入口與月台形式？", "a": "規劃為地下二層島式月台設計，並設置 3 座出入口銜接至善路二段與博物館園區。"},         {"q": "北環段完工後還能轉乘哪些台北捷運路線？", "a": "可於 Y26 士林站轉乘淡水信義線、Y29 劍南路站轉乘文湖線、Y21 徐匯中學站轉乘中和新蘆線。"}       ]     },     {       "id": "base-kaohsiung-chengqing", "grade": "S", "category": "國際飯店 Pipeline", "region": "高雄", "date": "2026-11-26",       "milestone": "預計 2032 年完工・全台首座凱悅嘉寓", "hasRenders": true, "isLive": false,       "title": "高雄「澄清湖體育健康樂活園區」公辦都更串連捷運黃線與凱悅嘉寓酒店",       "summary": "位於鳥松區澄清湖棒球場旁，規劃興建 6 棟運動、商場、飯店與樂齡健康複合式建築，串連高捷黃線 Y4 長庚醫院站；Hyatt 官網開發清單已列出高雄澄清湖凱悅嘉寓酒店（Hyatt House）。",       "seoTitle": "高雄新地標「澄清湖體育園區」登場！全台首座凱悅嘉寓酒店進駐，串連捷運黃線 Y4 站",       "renderNote": "市府都更模擬圖＋Hyatt 官網 Pipeline",       "sourceName": "Hyatt 全球開發中飯店清單", "sourceLabel": "直達：Hyatt 官方開發專案 Pipeline",       "sourceUrl": "https://www.hyatt.com/development/explore-hotels",       "secondaryLabel": "直達：高雄市政府市政新聞",       "secondaryUrl": "https://www.kcg.gov.tw/cp.aspx?n=394371D8E3573A8B",       "highlights": ["全台首件以運動休閒與樂齡健康為核心的公辦都更案規模", "「高雄曼哈頓・大中央公園」願景與澄清湖棒球場升級串聯", "高捷黃線 Y4 長庚醫院站立體連通與鄰近 LaLaport 高雄區域效應", "Hyatt 官網曝光全台首座「凱悅嘉寓酒店（Hyatt House）」進駐細節"],       "faqs": [         {"q": "澄清湖體育園區確切地點在哪裡？", "a": "位於高雄市鳥松區大埤路與長庚路口、鄰近澄清湖棒球場與高雄長庚紀念醫院。"},         {"q": "未來可以搭高雄捷運直達澄清湖體育園區嗎？", "a": "園區規劃立體連通設施銜接高捷黃線 Y4 長庚醫院站，實際通車時程依高市捷運局公告為準。"},         {"q": "凱悅嘉寓酒店（Hyatt House）和一般凱悅飯店有何不同？", "a": "Hyatt House 主打長住型公寓式酒店，客房多配有簡易廚房與起居空間，適合家庭與商務長住。"}       ]     },     {       "id": "base-taoyuan-a14", "grade": "S", "category": "軌道交通", "region": "桃園", "date": "2026-11-25",       "milestone": "預計 2027 年底隨第三航廈同步啟用", "hasRenders": true, "isLive": false,       "title": "桃園機場捷運 A14「第三航廈站」地下三層共構站體與桃捷綠線轉乘規劃",       "summary": "A14 第三航廈站採航廈與車站共構設計，室內天花板延續波浪起伏山巒意象，通車後將串連 A12、A13 站形成三航廈完整路網，並透過 A11／G15b 坑口站銜接桃園捷運綠線。",       "seoTitle": "桃園機場捷運「第三航廈站」2027 底通車！地下三層共構設計曝光，串連一二航廈與桃捷綠線",       "renderNote": "交通部鐵道局官方 3D 站體模擬圖",       "sourceName": "交通部鐵道局新聞與計畫專區", "sourceLabel": "直達：交通部鐵道局新聞與 RSS 專區",       "sourceUrl": "https://www.rb.gov.tw/zh-TW/main/rss_service/",       "secondaryLabel": "參考：相關媒體專題整理",       "secondaryUrl": "https://www.bella.tw/articles/design&gadget/61213/taoyuan-airport-mrt-terminal-3-station",       "highlights": ["A14 第三航廈站地下三層共構規模與波浪天花板空間語彙", "串連 A12 第一航廈、A13 第二航廈的機場無縫接駁優勢", "配合桃園國際機場第三航廈預計 2027 年底同步啟用進度", "透過坑口站（A11／G15b）轉乘桃園捷運綠線直達桃園市區"],       "faqs": [         {"q": "A14 第三航廈站預計什麼時候通車？", "a": "規劃配合桃園機場第三航廈於 2027 年底同步啟用，確切日期依交通部及桃捷公司公告為準。"},         {"q": "桃園捷運綠線可以直接搭到第三航廈嗎？", "a": "兩線為不同系統，未來旅客可於桃捷綠線 G15b 坑口站步行轉乘機捷 A11 坑口站前往第三航廈。"},         {"q": "航廈之間搭機場捷運移動需要購票嗎？", "a": "機捷依區間計費，支援單程票與悠遊卡、一卡通等電子票證，航廈間接駁優惠以官方最新公告為主。"}       ]     },     {       "id": "base-kaohsiung-purple", "grade": "A", "category": "軌道交通", "region": "高雄", "date": "2026-11-24",       "milestone": "可行性研究再送中央審查中", "hasRenders": true, "isLive": false,       "title": "高雄捷運「紫線」36 公里 23 站路線曝光！串連高鐵左營、義大與延伸佛光山",       "summary": "高市府再提送捷運紫線可行性研究報告至交通部審查，第一期規劃 P01 大港至 P23 樹德科大共 23 站，於 P07 銜接左營三鐵共構、P17 轉乘紅線青埔站，第二期規劃南延至佛光山並串連旗山美濃。",       "seoTitle": "高雄捷運「紫線」23 座規劃車站一次看！銜接高鐵左營三鐵共構，第二期延伸佛光山",       "renderNote": "路線示意圖（高市捷運局／民代圖卡）",       "sourceName": "高雄市捷運工程局官網", "sourceLabel": "直達：高雄市捷運工程局計畫專區",       "sourceUrl": "https://mtbu.kcg.gov.tw/",       "secondaryLabel": "參考：相關媒體專題整理",       "secondaryUrl": "https://www.bella.tw/articles/design&gadget/61214/kaohsiung-new-metro-purple-line-stations",       "highlights": ["全長 36 公里、橫跨三民／左營／楠梓／橋頭／燕巢／大樹 6 區送審進度", "第一期 P01–P23 共 23 座暫定站點與大學／科學園區生活圈", "P07 左營高鐵三鐵共構與 P17 青埔站轉乘紅線關鍵節點", "第二期延伸至 P28 佛光山並銜接旗山美濃線的東高雄藍圖"],       "faqs": [         {"q": "高雄捷運紫線已經確定動工時間了嗎？", "a": "目前仍處於可行性研究送交交通部審查階段，後續尚需綜合規劃核定與發包，尚未有正式動工時程。"},         {"q": "紫線可以轉乘高鐵與高雄捷運紅線嗎？", "a": "規劃於 P07 左營高鐵站銜接高鐵、台鐵及高捷紅線 R16，並於 P17 青埔站轉乘紅線 R22。"},         {"q": "紫線會直接開到佛光山、旗山跟美濃嗎？", "a": "第一期優先建置至 P23 樹德科大站，第二期延伸至 P28 佛光山，旗山與美濃則透過後續路線串聯。"}       ]     },     {       "id": "base-lalaport-kaohsiung", "grade": "S", "category": "新百貨商場", "region": "高雄", "date": "2026-11-23",       "milestone": "預計 2027 年春季開幕", "hasRenders": true, "isLive": false,       "title": "全台最大「LaLaport 高雄」進度追蹤：約 270 家品牌進駐、緊鄰捷運鳳山西站",       "summary": "三井不動產於高雄鳳山衛武營旁打造的區域型大型購物中心，規劃導入約 270 個日系、餐飲與親子娛樂品牌，串連橘線鳳山西站與未來黃線，將改寫東高雄消費版圖。",       "seoTitle": "全台最大「LaLaport 高雄」開幕倒數！270 品牌亮點、交通攻略與捷運鳳山西站動線",       "renderNote": "商場外觀模擬圖＋開業情報追蹤",       "sourceName": "購物中心情報站", "sourceLabel": "直達：購物中心情報站最新開業追蹤",       "sourceUrl": "https://sc2100.com/",       "secondaryLabel": "直達：Google News LaLaport 高雄報導",       "secondaryUrl": "https://news.google.com/search?q=LaLaport+%E9%AB%98%E9%9B%84&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",       "highlights": ["三井不動產南台灣首座大型 LaLaport 商場規模與設計特色", "約 270 家國內外品牌、餐飲與大型娛樂空間配置亮點", "緊鄰衛武營國家藝術文化中心與捷運橘線鳳山西站步行優勢", "串連澄清湖園區與鳳山中城計畫的東高雄一日遊動線"],       "faqs": [         {"q": "LaLaport 高雄距離哪一個捷運站最近？", "a": "緊鄰高雄捷運橘線 O11 鳳山西站（高雄市議會），未來也將受惠於捷運黃線轉乘路網。"},         {"q": "LaLaport 高雄的規模跟台中、南港店相比如何？", "a": "主打結合藝文公園綠意的區域型一站式購物與親子體驗中心，品牌數規劃約 270 家。"},         {"q": "確切開幕日與完整櫃位名單公布了嗎？", "a": "實際開幕日與品牌清單請以台灣三井不動產官方正式新聞稿公告為準。"}       ]     },     {       "id": "base-taoyuan-green", "grade": "S", "category": "軌道交通", "region": "桃園", "date": "2026-11-22",       "milestone": "北段 7 站優先通車試運轉階段", "hasRenders": true, "isLive": false,       "title": "桃園捷運「綠線」北段 7 站試運轉進度：串連藝文特區與機捷坑口站",       "summary": "桃園第一條自辦捷運路線進入北段高架與部分地下段關鍵測試期，預計優先串連坑口站（轉乘機捷）至藝文特區核心生活圈，大幅縮短南崁與桃園市區往返機場時間。",       "seoTitle": "桃園捷運「綠線」試運轉倒數！優先通車 7 站站名曝光，直達藝文特區、轉乘機捷",       "renderNote": "桃捷局列車實拍與官方路線圖",       "sourceName": "桃園市政府捷運工程局", "sourceLabel": "直達：桃園市捷運工程局進度專頁",       "sourceUrl": "https://dorts.tycg.gov.tw/",       "secondaryLabel": "直達：Google News 桃園捷運綠線報導",       "secondaryUrl": "https://news.google.com/search?q=%E6%A1%83%E5%9C%92%E6%8D%B7%E9%81%8B%E7%B6%A0%E7%B7%9A+%E8%A9%A6%E9%81%8B%E8%BD%89&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",       "highlights": ["桃園捷運綠線北段優先通車 7 座車站位置與核定站名", "無人駕駛列車測試進度與車站設計亮點", "藝文特區生活圈（總圖、展演中心、未來商場）交通升級", "G15b 坑口站銜接機場捷運 A11 站的跨線轉乘規劃"],       "faqs": [         {"q": "桃園捷運綠線第一階段優先通車路段包含哪些區域？", "a": "北段優先通車涵蓋蘆竹坑口至桃園藝文特區一帶，串連南崁生活圈與桃園市區。"},         {"q": "桃園捷運綠線如何轉乘桃園機場捷運？", "a": "可於綠線坑口站銜接機場捷運 A11 坑口站，快速往返桃園國際機場。"},         {"q": "桃園捷運綠線全線何時完工？", "a": "採分段通車策略，北段優先營運後再陸續延伸至桃園火車站與八德區，確切時程依桃捷局公告為主。"}       ]     },     {       "id": "base-taipei-urban-design", "grade": "A", "category": "公辦都更與地標", "region": "雙北", "date": "2026-11-21",       "milestone": "都審與公辦都更指標案持續釋出", "hasRenders": true, "isLive": false,       "title": "台北指標摩天高樓與公辦都更案巡檢：國際建築團隊操刀新地標",       "summary": "雙北核心區老舊商辦與公有地陸續透過都審與國家住都中心公辦都更重塑天際線，多座導入國際建築事務所操刀的複合雙塔與高端長住飯店成熱門話題。",       "seoTitle": "台北新天際線來了！盤點雙北重量級公辦都更與國際大師操刀摩天新地標",       "renderNote": "都審公開簡報與招商說明會 3D 模擬圖",       "sourceName": "臺北市都發局都市設計專區", "sourceLabel": "直達：北市都發局都市設計審議專區",       "sourceUrl": "https://udd.gov.taipei/primary-services/urban-design",       "secondaryLabel": "直達：國家住都中心公辦都更招商公告",       "secondaryUrl": "https://www.hurc.org.tw/hurc/renewalAnnouncement",       "highlights": ["大安、松山、信義與南港核心區大型商辦改建與高度突破", "國際知名建築師事務所操刀的外觀立面與開放廣場設計", "國家住都中心公辦都更結合社宅、商場與公益空間趨勢", "從都審會議紀錄搶先挖出尚未見報的 3D 設計圖技巧"],       "faqs": [         {"q": "要從哪裡查到台北新大樓的第一手設計圖？", "a": "可透過臺北市都發局「都市設計審議」公開查詢系統，以及國家住都中心招商公告簡報查閱。"},         {"q": "公辦都更案通常要多久才會完工？", "a": "從評選最優申請人、簽約、都審、建照核發到完工，一般需時 5 至 8 年不等。"},         {"q": "大型改建案通常會引進商場或飯店嗎？", "a": "位於捷運站周邊的大基地開發案，常採「低樓層商場＋高樓層商辦或國際品牌酒店」複合規劃。"}       ]     },     {       "id": "base-taichung-blue", "grade": "A", "category": "軌道交通", "region": "台中", "date": "2026-11-20",       "milestone": "細部設計與先期工程推進階段", "hasRenders": true, "isLive": false,       "title": "台中捷運「藍線」台灣大道黃金軸線進度：串連台中港、市政府與火車站",       "summary": "台中捷運藍線全長 24.78 公里、設 20 座車站，沿台灣大道貫穿海線與市中心，於市政府站與綠線形成「十字軸線」路網，帶動沿線百貨、飯店與聯開商機。",       "seoTitle": "台中捷運「藍線」最新進度懶人包！20 座車站串連海線、新光大遠百與台中火車站",       "renderNote": "中捷局官方路線與聯開規劃圖",       "sourceName": "臺中市捷運工程局", "sourceLabel": "直達：臺中市捷運工程局官方專區",       "sourceUrl": "https://tcrt.taichung.gov.tw/",       "secondaryLabel": "直達：Google News 台中捷運藍線報導",       "secondaryUrl": "https://news.google.com/search?q=%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",       "highlights": ["全長 24.78 公里、橫跨沙鹿、西屯至東區的 20 座車站", "與捷運綠線於市政府站交會，成形台中軌道「十字路網」", "串連七期百貨聚落（新光三越、大遠百）與台中車站大平台", "沿線機廠與聯開基地帶動的新商辦與旅宿開發潛力"],       "faqs": [         {"q": "台中捷運藍線和綠線在哪一站轉乘？", "a": "兩條路線將於台灣大道與文心路口的「市政府站」交會轉乘。"},         {"q": "台中捷運藍線會經過台中高鐵站嗎？", "a": "藍線行經台灣大道至台中火車站，前往高鐵台中站可於市政府站轉乘捷運綠線直達。"},         {"q": "目前藍線的工程進展到哪個階段？", "a": "正依序推進土建、機電標發包與先期工程，詳細進度依臺中市捷運工程局公告為準。"}       ]     },     {       "id": "base-tainan-deep-green", "grade": "A", "category": "軌道交通", "region": "台南", "date": "2026-11-19",       "milestone": "深綠線可行性研究推進・藍線領跑", "hasRenders": true, "isLive": false,       "title": "台南重大交通新建設：捷運藍線、深綠線串連南科與高鐵沙崙、台 61 南延",       "summary": "台南捷運路網加速成形，除了首條跨座式單軌「第一期藍線」領先推進外，串連高鐵台南站與南科的「深綠線」也成科技廊帶焦點，搭配安平跨港大橋與台 61 南延升級交通。",       "seoTitle": "台南六大交通新建設一次看！捷運藍線、深綠線直達南科與高鐵，安平跨港大橋進度曝光",       "renderNote": "南市捷運處官方路網圖與單軌示意圖",       "sourceName": "臺南市捷運工程處", "sourceLabel": "直達：臺南市捷運工程處路網專區",       "sourceUrl": "https://traffic.tainan.gov.tw/rto",       "secondaryLabel": "直達：Google News 台南捷運最新消息",       "secondaryUrl": "https://news.google.com/search?q=%E5%8F%B0%E5%8D%97%E6%8D%B7%E9%81%8B+%E6%B7%B1%E7%B6%A0%E7%B7%9A+OR+%E8%97%8D%E7%B7%9A&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",       "highlights": ["台南首條跨座式單軌「捷運藍線」路線特色與最新進度", "捷運深綠線串連「高鐵台南沙崙站—南科」科技通勤黃金線", "台 61 線西濱快速公路南延至高雄與曾文溪大橋工程亮點", "安平跨港大橋完工後對安平觀光與漁光島動線的改變"],       "faqs": [         {"q": "台南捷運預計會最先蓋哪一條線？", "a": "進度最快的是「第一期藍線」，沿中華東路與中華路串連永康、東區與仁德生活圈。"},         {"q": "台南捷運深綠線主要服務哪些區域？", "a": "主要連結高鐵台南站（沙崙綠能科學城）與南部科學園區（南科）。"},         {"q": "台南捷運採用什麼系統形式？", "a": "優先路網規劃採用高架跨座式單軌系統，兼具景觀穿透性與配合古都道路寬度優勢。"}       ]     }   ],   "hotelPipelines": [     {"brand": "Hyatt 凱悅集團", "name": "高雄澄清湖凱悅嘉寓酒店（Hyatt House）", "city": "高雄", "status": "Pipeline 新增", "note": "全台首座 Hyatt House，串連澄清湖園區與捷運黃線", "url": "https://www.hyatt.com/development/explore-hotels", "urlLabel": "Hyatt 官網 Pipeline ↗"},     {"brand": "Hyatt 凱悅集團", "name": "台北柏悅 Park Hyatt / 台北安達仕 Andaz", "city": "台北", "status": "興建／籌備中", "note": "信義區 Taipei Sky Tower 雙奢華品牌指標案", "url": "https://www.hyatt.com/development/explore-hotels", "urlLabel": "Hyatt 官網 Pipeline ↗"},     {"brand": "Marriott 萬豪國際", "name": "台灣區即將開幕清單（Opening Soon）", "city": "全台", "status": "定期巡檢", "note": "監測艾美、JW 萬豪、傲途格精選等亞太區新案", "url": "https://www.marriott.com/marriott-brands/portfolio/openings", "urlLabel": "Marriott 新店清單 ↗"},     {"brand": "IHG 洲際酒店集團", "name": "大中華／台灣區新開幕專案（New Hotels）", "city": "全台", "status": "定期巡檢", "note": "追蹤洲際、金普頓、英迪格、voco 台灣新點", "url": "https://www.ihg.com/content/us/en/deals/hotel-offers/new-hotels", "urlLabel": "IHG 新店清單 ↗"},     {"brand": "Hilton 希爾頓集團", "name": "亞太新飯店開發列表與新聞室", "city": "全台", "status": "定期巡檢", "note": "追蹤華爾道夫、康萊德、希爾頓逸林及 Tapestry", "url": "https://www.hilton.com/en/new-hotels/", "urlLabel": "Hilton 新店清單 ↗"},     {"brand": "Accor 雅高集團", "name": "亞太區飯店開發簽約動態", "city": "全台", "status": "定期巡檢", "note": "追蹤費爾蒙、索菲特、鉑爾曼、諾富特與美居", "url": "https://group.accor.com/en/hotel-development", "urlLabel": "Accor 開發專頁 ↗"}   ],   "portals": [     {"group": "軌道交通", "name": "交通部鐵道局新聞與 RSS 專區", "url": "https://www.rb.gov.tw/zh-TW/main/rss_service/"},     {"group": "軌道交通", "name": "臺北市捷運工程局最新消息", "url": "https://www.dorts.gov.taipei/News.aspx?n=41977EB83537C82B&sms=72544237BBE4C5F6"},     {"group": "軌道交通", "name": "新北市捷運工程局工程進度", "url": "https://www.dorts.ntpc.gov.tw/"},     {"group": "軌道交通", "name": "桃園市捷運工程局官網", "url": "https://dorts.tycg.gov.tw/"},     {"group": "軌道交通", "name": "臺中市捷運工程局官網", "url": "https://tcrt.taichung.gov.tw/"},     {"group": "軌道交通", "name": "臺南市捷運工程處路網專區", "url": "https://traffic.tainan.gov.tw/rto"},     {"group": "軌道交通", "name": "高雄市捷運工程局官網", "url": "https://mtbu.kcg.gov.tw/"},     {"group": "都更與商場", "name": "國家住都中心公辦都更招商公告", "url": "https://www.hurc.org.tw/hurc/renewalAnnouncement"},     {"group": "都更與商場", "name": "北市都發局都市設計審議專區", "url": "https://udd.gov.taipei/primary-services/urban-design"},     {"group": "都更與商場", "name": "內政部都更入口網 RSS 訂閱", "url": "https://twur.nlma.gov.tw/zh/rss"},     {"group": "都更與商場", "name": "財政部促進民間參與公共建設網（BOT）", "url": "https://ppp.mof.gov.tw/"},     {"group": "都更與商場", "name": "購物中心情報站（全台百貨開業追蹤）", "url": "https://sc2100.com/"}   ] } ;
+    const CATS = ['全部情報', '軌道交通', '國際飯店 Pipeline', '新百貨商場', '公辦都更與地標'];
+    const K_ST = 'tw_landmark_radar_statuses_v1', K_CFG = 'tw_landmark_radar_settings_v1';
+    let radarData = structuredClone(FALLBACK_DATA), activeCat = '全部情報', curMd = '', lastAutoDate = '';
+    const $ = (id) => document.getElementById(id);
+    const esc = (s = '') => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    const getCfg = () => { try { return JSON.parse(localStorage.getItem(K_CFG) || '{}'); } catch { return {}; } };
+    let statuses = (() => { try { const v = JSON.parse(localStorage.getItem(K_ST) || 'null'); if (v && typeof v === 'object') return v; } catch {} return { 'base-y28-palace': 'planned', 'base-kaohsiung-chengqing': 'planned' }; })();
+    const saveStatuses = () => localStorage.setItem(K_ST, JSON.stringify(statuses));
+    const toast = (m) => { const e = $('toast'); e.textContent = m; e.classList.remove('hidden'); clearTimeout(window.__t); window.__t = setTimeout(() => e.classList.add('hidden'), 2600); };
+    const setBadge = (txt, cls) => { $('dataModeBadge').className = `inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-0.5 rounded-full border ${cls}`; $('dataModeBadge').textContent = txt; };
+
+    async function loadData(silent = false) {
+      const url = (getCfg().dataUrl || '').trim() || './data.json';
+      try {
+        const res = await fetch(`${url}${url.includes('?') ? '&' : '?'}t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(res.status);
+        const json = await res.json();
+        if (!Array.isArray(json?.items)) throw new Error('bad format');
+        radarData = json;
+        const n = radarData.items.filter((x) => x.isLive).length;
+        setBadge(n > 0 ? `已連線 08:00 自動更新（${n} 則新訊）` : '已連線 data.json', 'bg-emerald-50 text-emerald-700 border-emerald-200');
+        if (!silent) toast('已同步最新情報資料');
+      } catch {
+        radarData = structuredClone(FALLBACK_DATA);
+        setBadge('本機離線基準快照', 'bg-amber-50 text-amber-700 border-amber-200');
+        if (!silent) toast('目前使用內建基準快照（部署至 GitHub Pages 後會自動讀取 data.json）');
+      }
+      renderAll();
+    }
+
+    async function fetchLiveRss() {
+      const btn = $('btnLiveRss'); btn.disabled = true; btn.textContent = '抓取中…';
+      try {
+        const q = encodeURIComponent('("捷運" OR "公辦都更" OR "LaLaport" OR "凱悅" OR "萬豪" OR "第三航廈") ("開幕" OR "動工" OR "通車" OR "簽約" OR "進駐" OR "試運轉") when:4d');
+        const rss = `https://news.google.com/rss/search?q=${q}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant`;
+        const res = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rss)}`);
+        const d = await res.json();
+        if (d.status !== 'ok' || !Array.isArray(d.items)) throw new Error('err');
+        const seen = new Set(radarData.items.map((x) => x.title)); let added = 0;
+        for (const it of d.items.slice(0, 12)) {
+          const title = (it.title || '').replace(/\s*[-|｜–—]\s*[^-|｜–—]{2,20}$/, '').trim();
+          if (!title || seen.has(title)) continue;
+          const region = /高雄|左營|鳳山|鳥松/.test(title) ? '高雄' : /台南|臺南|南科/.test(title) ? '台南' : /台中|臺中/.test(title) ? '台中' : /桃園|中壢|第三航廈/.test(title) ? '桃園' : /台北|臺北|新北|雙北|士林|板橋/.test(title) ? '雙北' : '全台';
+          const category = /凱悅|萬豪|洲際|希爾頓|飯店|酒店/.test(title) ? '國際飯店 Pipeline' : /LaLaport|三井|百貨|商場|購物中心/.test(title) ? '新百貨商場' : /捷運|機捷|高鐵|台鐵|車站/.test(title) ? '軌道交通' : '公辦都更與地標';
+          radarData.items.unshift({
+            id: 'rss-' + Math.random().toString(36).slice(2, 10), grade: /開幕|通車|試運轉|3D|曝光|凱悅|萬豪|LaLaport/.test(title) ? 'S' : 'A',
+            category, region, date: (it.pubDate || '').slice(0, 10) || new Date().toISOString().slice(0, 10), milestone: '瀏覽器即時補抓', title, isLive: true,
+            summary: (it.description || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 110) || '由即時新聞補抓，點擊直達原文。',
+            seoTitle: `${region}最新進度！${title.slice(0, 32)}｜亮點與交通一次看`, hasRenders: /曝光|3D|模擬|開幕|外觀/.test(title),
+            renderNote: '即時新聞來源（點擊原文查圖）', sourceName: it.author || 'Google News', sourceUrl: it.link, sourceLabel: '直達：即時新聞原文報導',
+            highlights: [`事件重點：${title}`, `區域與交通串連：對${region}生活圈影響`, '時程與官方設計亮點整理', '搭配站內既有延伸閱讀強化內鏈'],
+            faqs: [{ q: `這則${region}${category}最新進度為何？`, a: '請點擊來源原文核對最新日期與公告。' }, { q: '周邊有哪些交通可轉乘？', a: '建議補充最近捷運、高鐵或公車資訊。' }, { q: '後續應追蹤哪個官方窗口？', a: '可參考右側官方傳送門直達對應主管機關。' }]
+          });
+          seen.add(title); added++;
+        }
+        setBadge(`已即時補抓 +${added} 則新訊`, 'bg-indigo-50 text-indigo-700 border-indigo-200');
+        toast(added > 0 ? `成功補抓 ${added} 則即時新聞` : '目前已是最新新聞');
+        renderAll();
+      } catch { toast('即時橋接限流或無法連線，已保留原有資料'); }
+      finally { btn.disabled = false; btn.textContent = '即時補抓新聞'; }
+    }
+
+    function tickClock() {
+      const now = new Date();
+      $('taipeiClock').textContent = new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).format(now);
+      const tMs = now.getTime() + 8 * 3600e3, td = new Date(tMs);
+      let next = Date.UTC(td.getUTCFullYear(), td.getUTCMonth(), td.getUTCDate(), 8, 0, 0);
+      if (tMs >= next) next = Date.UTC(td.getUTCFullYear(), td.getUTCMonth(), td.getUTCDate() + 1, 8, 0, 0);
+      const sec = Math.max(0, Math.floor((next - tMs) / 1000));
+      $('countdownText').textContent = [Math.floor(sec / 3600), Math.floor((sec % 3600) / 60), sec % 60].map((v) => String(v).padStart(2, '0')).join(':');
+      const key = `${td.getUTCFullYear()}-${td.getUTCMonth() + 1}-${td.getUTCDate()}`;
+      if (td.getUTCHours() === 8 && td.getUTCMinutes() === 2 && lastAutoDate !== key) { lastAutoDate = key; loadData(false); }
+    }
+
+    function filteredItems() {
+      const g = $('filterGrade').value, r = $('filterRegion').value, po = $('togglePlannedOnly').checked, lo = $('toggleLiveOnly').checked, kw = $('searchInput').value.trim().toLowerCase();
+      return (radarData.items || []).filter((x) => (activeCat === '全部情報' || x.category === activeCat) && (g === 'ALL' || x.grade === g) && (r === 'ALL' || x.region === r)
+        && (!po || statuses[x.id] === 'planned') && (!lo || x.isLive) && (!kw || `${x.title} ${x.summary} ${x.seoTitle} ${x.region} ${x.category} ${x.sourceName}`.toLowerCase().includes(kw)));
+    }
+
+    function renderAll() {
+      const items = radarData.items || [], live = items.filter((x) => x.isLive).length;
+      $('kpiTotal').textContent = items.length; $('kpiLiveSub').textContent = live ? `含 ${live} 則自動抓取` : '基準快照';
+      $('kpiGradeS').textContent = items.filter((x) => x.grade === 'S').length;
+      $('kpiHotel').textContent = (radarData.hotelPipelines || []).length;
+      $('kpiPlanned').textContent = items.filter((x) => statuses[x.id] === 'planned').length;
+      $('lastUpdatedText').textContent = (radarData.updatedAt || '--').replace('T', ' ').replace('+08:00', ' (UTC+8)');
+      $('categoryTabs').innerHTML = CATS.map((c) => {
+        const cnt = c === '全部情報' ? items.length : items.filter((x) => x.category === c).length;
+        return `<button data-cat="${esc(c)}" class="cat-tab px-3 py-1.5 rounded-lg text-xs font-medium ${c === activeCat ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">${esc(c)} ${cnt}</button>`;
+      }).join('');
+      document.querySelectorAll('.cat-tab').forEach((b) => b.onclick = () => { activeCat = b.dataset.cat; renderAll(); });
+
+      const list = filteredItems(); $('visibleCount').textContent = list.length;
+      $('btnResetFilters').classList.toggle('hidden', activeCat === '全部情報' && $('filterGrade').value === 'ALL' && $('filterRegion').value === 'ALL' && !$('togglePlannedOnly').checked && !$('toggleLiveOnly').checked && !$('searchInput').value.trim());
+      const gs = { S: 'bg-rose-50 text-rose-700 border-rose-200', A: 'bg-indigo-50 text-indigo-700 border-indigo-200', B: 'bg-slate-100 text-slate-600 border-slate-200' };
+      $('intelList').innerHTML = list.length ? list.map((it) => {
+        const st = statuses[it.id] || 'todo';
+        const sb = (v, l, cls) => `<button data-sid="${esc(it.id)}" data-sv="${v}" class="st-btn px-2.5 py-1 rounded-md text-[11px] font-medium ${st === v ? cls : 'text-slate-500 hover:bg-slate-100'}">${l}</button>`;
+        return `<article class="bg-white rounded-xl border ${st === 'planned' ? 'border-indigo-300 ring-1 ring-indigo-100' : 'border-slate-200'} p-4 sm:p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="px-2 py-0.5 text-[11px] font-bold rounded-md border ${gs[it.grade] || gs.B}">${esc(it.grade)} 級</span>
+              <span class="px-2 py-0.5 text-[11px] rounded-md bg-slate-100 text-slate-700">${esc(it.category)}</span>
+              <span class="px-2 py-0.5 text-[11px] rounded-md bg-sky-50 text-sky-700">${esc(it.region)}</span>
+              ${it.isLive ? '<span class="px-2 py-0.5 text-[11px] font-semibold rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200">NEW</span>' : ''}
+              <span class="text-[11px] text-slate-400">${esc(it.date)}</span>
+            </div>
+            <span class="text-[11px] font-medium text-amber-700 bg-amber-50 px-2 py-0.5 rounded-md">${esc(it.milestone || '')}</span>
+          </div>
+          <h3 class="text-base font-bold leading-snug">${esc(it.title)}</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">${esc(it.summary)}</p>
+          <div class="mt-3 flex flex-wrap items-center gap-2">
+            <a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-slate-700">${esc(it.sourceLabel || ('直達：' + it.sourceName))} ↗</a>
+            ${it.secondaryUrl ? `<a href="${esc(it.secondaryUrl)}" target="_blank" rel="noopener noreferrer" class="text-xs px-3 py-1.5 rounded-lg border border-slate-300 text-slate-700 hover:bg-slate-50">${esc(it.secondaryLabel || '參考來源')} ↗</a>` : ''}
+            ${it.hasRenders ? `<span class="text-[11px] text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-1 rounded-md">🖼 ${esc(it.renderNote || '具視覺圖資')}</span>` : ''}
+          </div>
+          <div class="mt-3 p-2.5 rounded-lg bg-slate-50 border border-slate-200/80 flex items-center justify-between gap-2">
+            <div class="min-w-0"><div class="text-[10px] font-semibold text-slate-400">SEO 建議標題</div><div class="text-xs font-medium truncate">${esc(it.seoTitle)}</div></div>
+            <button data-cp="${esc(it.seoTitle)}" class="cp-btn shrink-0 px-2.5 py-1 text-[11px] rounded-md border border-slate-300 bg-white hover:bg-slate-100">複製標題</button>
+          </div>
+          <div class="mt-3 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+            <div class="inline-flex bg-slate-100 p-0.5 rounded-lg border border-slate-200">${sb('todo','未處理','bg-white text-slate-800')}${sb('planned','排定開寫','bg-indigo-600 text-white')}${sb('done','已發稿','bg-emerald-600 text-white')}</div>
+            <button data-oid="${esc(it.id)}" class="ol-btn text-xs font-semibold text-indigo-600 hover:bg-indigo-50 px-2.5 py-1 rounded-lg">產生 SEO 寫作大綱 →</button>
+          </div>
+        </article>`;
+      }).join('') : '<div class="bg-white rounded-xl border border-slate-200 p-10 text-center text-sm text-slate-500">目前篩選條件下沒有符合的情報</div>';
+
+      document.querySelectorAll('.cp-btn').forEach((b) => b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.cp); toast('已複製 SEO 建議標題'); } catch { toast('複製失敗'); } });
+      document.querySelectorAll('.st-btn').forEach((b) => b.onclick = () => { statuses[b.dataset.sid] = b.dataset.sv; saveStatuses(); renderAll(); });
+      document.querySelectorAll('.ol-btn').forEach((b) => b.onclick = () => openOutline(b.dataset.oid));
+
+      $('hotelPipelineList').innerHTML = (radarData.hotelPipelines || []).map((h) => `<div class="p-3.5 hover:bg-slate-50">
+        <div class="flex justify-between text-[11px]"><span class="text-slate-500 font-semibold">${esc(h.brand)} · ${esc(h.city)}</span><span class="px-2 py-0.5 rounded-full text-[10px] font-semibold ${h.status.includes('新增') ? 'bg-rose-50 text-rose-700' : 'bg-slate-100 text-slate-600'}">${esc(h.status)}</span></div>
+        <div class="text-xs font-bold mt-1">${esc(h.name)}</div><p class="text-[11px] text-slate-500 mt-0.5">${esc(h.note)}</p>
+        <a href="${esc(h.url)}" target="_blank" rel="noopener noreferrer" class="inline-block mt-1 text-[11px] font-semibold text-indigo-600 hover:underline">${esc(h.urlLabel || '前往官網 ↗')}</a></div>`).join('');
+
+      const portals = radarData.portals || [], groups = [...new Set(portals.map((p) => p.group))];
+      $('portalList').innerHTML = groups.map((g) => `<div><div class="text-[11px] font-bold text-slate-400 px-1 mb-1">${esc(g)}</div>${portals.filter((p) => p.group === g).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" class="flex justify-between px-2.5 py-1.5 rounded-lg text-xs text-slate-700 hover:bg-slate-100"><span class="truncate">${esc(l.name)}</span><span class="text-slate-400 ml-2">↗</span></a>`).join('')}</div>`).join('');
+    }
+
+    function openOutline(id) {
+      const it = (radarData.items || []).find((x) => x.id === id); if (!it) return;
+      $('outlineModalTitle').textContent = it.title;
+      const hs = it.highlights || [], fs = it.faqs || [];
+      curMd = [`# ${it.seoTitle}`, '', `- **地區／分類**：${it.region}｜${it.category}（${it.grade} 級）`, `- **關鍵時程**：${it.milestone || ''}`, `- **主要來源**：[${it.sourceLabel || it.sourceName}](${it.sourceUrl})`, it.secondaryUrl ? `- **延伸來源**：[${it.secondaryLabel}](${it.secondaryUrl})` : '', '', '## 前言導讀', it.summary, '', '## 4 大亮點架構', ...hs.map((h, i) => `### 亮點 ${i + 1}：${h}\n（約 150–200 字）`), '', '## 常見問題 Q&A', ...fs.map((f, i) => `**Q${i + 1}：${f.q}**\nA：${f.a}`)].filter(Boolean).join('\n');
+      $('outlineModalBody').innerHTML = `<div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><div class="text-[11px] text-slate-400">建議 SEO 標題</div><div class="font-bold">${esc(it.seoTitle)}</div></div>
+        <div><h4 class="text-xs font-bold mb-1.5">4 大亮點架構</h4><ol class="list-decimal list-inside space-y-1 text-xs">${hs.map((h) => `<li>${esc(h)}</li>`).join('')}</ol></div>
+        <div><h4 class="text-xs font-bold mb-1.5">文末 FAQ</h4><div class="space-y-2">${fs.map((f, i) => `<div class="p-2.5 rounded-lg bg-slate-50 text-xs"><div class="font-semibold">Q${i + 1}：${esc(f.q)}</div><div class="text-slate-600 mt-0.5">A：${esc(f.a)}</div></div>`).join('')}</div></div>`;
+      $('outlineModal').classList.remove('hidden');
+    }
+
+    ['filterGrade', 'filterRegion', 'togglePlannedOnly', 'toggleLiveOnly'].forEach((id) => $(id).onchange = renderAll);
+    $('searchInput').oninput = renderAll; $('btnRefresh').onclick = () => loadData(false); $('btnLiveRss').onclick = fetchLiveRss;
+    $('btnResetFilters').onclick = () => { activeCat = '全部情報'; $('filterGrade').value = 'ALL'; $('filterRegion').value = 'ALL'; $('togglePlannedOnly').checked = false; $('toggleLiveOnly').checked = false; $('searchInput').value = ''; renderAll(); };
+    document.querySelectorAll('.kpi-card').forEach((c) => c.onclick = () => { $('filterGrade').value = c.dataset.kpi === 'gradeS' ? 'S' : 'ALL'; $('togglePlannedOnly').checked = c.dataset.kpi === 'planned'; activeCat = c.dataset.kpi === 'hotel' ? '國際飯店 Pipeline' : '全部情報'; renderAll(); });
+    $('closeOutlineModal').onclick = () => $('outlineModal').classList.add('hidden');
+    $('btnCopyOutlineMd').onclick = async () => { try { await navigator.clipboard.writeText(curMd); toast('已複製 Markdown 大綱'); } catch { toast('複製失敗'); } };
+    $('btnOpenSettings').onclick = () => { const c = getCfg(); $('inputEditorName').value = c.editorName || ''; $('inputDataUrl').value = c.dataUrl || ''; $('settingsModal').classList.remove('hidden'); };
+    $('closeSettingsModal').onclick = () => $('settingsModal').classList.add('hidden');
+    $('btnSaveSettings').onclick = () => { localStorage.setItem(K_CFG, JSON.stringify({ editorName: $('inputEditorName').value.trim(), dataUrl: $('inputDataUrl').value.trim() })); $('settingsModal').classList.add('hidden'); loadData(false); };
+    $('btnRestoreDefault').onclick = () => { localStorage.removeItem(K_CFG); $('inputEditorName').value = ''; $('inputDataUrl').value = ''; toast('已還原預設設定'); };
+    $('btnCopyStateJson').onclick = async () => { try { await navigator.clipboard.writeText(JSON.stringify(statuses)); toast('已複製進度代碼'); } catch { toast('複製失敗'); } };
+    $('btnImportStateJson').onclick = () => { const r = prompt('請貼上同事傳來的進度代碼 JSON：'); if (!r) return; try { const p = JSON.parse(r); if (p && typeof p === 'object') { statuses = { ...statuses, ...p }; saveStatuses(); renderAll(); toast('已合併同事進度'); } } catch { toast('代碼格式無效'); } };
+    $('btnExportMd').onclick = () => {
+      const pl = (radarData.items || []).filter((x) => statuses[x.id] === 'planned'), tgt = pl.length ? pl : filteredItems().slice(0, 10);
+      const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Taipei' }), ed = getCfg().editorName || '編輯部';
+      const md = [`# 台灣地標與軌道建設${pl.length ? '排定開寫清單' : '精選清單'}（${today}）`, `整理人：${ed}｜更新時間：${radarData.updatedAt || today}`, '', ...tgt.map((x, i) => `## ${i + 1}. [${x.grade}級][${x.region}・${x.category}] ${x.title}\n- 建議標題：${x.seoTitle}\n- 直達來源：${x.sourceUrl}\n`)].join('\n');
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([md], { type: 'text/markdown;charset=utf-8' })); a.download = `tw-landmark-list-${today}.md`; a.click(); toast(`已匯出 ${tgt.length} 則清單`);
+    };
+    tickClock(); setInterval(tickClock, 1000); renderAll(); loadData(true);
+  </script>
+</body>
+</html>

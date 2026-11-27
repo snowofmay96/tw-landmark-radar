@@ -1,0 +1,190 @@
+{
+  "updatedAt": "2026-11-27T08:00:00+08:00",
+  "updateSource": "內建基準快照（啟用 GitHub Actions 後每日 08:00 自動抓取最新新聞）",
+  "items": [
+    {
+      "id": "base-y28-palace", "grade": "S", "category": "軌道交通", "region": "雙北", "date": "2026-11-27",
+      "milestone": "北環段施工中・故宮大廳升級", "hasRenders": true, "isLive": false,
+      "title": "台北捷運環狀線北環段 Y28「故宮站」設計亮點與新故宮入口大廳",
+      "summary": "Y28 故宮站設於士林至善路二段地下，以「走入山水」為主題並規劃地下連通道銜接國立故宮博物院，同步串連淡水信義線士林站與文湖線劍南路站。",
+      "seoTitle": "台北捷運「故宮站」搶先看！地下連通道直達新大廳，串連環狀線北環段與士林站",
+      "renderNote": "官方 3D 模擬示意圖（北捷局／故宮）",
+      "sourceName": "臺北市捷運工程局最新消息", "sourceLabel": "直達：北市捷運局新聞公告列表",
+      "sourceUrl": "https://www.dorts.gov.taipei/News.aspx?n=41977EB83537C82B&sms=72544237BBE4C5F6",
+      "secondaryLabel": "參考：相關媒體專題整理",
+      "secondaryUrl": "https://www.bella.tw/articles/design&gadget/61233/taipei-new-mrt-national-palace-museum-station",
+      "highlights": ["Y28 故宮站站體位置與「走入山水」空間美學亮點", "環狀線北環段 14.93 公里、12 座地下車站路網效益", "串連淡水信義線（士林）、文湖線（劍南路）與中和新蘆線轉乘方式", "新故宮計畫挑高自然採光入口大廳與地下無障礙連通道規劃"],
+      "faqs": [
+        {"q": "目前前往台北故宮最方便的捷運轉乘方式是什麼？", "a": "目前可搭淡水信義線至士林站或劍潭站轉乘紅30、255、304 等公車；未來 Y28 故宮站完工後可走地下連通道直達。"},
+        {"q": "捷運故宮站規劃幾個出入口與月台形式？", "a": "規劃為地下二層島式月台設計，並設置 3 座出入口銜接至善路二段與博物館園區。"},
+        {"q": "北環段完工後還能轉乘哪些台北捷運路線？", "a": "可於 Y26 士林站轉乘淡水信義線、Y29 劍南路站轉乘文湖線、Y21 徐匯中學站轉乘中和新蘆線。"}
+      ]
+    },
+    {
+      "id": "base-kaohsiung-chengqing", "grade": "S", "category": "國際飯店 Pipeline", "region": "高雄", "date": "2026-11-26",
+      "milestone": "預計 2032 年完工・全台首座凱悅嘉寓", "hasRenders": true, "isLive": false,
+      "title": "高雄「澄清湖體育健康樂活園區」公辦都更串連捷運黃線與凱悅嘉寓酒店",
+      "summary": "位於鳥松區澄清湖棒球場旁，規劃興建 6 棟運動、商場、飯店與樂齡健康複合式建築，串連高捷黃線 Y4 長庚醫院站；Hyatt 官網開發清單已列出高雄澄清湖凱悅嘉寓酒店（Hyatt House）。",
+      "seoTitle": "高雄新地標「澄清湖體育園區」登場！全台首座凱悅嘉寓酒店進駐，串連捷運黃線 Y4 站",
+      "renderNote": "市府都更模擬圖＋Hyatt 官網 Pipeline",
+      "sourceName": "Hyatt 全球開發中飯店清單", "sourceLabel": "直達：Hyatt 官方開發專案 Pipeline",
+      "sourceUrl": "https://www.hyatt.com/development/explore-hotels",
+      "secondaryLabel": "直達：高雄市政府市政新聞",
+      "secondaryUrl": "https://www.kcg.gov.tw/cp.aspx?n=394371D8E3573A8B",
+      "highlights": ["全台首件以運動休閒與樂齡健康為核心的公辦都更案規模", "「高雄曼哈頓・大中央公園」願景與澄清湖棒球場升級串聯", "高捷黃線 Y4 長庚醫院站立體連通與鄰近 LaLaport 高雄區域效應", "Hyatt 官網曝光全台首座「凱悅嘉寓酒店（Hyatt House）」進駐細節"],
+      "faqs": [
+        {"q": "澄清湖體育園區確切地點在哪裡？", "a": "位於高雄市鳥松區大埤路與長庚路口、鄰近澄清湖棒球場與高雄長庚紀念醫院。"},
+        {"q": "未來可以搭高雄捷運直達澄清湖體育園區嗎？", "a": "園區規劃立體連通設施銜接高捷黃線 Y4 長庚醫院站，實際通車時程依高市捷運局公告為準。"},
+        {"q": "凱悅嘉寓酒店（Hyatt House）和一般凱悅飯店有何不同？", "a": "Hyatt House 主打長住型公寓式酒店，客房多配有簡易廚房與起居空間，適合家庭與商務長住。"}
+      ]
+    },
+    {
+      "id": "base-taoyuan-a14", "grade": "S", "category": "軌道交通", "region": "桃園", "date": "2026-11-25",
+      "milestone": "預計 2027 年底隨第三航廈同步啟用", "hasRenders": true, "isLive": false,
+      "title": "桃園機場捷運 A14「第三航廈站」地下三層共構站體與桃捷綠線轉乘規劃",
+      "summary": "A14 第三航廈站採航廈與車站共構設計，室內天花板延續波浪起伏山巒意象，通車後將串連 A12、A13 站形成三航廈完整路網，並透過 A11／G15b 坑口站銜接桃園捷運綠線。",
+      "seoTitle": "桃園機場捷運「第三航廈站」2027 底通車！地下三層共構設計曝光，串連一二航廈與桃捷綠線",
+      "renderNote": "交通部鐵道局官方 3D 站體模擬圖",
+      "sourceName": "交通部鐵道局新聞與計畫專區", "sourceLabel": "直達：交通部鐵道局新聞與 RSS 專區",
+      "sourceUrl": "https://www.rb.gov.tw/zh-TW/main/rss_service/",
+      "secondaryLabel": "參考：相關媒體專題整理",
+      "secondaryUrl": "https://www.bella.tw/articles/design&gadget/61213/taoyuan-airport-mrt-terminal-3-station",
+      "highlights": ["A14 第三航廈站地下三層共構規模與波浪天花板空間語彙", "串連 A12 第一航廈、A13 第二航廈的機場無縫接駁優勢", "配合桃園國際機場第三航廈預計 2027 年底同步啟用進度", "透過坑口站（A11／G15b）轉乘桃園捷運綠線直達桃園市區"],
+      "faqs": [
+        {"q": "A14 第三航廈站預計什麼時候通車？", "a": "規劃配合桃園機場第三航廈於 2027 年底同步啟用，確切日期依交通部及桃捷公司公告為準。"},
+        {"q": "桃園捷運綠線可以直接搭到第三航廈嗎？", "a": "兩線為不同系統，未來旅客可於桃捷綠線 G15b 坑口站步行轉乘機捷 A11 坑口站前往第三航廈。"},
+        {"q": "航廈之間搭機場捷運移動需要購票嗎？", "a": "機捷依區間計費，支援單程票與悠遊卡、一卡通等電子票證，航廈間接駁優惠以官方最新公告為主。"}
+      ]
+    },
+    {
+      "id": "base-kaohsiung-purple", "grade": "A", "category": "軌道交通", "region": "高雄", "date": "2026-11-24",
+      "milestone": "可行性研究再送中央審查中", "hasRenders": true, "isLive": false,
+      "title": "高雄捷運「紫線」36 公里 23 站路線曝光！串連高鐵左營、義大與延伸佛光山",
+      "summary": "高市府再提送捷運紫線可行性研究報告至交通部審查，第一期規劃 P01 大港至 P23 樹德科大共 23 站，於 P07 銜接左營三鐵共構、P17 轉乘紅線青埔站，第二期規劃南延至佛光山並串連旗山美濃。",
+      "seoTitle": "高雄捷運「紫線」23 座規劃車站一次看！銜接高鐵左營三鐵共構，第二期延伸佛光山",
+      "renderNote": "路線示意圖（高市捷運局／民代圖卡）",
+      "sourceName": "高雄市捷運工程局官網", "sourceLabel": "直達：高雄市捷運工程局計畫專區",
+      "sourceUrl": "https://mtbu.kcg.gov.tw/",
+      "secondaryLabel": "參考：相關媒體專題整理",
+      "secondaryUrl": "https://www.bella.tw/articles/design&gadget/61214/kaohsiung-new-metro-purple-line-stations",
+      "highlights": ["全長 36 公里、橫跨三民／左營／楠梓／橋頭／燕巢／大樹 6 區送審進度", "第一期 P01–P23 共 23 座暫定站點與大學／科學園區生活圈", "P07 左營高鐵三鐵共構與 P17 青埔站轉乘紅線關鍵節點", "第二期延伸至 P28 佛光山並銜接旗山美濃線的東高雄藍圖"],
+      "faqs": [
+        {"q": "高雄捷運紫線已經確定動工時間了嗎？", "a": "目前仍處於可行性研究送交交通部審查階段，後續尚需綜合規劃核定與發包，尚未有正式動工時程。"},
+        {"q": "紫線可以轉乘高鐵與高雄捷運紅線嗎？", "a": "規劃於 P07 左營高鐵站銜接高鐵、台鐵及高捷紅線 R16，並於 P17 青埔站轉乘紅線 R22。"},
+        {"q": "紫線會直接開到佛光山、旗山跟美濃嗎？", "a": "第一期優先建置至 P23 樹德科大站，第二期延伸至 P28 佛光山，旗山與美濃則透過後續路線串聯。"}
+      ]
+    },
+    {
+      "id": "base-lalaport-kaohsiung", "grade": "S", "category": "新百貨商場", "region": "高雄", "date": "2026-11-23",
+      "milestone": "預計 2027 年春季開幕", "hasRenders": true, "isLive": false,
+      "title": "全台最大「LaLaport 高雄」進度追蹤：約 270 家品牌進駐、緊鄰捷運鳳山西站",
+      "summary": "三井不動產於高雄鳳山衛武營旁打造的區域型大型購物中心，規劃導入約 270 個日系、餐飲與親子娛樂品牌，串連橘線鳳山西站與未來黃線，將改寫東高雄消費版圖。",
+      "seoTitle": "全台最大「LaLaport 高雄」開幕倒數！270 品牌亮點、交通攻略與捷運鳳山西站動線",
+      "renderNote": "商場外觀模擬圖＋開業情報追蹤",
+      "sourceName": "購物中心情報站", "sourceLabel": "直達：購物中心情報站最新開業追蹤",
+      "sourceUrl": "https://sc2100.com/",
+      "secondaryLabel": "直達：Google News LaLaport 高雄報導",
+      "secondaryUrl": "https://news.google.com/search?q=LaLaport+%E9%AB%98%E9%9B%84&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+      "highlights": ["三井不動產南台灣首座大型 LaLaport 商場規模與設計特色", "約 270 家國內外品牌、餐飲與大型娛樂空間配置亮點", "緊鄰衛武營國家藝術文化中心與捷運橘線鳳山西站步行優勢", "串連澄清湖園區與鳳山中城計畫的東高雄一日遊動線"],
+      "faqs": [
+        {"q": "LaLaport 高雄距離哪一個捷運站最近？", "a": "緊鄰高雄捷運橘線 O11 鳳山西站（高雄市議會），未來也將受惠於捷運黃線轉乘路網。"},
+        {"q": "LaLaport 高雄的規模跟台中、南港店相比如何？", "a": "主打結合藝文公園綠意的區域型一站式購物與親子體驗中心，品牌數規劃約 270 家。"},
+        {"q": "確切開幕日與完整櫃位名單公布了嗎？", "a": "實際開幕日與品牌清單請以台灣三井不動產官方正式新聞稿公告為準。"}
+      ]
+    },
+    {
+      "id": "base-taoyuan-green", "grade": "S", "category": "軌道交通", "region": "桃園", "date": "2026-11-22",
+      "milestone": "北段 7 站優先通車試運轉階段", "hasRenders": true, "isLive": false,
+      "title": "桃園捷運「綠線」北段 7 站試運轉進度：串連藝文特區與機捷坑口站",
+      "summary": "桃園第一條自辦捷運路線進入北段高架與部分地下段關鍵測試期，預計優先串連坑口站（轉乘機捷）至藝文特區核心生活圈，大幅縮短南崁與桃園市區往返機場時間。",
+      "seoTitle": "桃園捷運「綠線」試運轉倒數！優先通車 7 站站名曝光，直達藝文特區、轉乘機捷",
+      "renderNote": "桃捷局列車實拍與官方路線圖",
+      "sourceName": "桃園市政府捷運工程局", "sourceLabel": "直達：桃園市捷運工程局進度專頁",
+      "sourceUrl": "https://dorts.tycg.gov.tw/",
+      "secondaryLabel": "直達：Google News 桃園捷運綠線報導",
+      "secondaryUrl": "https://news.google.com/search?q=%E6%A1%83%E5%9C%92%E6%8D%B7%E9%81%8B%E7%B6%A0%E7%B7%9A+%E8%A9%A6%E9%81%8B%E8%BD%89&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+      "highlights": ["桃園捷運綠線北段優先通車 7 座車站位置與核定站名", "無人駕駛列車測試進度與車站設計亮點", "藝文特區生活圈（總圖、展演中心、未來商場）交通升級", "G15b 坑口站銜接機場捷運 A11 站的跨線轉乘規劃"],
+      "faqs": [
+        {"q": "桃園捷運綠線第一階段優先通車路段包含哪些區域？", "a": "北段優先通車涵蓋蘆竹坑口至桃園藝文特區一帶，串連南崁生活圈與桃園市區。"},
+        {"q": "桃園捷運綠線如何轉乘桃園機場捷運？", "a": "可於綠線坑口站銜接機場捷運 A11 坑口站，快速往返桃園國際機場。"},
+        {"q": "桃園捷運綠線全線何時完工？", "a": "採分段通車策略，北段優先營運後再陸續延伸至桃園火車站與八德區，確切時程依桃捷局公告為主。"}
+      ]
+    },
+    {
+      "id": "base-taipei-urban-design", "grade": "A", "category": "公辦都更與地標", "region": "雙北", "date": "2026-11-21",
+      "milestone": "都審與公辦都更指標案持續釋出", "hasRenders": true, "isLive": false,
+      "title": "台北指標摩天高樓與公辦都更案巡檢：國際建築團隊操刀新地標",
+      "summary": "雙北核心區老舊商辦與公有地陸續透過都審與國家住都中心公辦都更重塑天際線，多座導入國際建築事務所操刀的複合雙塔與高端長住飯店成熱門話題。",
+      "seoTitle": "台北新天際線來了！盤點雙北重量級公辦都更與國際大師操刀摩天新地標",
+      "renderNote": "都審公開簡報與招商說明會 3D 模擬圖",
+      "sourceName": "臺北市都發局都市設計專區", "sourceLabel": "直達：北市都發局都市設計審議專區",
+      "sourceUrl": "https://udd.gov.taipei/primary-services/urban-design",
+      "secondaryLabel": "直達：國家住都中心公辦都更招商公告",
+      "secondaryUrl": "https://www.hurc.org.tw/hurc/renewalAnnouncement",
+      "highlights": ["大安、松山、信義與南港核心區大型商辦改建與高度突破", "國際知名建築師事務所操刀的外觀立面與開放廣場設計", "國家住都中心公辦都更結合社宅、商場與公益空間趨勢", "從都審會議紀錄搶先挖出尚未見報的 3D 設計圖技巧"],
+      "faqs": [
+        {"q": "要從哪裡查到台北新大樓的第一手設計圖？", "a": "可透過臺北市都發局「都市設計審議」公開查詢系統，以及國家住都中心招商公告簡報查閱。"},
+        {"q": "公辦都更案通常要多久才會完工？", "a": "從評選最優申請人、簽約、都審、建照核發到完工，一般需時 5 至 8 年不等。"},
+        {"q": "大型改建案通常會引進商場或飯店嗎？", "a": "位於捷運站周邊的大基地開發案，常採「低樓層商場＋高樓層商辦或國際品牌酒店」複合規劃。"}
+      ]
+    },
+    {
+      "id": "base-taichung-blue", "grade": "A", "category": "軌道交通", "region": "台中", "date": "2026-11-20",
+      "milestone": "細部設計與先期工程推進階段", "hasRenders": true, "isLive": false,
+      "title": "台中捷運「藍線」台灣大道黃金軸線進度：串連台中港、市政府與火車站",
+      "summary": "台中捷運藍線全長 24.78 公里、設 20 座車站，沿台灣大道貫穿海線與市中心，於市政府站與綠線形成「十字軸線」路網，帶動沿線百貨、飯店與聯開商機。",
+      "seoTitle": "台中捷運「藍線」最新進度懶人包！20 座車站串連海線、新光大遠百與台中火車站",
+      "renderNote": "中捷局官方路線與聯開規劃圖",
+      "sourceName": "臺中市捷運工程局", "sourceLabel": "直達：臺中市捷運工程局官方專區",
+      "sourceUrl": "https://tcrt.taichung.gov.tw/",
+      "secondaryLabel": "直達：Google News 台中捷運藍線報導",
+      "secondaryUrl": "https://news.google.com/search?q=%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+      "highlights": ["全長 24.78 公里、橫跨沙鹿、西屯至東區的 20 座車站", "與捷運綠線於市政府站交會，成形台中軌道「十字路網」", "串連七期百貨聚落（新光三越、大遠百）與台中車站大平台", "沿線機廠與聯開基地帶動的新商辦與旅宿開發潛力"],
+      "faqs": [
+        {"q": "台中捷運藍線和綠線在哪一站轉乘？", "a": "兩條路線將於台灣大道與文心路口的「市政府站」交會轉乘。"},
+        {"q": "台中捷運藍線會經過台中高鐵站嗎？", "a": "藍線行經台灣大道至台中火車站，前往高鐵台中站可於市政府站轉乘捷運綠線直達。"},
+        {"q": "目前藍線的工程進展到哪個階段？", "a": "正依序推進土建、機電標發包與先期工程，詳細進度依臺中市捷運工程局公告為準。"}
+      ]
+    },
+    {
+      "id": "base-tainan-deep-green", "grade": "A", "category": "軌道交通", "region": "台南", "date": "2026-11-19",
+      "milestone": "深綠線可行性研究推進・藍線領跑", "hasRenders": true, "isLive": false,
+      "title": "台南重大交通新建設：捷運藍線、深綠線串連南科與高鐵沙崙、台 61 南延",
+      "summary": "台南捷運路網加速成形，除了首條跨座式單軌「第一期藍線」領先推進外，串連高鐵台南站與南科的「深綠線」也成科技廊帶焦點，搭配安平跨港大橋與台 61 南延升級交通。",
+      "seoTitle": "台南六大交通新建設一次看！捷運藍線、深綠線直達南科與高鐵，安平跨港大橋進度曝光",
+      "renderNote": "南市捷運處官方路網圖與單軌示意圖",
+      "sourceName": "臺南市捷運工程處", "sourceLabel": "直達：臺南市捷運工程處路網專區",
+      "sourceUrl": "https://traffic.tainan.gov.tw/rto",
+      "secondaryLabel": "直達：Google News 台南捷運最新消息",
+      "secondaryUrl": "https://news.google.com/search?q=%E5%8F%B0%E5%8D%97%E6%8D%B7%E9%81%8B+%E6%B7%B1%E7%B6%A0%E7%B7%9A+OR+%E8%97%8D%E7%B7%9A&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+      "highlights": ["台南首條跨座式單軌「捷運藍線」路線特色與最新進度", "捷運深綠線串連「高鐵台南沙崙站—南科」科技通勤黃金線", "台 61 線西濱快速公路南延至高雄與曾文溪大橋工程亮點", "安平跨港大橋完工後對安平觀光與漁光島動線的改變"],
+      "faqs": [
+        {"q": "台南捷運預計會最先蓋哪一條線？", "a": "進度最快的是「第一期藍線」，沿中華東路與中華路串連永康、東區與仁德生活圈。"},
+        {"q": "台南捷運深綠線主要服務哪些區域？", "a": "主要連結高鐵台南站（沙崙綠能科學城）與南部科學園區（南科）。"},
+        {"q": "台南捷運採用什麼系統形式？", "a": "優先路網規劃採用高架跨座式單軌系統，兼具景觀穿透性與配合古都道路寬度優勢。"}
+      ]
+    }
+  ],
+  "hotelPipelines": [
+    {"brand": "Hyatt 凱悅集團", "name": "高雄澄清湖凱悅嘉寓酒店（Hyatt House）", "city": "高雄", "status": "Pipeline 新增", "note": "全台首座 Hyatt House，串連澄清湖園區與捷運黃線", "url": "https://www.hyatt.com/development/explore-hotels", "urlLabel": "Hyatt 官網 Pipeline ↗"},
+    {"brand": "Hyatt 凱悅集團", "name": "台北柏悅 Park Hyatt / 台北安達仕 Andaz", "city": "台北", "status": "興建／籌備中", "note": "信義區 Taipei Sky Tower 雙奢華品牌指標案", "url": "https://www.hyatt.com/development/explore-hotels", "urlLabel": "Hyatt 官網 Pipeline ↗"},
+    {"brand": "Marriott 萬豪國際", "name": "台灣區即將開幕清單（Opening Soon）", "city": "全台", "status": "定期巡檢", "note": "監測艾美、JW 萬豪、傲途格精選等亞太區新案", "url": "https://www.marriott.com/marriott-brands/portfolio/openings", "urlLabel": "Marriott 新店清單 ↗"},
+    {"brand": "IHG 洲際酒店集團", "name": "大中華／台灣區新開幕專案（New Hotels）", "city": "全台", "status": "定期巡檢", "note": "追蹤洲際、金普頓、英迪格、voco 台灣新點", "url": "https://www.ihg.com/content/us/en/deals/hotel-offers/new-hotels", "urlLabel": "IHG 新店清單 ↗"},
+    {"brand": "Hilton 希爾頓集團", "name": "亞太新飯店開發列表與新聞室", "city": "全台", "status": "定期巡檢", "note": "追蹤華爾道夫、康萊德、希爾頓逸林及 Tapestry", "url": "https://www.hilton.com/en/new-hotels/", "urlLabel": "Hilton 新店清單 ↗"},
+    {"brand": "Accor 雅高集團", "name": "亞太區飯店開發簽約動態", "city": "全台", "status": "定期巡檢", "note": "追蹤費爾蒙、索菲特、鉑爾曼、諾富特與美居", "url": "https://group.accor.com/en/hotel-development", "urlLabel": "Accor 開發專頁 ↗"}
+  ],
+  "portals": [
+    {"group": "軌道交通", "name": "交通部鐵道局新聞與 RSS 專區", "url": "https://www.rb.gov.tw/zh-TW/main/rss_service/"},
+    {"group": "軌道交通", "name": "臺北市捷運工程局最新消息", "url": "https://www.dorts.gov.taipei/News.aspx?n=41977EB83537C82B&sms=72544237BBE4C5F6"},
+    {"group": "軌道交通", "name": "新北市捷運工程局工程進度", "url": "https://www.dorts.ntpc.gov.tw/"},
+    {"group": "軌道交通", "name": "桃園市捷運工程局官網", "url": "https://dorts.tycg.gov.tw/"},
+    {"group": "軌道交通", "name": "臺中市捷運工程局官網", "url": "https://tcrt.taichung.gov.tw/"},
+    {"group": "軌道交通", "name": "臺南市捷運工程處路網專區", "url": "https://traffic.tainan.gov.tw/rto"},
+    {"group": "軌道交通", "name": "高雄市捷運工程局官網", "url": "https://mtbu.kcg.gov.tw/"},
+    {"group": "都更與商場", "name": "國家住都中心公辦都更招商公告", "url": "https://www.hurc.org.tw/hurc/renewalAnnouncement"},
+    {"group": "都更與商場", "name": "北市都發局都市設計審議專區", "url": "https://udd.gov.taipei/primary-services/urban-design"},
+    {"group": "都更與商場", "name": "內政部都更入口網 RSS 訂閱", "url": "https://twur.nlma.gov.tw/zh/rss"},
+    {"group": "都更與商場", "name": "財政部促進民間參與公共建設網（BOT）", "url": "https://ppp.mof.gov.tw/"},
+    {"group": "都更與商場", "name": "購物中心情報站（全台百貨開業追蹤）", "url": "https://sc2100.com/"}
+  ]
+}
