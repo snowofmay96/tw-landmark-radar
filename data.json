@@ -1,7 +1,553 @@
 {
-  "updatedAt": "2026-11-28T14:34:16+08:00",
+  "updatedAt": "2026-11-29T13:54:25+08:00",
   "updateSource": "GitHub Actions 每日 08:00 自動更新（36 則即時＋9 則基準）",
   "items": [
+    {
+      "id": "live-5qmf5o236YCa6LuK-2026-11-29",
+      "grade": "S",
+      "category": "軌道交通",
+      "region": "全台",
+      "date": "2026-11-29",
+      "milestone": "開幕／通車最新進展",
+      "title": "機捷通車10年房價飆！A18站暴漲139％狠甩副都心 「最熱賣站點」竟才2字頭",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "機捷通車10年房價飆！A18站暴漲139％狠甩副都心 「最熱賣站點」竟才2字頭 &nbsp;&nbsp; 好房網News",
+      "seoTitle": "全台最新焦點！機捷通車10年房價飆！A18站暴漲139％狠甩副都心 「最熱賣站…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "好房網News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5USnFabXAyLVJ1Y2x6NnBKczRMVFJQTVYwekFueWlUVjRSWHU2VTRSYmJibVNTd0cwTVdERlBwVUh2MkpOeFJoal9HWUxCbVZoTUVPV3NkRmhHcU81YW9rVVllemtqNjRaQS03RDFMMGPSAXBBVV95cUxOVEpxWm1wMi1SdWNsejZwSnM0TFRSUE1WMHpBbnlpVFY0Ulh1NlU0UmJiYm1TU3dHME1XREZQcFVIdjJKTnhSaGpfR1lMQm1WaE1FT1dzZEZoR3FPNWFva1VZZXprajY0WkEtN0QxTDBj?oc=5",
+      "sourceLabel": "直達：好房網News 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：機捷通車10年房價飆！A18站暴漲139％狠甩副都心 「最熱賣站點」竟才2字頭",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台軌道交通新建設目前最新進度為何？",
+          "a": "依「好房網News」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5Y-w54Gj6KaB5pyJ-2026-11-29",
+      "grade": "S",
+      "category": "軌道交通",
+      "region": "全台",
+      "date": "2026-11-29",
+      "milestone": "開幕／通車最新進展",
+      "title": "台灣要有新捷運了！長達13.3公里13座車站「串聯3縣市、方便轉乘高鐵台鐵」， 通車時間站點曝",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "台灣要有新捷運了！長達13.3公里13座車站「串聯3縣市、方便轉乘高鐵台鐵」， 通車時間站點曝 &nbsp;&nbsp; Storm.mg",
+      "seoTitle": "全台最新焦點！台灣要有新捷運了！長達13.3公里13座車站「串聯3縣市、方便轉…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "Storm.mg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oaUdYUFJ0SzU2N2JNYXR5RnNYcHpUQXExd0tRYnhacEgxUHZzZGFlRFd2TWxPWTBMLXRBVGtXS0JLaXJPWnBVUm1xQ1FyVlYz?oc=5",
+      "sourceLabel": "直達：Storm.mg 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：台灣要有新捷運了！長達13.3公里13座車站「串聯3縣市、方便轉乘高鐵台鐵」， 通車時間站點曝",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台軌道交通新建設目前最新進度為何？",
+          "a": "依「Storm.mg」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5Y-w54Gj5Y-I5pyJ-2026-11-29",
+      "grade": "S",
+      "category": "新百貨商場",
+      "region": "全台",
+      "date": "2026-11-29",
+      "milestone": "開幕／通車最新進展",
+      "title": "台灣又有新百貨公司！「規模超大1.3萬坪、捷運就能到」吃飯停車都方便， 開幕時間地點曝",
+      "isLive": true,
+      "hasRenders": true,
+      "summary": "台灣又有新百貨公司！「規模超大1.3萬坪、捷運就能到」吃飯停車都方便， 開幕時間地點曝 &nbsp;&nbsp; Storm.mg",
+      "seoTitle": "全台最新焦點！台灣又有新百貨公司！「規模超大1.3萬坪、捷運就能到」吃飯停車都…｜地點、進度與亮點一次看",
+      "renderNote": "原文高機率含模擬圖或現場進度圖",
+      "sourceName": "Storm.mg",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BaTZaYWdLSmlqd1JWanRzSUlidHhfNVNDOWh6MmN5emRTTUp0ckdjOGlWellndmFkU1ZlYm9WR3o5S0xJUlBUUlR6dGp5cWdD?oc=5",
+      "sourceLabel": "直達：Storm.mg 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：台灣又有新百貨公司！「規模超大1.3萬坪、捷運就能到」吃飯停車都方便， 開幕時間地點曝",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台新百貨商場相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台新百貨商場新建設目前最新進度為何？",
+          "a": "依「Storm.mg」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5ZCD5pel5pys5paZ-2026-11-29",
+      "grade": "S",
+      "category": "國際飯店 Pipeline",
+      "region": "高雄",
+      "date": "2026-11-29",
+      "milestone": "每日即時追蹤情報",
+      "title": "吃日本料理還能看光雕秀！高雄洲際酒店WA-RA日式餐廳，師承米其林二星主廚坐鎮，光雕秀搭茶感調酒超浪漫。",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "吃日本料理還能看光雕秀！高雄洲際酒店WA-RA日式餐廳，師承米其林二星主廚坐鎮，光雕秀搭茶感調酒超浪漫。 &nbsp;&nbsp; WalkerLand 窩客島",
+      "seoTitle": "高雄最新焦點！吃日本料理還能看光雕秀！高雄洲際酒店WA-RA日式餐廳，師承米其…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "WalkerLand 窩客島",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRN2ZhbURNR3lvOGoydi1oSzdFcU92eUhua1hOVTRZWTRKclp1RHJfaWFwUGRzX1VCMlZFZEFtUF92OU12aXdWWWhzcUVCVmpReGtBa1BxbE1yWlQ5VGc?oc=5",
+      "sourceLabel": "直達：WalkerLand 窩客島 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：吃日本料理還能看光雕秀！高雄洲際酒店WA-RA日式餐廳，師承米其林二星主廚坐鎮，光雕秀搭茶感調酒超浪漫。",
+        "區域串連效益：對高雄周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有高雄國際飯店 Pipeline相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項高雄國際飯店 Pipeline新建設目前最新進度為何？",
+          "a": "依「WalkerLand 窩客島」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5aWz6Laz5LiW55WM-2026-11-29",
+      "grade": "S",
+      "category": "國際飯店 Pipeline",
+      "region": "全台",
+      "date": "2026-11-29",
+      "milestone": "每日即時追蹤情報",
+      "title": "女足世界盃洲際附加賽：陳妗文「進球不算」，台灣首戰0比1惜敗南非- 股市爆料同學會",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "女足世界盃洲際附加賽：陳妗文「進球不算」，台灣首戰0比1惜敗南非- 股市爆料同學會 &nbsp;&nbsp; CMoney",
+      "seoTitle": "全台最新焦點！女足世界盃洲際附加賽：陳妗文「進球不算」，台灣首戰0比1惜敗南非…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "CMoney",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NbTRPVHZVaUMyS0RXcVYzTnloM0hwMENWbHpwdEVLZ3pMQ1JnR3JjOE42eXRTekhRZjJoNUdhaVZUekFiOG1CTzA2Q3YwS0xJUUo0ZVA2UEs?oc=5",
+      "sourceLabel": "直達：CMoney 原文報導",
+      "secondaryLabel": "延伸閱讀：TEEPR 亮新聞",
+      "secondaryUrl": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOUGZsVXdieVFUZENDdm1OVmN5UVpQYjUtV0laSFJZNUtvRzgtNVV3TFlORXpKQlZJbldyMWw4Yjh3TXJrYldJUFZybkw2RjRsMnBiVV9PS1BORE1LUjJHNjFCUWdzdTRKbGxuTjRhU3MwTFdyWjh0OEJRNTJ2QW5pOHFhMHg0NHBkY0swRjFfaHdjYXpfRGxLU2NVS0t4N3pfeWs2eDBZWWY2TXBBVXBSSGlKZ19vMWp2NDI0MURQZ0QwcTJERW1qMklodkN5c3lhVFBjdzZ6Q1l0Rm9WMDNvSFJsX3hxbkM5QU9aVzhNaVhLQU40a29JSDE0WUtrYWxHekgzWVRqaDJkbENuSndpZFhleFRPeXppN2tKZDVUQ29HclpYb2JUZUJNSmVLbF9GaEJGN1BTRmJUbXlYWTJmYVNMcTNqUndheE55MDFUXzM0ZFA2c1E?oc=5",
+      "highlights": [
+        "核心事件焦點：女足世界盃洲際附加賽：陳妗文「進球不算」，台灣首戰0比1惜敗南非- 股市爆料同學會",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台國際飯店 Pipeline相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台國際飯店 Pipeline新建設目前最新進度為何？",
+          "a": "依「CMoney」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5aWz6Laz5LiW55WM-2026-11-29",
+      "grade": "S",
+      "category": "國際飯店 Pipeline",
+      "region": "全台",
+      "date": "2026-11-29",
+      "milestone": "每日即時追蹤情報",
+      "title": "女足世界盃洲際附加賽》陳妗文進球被判越位 台灣隊首戰惜敗南非",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "女足世界盃洲際附加賽》陳妗文進球被判越位 台灣隊首戰惜敗南非 &nbsp;&nbsp; 自由體育",
+      "seoTitle": "全台最新焦點！女足世界盃洲際附加賽》陳妗文進球被判越位 台灣隊首戰惜敗南非｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "自由體育",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54RUZFMDJPLVdraUxJYVo5ZDhJYklXUjBuTi0xWmtuUFZUNy1WbVpmUXliWDc5Y1B3ckVJY21Pc2hJWGItcmN0VnBlTnJlQms5Yl92QWpkNXZ6VERJbFVwT9IBZkFVX3lxTE1mMWp6OXpIVnBPXzRSLVF0dDJPdVc3NEdocXZfQ2xOeUlfQm1iR0NmZ0J6Rm1UeWxGRGp1RHJyRnRZcWVnWXVudGtQMzFaZk5yRUhBbEVjLXhVZ1NMUXVlcUJ4b0dhQQ?oc=5",
+      "sourceLabel": "直達：自由體育 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：女足世界盃洲際附加賽》陳妗文進球被判越位 台灣隊首戰惜敗南非",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台國際飯店 Pipeline相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台國際飯店 Pipeline新建設目前最新進度為何？",
+          "a": "依「自由體育」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-6auY6ZuE5rSy6Zqb-2026-11-29",
+      "grade": "S",
+      "category": "國際飯店 Pipeline",
+      "region": "高雄",
+      "date": "2026-11-29",
+      "milestone": "每日即時追蹤情報",
+      "title": "高雄洲際酒店「湛露」中餐廳新主廚上任！致敬香港米其林二星「天龍軒」招牌名菜",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "高雄洲際酒店「湛露」中餐廳新主廚上任！致敬香港米其林二星「天龍軒」招牌名菜 &nbsp;&nbsp; 上報Up Media",
+      "seoTitle": "高雄最新焦點！高雄洲際酒店「湛露」中餐廳新主廚上任！致敬香港米其林二星「天龍軒…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "上報Up Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GSTRHOFFIZTl4UVdaeFZoYnJVX0ktaGRRNlQwTjVQcHFhclpKNGF0My1NYmJka0NybHBzUms2MnZoWFA5UXdtQjRNbGRKNU5YeGZaQXF4Z2xreU0?oc=5",
+      "sourceLabel": "直達：上報Up Media 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：高雄洲際酒店「湛露」中餐廳新主廚上任！致敬香港米其林二星「天龍軒」招牌名菜",
+        "區域串連效益：對高雄周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有高雄國際飯店 Pipeline相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項高雄國際飯店 Pipeline新建設目前最新進度為何？",
+          "a": "依「上報Up Media」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-c3Rhcmxpbmvpq5jp-2026-11-29",
+      "grade": "A",
+      "category": "新百貨商場",
+      "region": "高雄",
+      "date": "2026-11-29",
+      "milestone": "每日即時追蹤情報",
+      "title": "Starlink 高雄限定快閃店進駐新光三越左營店 集結《逐玉》等熱門影視綜藝 IP 周邊",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "Starlink 高雄限定快閃店進駐新光三越左營店 集結《逐玉》等熱門影視綜藝 IP 周邊 &nbsp;&nbsp; moonvoke.com",
+      "seoTitle": "高雄最新焦點！Starlink 高雄限定快閃店進駐新光三越左營店 集結《逐玉》…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "moonvoke.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ISGhJaTBRNlZKYlgweTRzdGRZQ0dCQ1lvY3hRZXpDRjFTMm0yWlFvUGZ0bUh1Rk9PVVZ2d2haN3Nyc2oxTVlITHB3TXVTUDJ2VHdvZmJMdjJSQU40YUdsQ2Jhb1BPbTRu?oc=5",
+      "sourceLabel": "直達：moonvoke.com 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：Starlink 高雄限定快閃店進駐新光三越左營店 集結《逐玉》等熱門影視綜藝 IP 周邊",
+        "區域串連效益：對高雄周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
+          "a": "依「moonvoke.com」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5rex5Zyz6YCZ5bm--2026-11-29",
+      "grade": "B",
+      "category": "公辦都更與地標",
+      "region": "全台",
+      "date": "2026-11-29",
+      "milestone": "每日即時追蹤情報",
+      "title": "深圳這幾個月冒出的新地標，一個比一個敢打",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "深圳這幾個月冒出的新地標，一個比一個敢打 &nbsp;&nbsp; 鉅亨號",
+      "seoTitle": "全台最新焦點！深圳這幾個月冒出的新地標，一個比一個敢打｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "鉅亨號",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WODQ1Q3ZhOVRlbjdkQkEzNllESGJONVdQTkRBTGxyQWV6ckY3aTdObWY0WDRMeXFVYldzck92QUlNUUU2bDRqZQ?oc=5",
+      "sourceLabel": "直達：鉅亨號 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：深圳這幾個月冒出的新地標，一個比一個敢打",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台公辦都更與地標相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台公辦都更與地標新建設目前最新進度為何？",
+          "a": "依「鉅亨號」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-6Ie65Y2X5biCMTE1-2026-11-29",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "台南",
+      "date": "2026-11-29",
+      "milestone": "每日即時追蹤情報",
+      "title": "臺南市115年09月住宅價格較8月微幅回升，市場交易價量仍呈盤整格局。",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "臺南市115年09月住宅價格較8月微幅回升，市場交易價量仍呈盤整格局。 &nbsp;&nbsp; 臺南市政府全球資訊網",
+      "seoTitle": "台南最新焦點！臺南市115年09月住宅價格較8月微幅回升，市場交易價量仍呈盤整…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "臺南市政府全球資訊網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sWFk0VDc4OEVlODhzWGZDV2hKMWNvRTFQRUpURzF5a1dURnpGeUI5Z1p3a3hzbEFVWXpmYzNja2dlajBKNVNzbVdUY2pDd1dfWml4N19EMmV6MlJvc2hGaUxCM2FuemZIbmNxRzlB?oc=5",
+      "sourceLabel": "直達：臺南市政府全球資訊網 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：臺南市115年09月住宅價格較8月微幅回升，市場交易價量仍呈盤整格局。",
+        "區域串連效益：對台南周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有台南軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項台南軌道交通新建設目前最新進度為何？",
+          "a": "依「臺南市政府全球資訊網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5biC5pS_5paw6IGe-2026-11-29",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "雙北",
+      "date": "2026-11-29",
+      "milestone": "每日即時追蹤情報",
+      "title": "市政新聞-加碼至34萬 新北植樹微電影徵件延長至年底",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "市政新聞-加碼至34萬 新北植樹微電影徵件延長至年底 &nbsp;&nbsp; 新北市政府",
+      "seoTitle": "雙北最新焦點！市政新聞-加碼至34萬 新北植樹微電影徵件延長至年底｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "新北市政府",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnRib1Rpdk1jOTBTRkEwWHdmUGxUeDNHWkVSSVBfc1owUFBDdUw4cWRCSGFjbXBWeHREQ2ladTdLU3ExWDkxamNxdXhSTE53Z21qWmktNTJ3bFJoTU9YMllPeDRqTDNZS1BHQmxSaVhfbVNacFd6RW1oRm5ZalhrY25rR09yV1RGdlhBX1VTdXhCbk5YdGNDb2ZCbmVBbDg?oc=5",
+      "sourceLabel": "直達：新北市政府 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：市政新聞-加碼至34萬 新北植樹微電影徵件延長至年底",
+        "區域串連效益：對雙北周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有雙北軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項雙北軌道交通新建設目前最新進度為何？",
+          "a": "依「新北市政府」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-MjAyNuaWsOerueWf-2026-11-29",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "全台",
+      "date": "2026-11-29",
+      "milestone": "時程關注：2026",
+      "title": "「2026新竹城市馬拉松」12/6樹林頭公園起跑 高虹安市長：交管措施一次看",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "「2026新竹城市馬拉松」12/6樹林頭公園起跑 高虹安市長：交管措施一次看 &nbsp;&nbsp; 新竹市政府全球資訊網",
+      "seoTitle": "全台最新焦點！「2026新竹城市馬拉松」12/6樹林頭公園起跑 高虹安市長：交…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "新竹市政府全球資訊網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHdCOWpISXM1eFhReUNoWUNzUXBRQTN2eEQ3TE5RNnU5bUxUVEJwd3I5X1pRQXRvTGVHWUNNeWdad3hWUGxKNTk1eG90dVRUZ0pCREszSVktZ2VLbTEyMVJfTTBUQ2NtcXVVRk5pZWhQRnhNQkdkelRzbnpjNnNiVVJ0Q2p1LW5fOHNTNGI0NUt5WTVmeFIyQXdoYTRkbmUwZmRZRGpFcVUxVzltZ2ttVGJDYWxCQQ?oc=5",
+      "sourceLabel": "直達：新竹市政府全球資訊網 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：「2026新竹城市馬拉松」12/6樹林頭公園起跑 高虹安市長：交管措施一次看",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台軌道交通新建設目前最新進度為何？",
+          "a": "依「新竹市政府全球資訊網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-6YWN5ZCI6YG45YmN-2026-11-29",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "高雄",
+      "date": "2026-11-29",
+      "milestone": "每日即時追蹤情報",
+      "title": "配合選前高鐵加開班車 高雄捷運紅線左營站雙向各加開3班列車疏運返鄉人潮",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "配合選前高鐵加開班車 高雄捷運紅線左營站雙向各加開3班列車疏運返鄉人潮 &nbsp;&nbsp; 高雄市政府交通局",
+      "seoTitle": "高雄最新焦點！配合選前高鐵加開班車 高雄捷運紅線左營站雙向各加開3班列車疏運返…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "高雄市政府交通局",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnF5bm4xemRiWEg4bHh3QWs3MWZZLVZHT1AxRFZCcTZSQmRvTlRVcjh0NUVlaWpqNHVRRzdCY2dHczRfemNkUS1ydFgyTThuaWZaZjQtdFpzbDNONm9pemVyaUhIRS01S1BzbWcweFd1NUFjdWNxQ0NvbVpvaGh1Zm9sZ08zMVBPYnhfUndB?oc=5",
+      "sourceLabel": "直達：高雄市政府交通局 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：配合選前高鐵加開班車 高雄捷運紅線左營站雙向各加開3班列車疏運返鄉人潮",
+        "區域串連效益：對高雄周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有高雄軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項高雄軌道交通新建設目前最新進度為何？",
+          "a": "依「高雄市政府交通局」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5b6e5Y6f5pys55m--2026-11-29",
+      "grade": "B",
+      "category": "新百貨商場",
+      "region": "全台",
+      "date": "2026-11-29",
+      "milestone": "時程關注：2026 ",
+      "title": "從原本百貨公司促銷活動，變成到紐約城市品牌：2026 Macy’s 感恩節大遊行，今年第100屆了！",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "美國紐約的梅西百貨(macy&#8217&#8230;",
+      "seoTitle": "全台最新焦點！從原本百貨公司促銷活動，變成到紐約城市品牌：2026 Macy’…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "購物中心情報站 RSS",
+      "sourceUrl": "https://sc2100.com/2026/11/29/macys-thanksgiving-day-parade/",
+      "sourceLabel": "直達：購物中心情報站 RSS 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：從原本百貨公司促銷活動，變成到紐約城市品牌：2026 Macy’s 感恩節大遊行，今年第100屆了！",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台新百貨商場相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台新百貨商場新建設目前最新進度為何？",
+          "a": "依「購物中心情報站 RSS」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
     {
       "id": "live-5qmf5o236YCa6LuK-2026-11-28",
       "grade": "S",
@@ -51,12 +597,12 @@
       "title": "機捷通車滿10年！沿線房價起飛逾5成 1站狂飆138.9%奪冠",
       "isLive": true,
       "hasRenders": false,
-      "summary": "機捷通車滿10年！沿線房價起飛逾5成 1站狂飆138.9%奪冠 &nbsp;&nbsp; TVBS",
+      "summary": "機捷通車滿10年！沿線房價起飛逾5成 1站狂飆138.9%奪冠 &nbsp;&nbsp; TVBS新聞",
       "seoTitle": "全台最新焦點！機捷通車滿10年！沿線房價起飛逾5成 1站狂飆138.9%奪冠｜地點、進度與亮點一次看",
       "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "TVBS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpbEVzRzViT2pBU3lPSl9aUzdJYVhzQmVmWkVfaExWUVVwSTBlWl9DdHRDNW85STRaUVQwZll4OXVjdE92ZVZNYnl4Rjg2TTQ?oc=5",
-      "sourceLabel": "直達：TVBS 原文報導",
+      "sourceName": "TVBS新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TblVFdkpxZUlSNnN3VzkxVE9ITkJvcTJwMmYzQTJ6UHFBMWNlUlBxVHJRR2ZoakJfNXE5bU13OFpwZHBnTEwxWFdTemJ4d00?oc=5",
+      "sourceLabel": "直達：TVBS新聞 原文報導",
       "secondaryLabel": "",
       "secondaryUrl": "",
       "highlights": [
@@ -68,7 +614,7 @@
       "faqs": [
         {
           "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「TVBS」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+          "a": "依「TVBS新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -81,25 +627,25 @@
       ]
     },
     {
-      "id": "live-5LiJ5LqVbGFsYXBv-2026-11-28",
+      "id": "live-6auY6ZuEbGFsYXBv-2026-11-28",
       "grade": "S",
       "category": "新百貨商場",
       "region": "高雄",
       "date": "2026-11-28",
       "milestone": "開幕／通車最新進展",
-      "title": "三井LaLaport高雄明年3月開幕- 財經要聞- 工商時報",
+      "title": "高雄LaLaport明年3／4開幕！韓國ARTE MUSEUM首登台 南部最大UNIQLO",
       "isLive": true,
       "hasRenders": true,
-      "summary": "三井LaLaport高雄明年3月開幕- 財經要聞- 工商時報 &nbsp;&nbsp; 中時新聞網",
-      "seoTitle": "高雄最新焦點！三井LaLaport高雄明年3月開幕- 財經要聞- 工商時報｜地點、進度與亮點一次看",
+      "summary": "高雄LaLaport明年3／4開幕！韓國ARTE MUSEUM首登台 南部最大UNIQLO &nbsp;&nbsp; 三立新聞",
+      "seoTitle": "高雄最新焦點！高雄LaLaport明年3／4開幕！韓國ARTE MUSEUM首…｜地點、進度與亮點一次看",
       "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "中時新聞網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aeE1UX1Fza2hQQzBNcUVZTEgwbm5YazhpSy04SmZfZnRzRzdpbk1QdGx5ZzFVTFphbkxlZy1sd0NMREJKUGdkNkY3SVZ1QW5iVWlaRmhKek5JcXFTRFJHdG52a2pDbEphMENv?oc=5",
-      "sourceLabel": "直達：中時新聞網 原文報導",
+      "sourceName": "三立新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqNzdTSDh6QjhyblF5M01fallydUdZMUVTdEtlTlo5am9RVnJKbVBKT1FMSjBJMHhtRjdJNDdZcHJTU3hXajhHa9IBTEFVX3lxTE9VVE9NM2pZbXVJWkhpS0l5VXhUeG1zYTVuZDJJR3lDdXhKUFZVSjFub3Jsb1RHSVBJRVJlMW52R0xBbnRNQndCbFh6RHQ?oc=5",
+      "sourceLabel": "直達：三立新聞 原文報導",
       "secondaryLabel": "",
       "secondaryUrl": "",
       "highlights": [
-        "核心事件焦點：三井LaLaport高雄明年3月開幕- 財經要聞- 工商時報",
+        "核心事件焦點：高雄LaLaport明年3／4開幕！韓國ARTE MUSEUM首登台 南部最大UNIQLO",
         "區域串連效益：對高雄周邊生活圈與商圈影響",
         "最新工程／開幕時程與官方設計圖亮點",
         "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
@@ -107,7 +653,7 @@
       "faqs": [
         {
           "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「中時新聞網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+          "a": "依「三立新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -159,25 +705,25 @@
       ]
     },
     {
-      "id": "live-bGFsYXBvcnTpq5jp-2026-11-28",
+      "id": "live-5LiJ5LqVbGFsYXBv-2026-11-28",
       "grade": "S",
       "category": "新百貨商場",
       "region": "高雄",
       "date": "2026-11-28",
-      "milestone": "每日即時追蹤情報",
-      "title": "LaLaport高雄明年3/4開！263間「獨家美食、韓沈浸式光影展」亮點，高雄人等不及想逛|美食",
+      "milestone": "開幕／通車最新進展",
+      "title": "三井LaLaport 預定明年３月鳳山開幕",
       "isLive": true,
-      "hasRenders": false,
-      "summary": "LaLaport高雄明年3/4開！263間「獨家美食、韓沈浸式光影展」亮點，高雄人等不及想逛|美食 &nbsp;&nbsp; WalkerLand 窩客島",
-      "seoTitle": "高雄最新焦點！LaLaport高雄明年3/4開！263間「獨家美食、韓沈浸式光…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "WalkerLand 窩客島",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NLTJnWHlPYWwyWVpJVHBUUkNxV0JObm9nOHpkbF9OLUJHOF9iVTBwSUdaS2l5NjIwN0ZzRkJjOHFsUVVyMENYbHdjNEh6TmtETkwyaXl0VGVkdHZTNUE?oc=5",
-      "sourceLabel": "直達：WalkerLand 窩客島 原文報導",
+      "hasRenders": true,
+      "summary": "三井LaLaport 預定明年３月鳳山開幕 &nbsp;&nbsp; 臺灣導報",
+      "seoTitle": "高雄最新焦點！三井LaLaport 預定明年３月鳳山開幕｜地點、進度與亮點一次看",
+      "renderNote": "原文高機率含模擬圖或現場進度圖",
+      "sourceName": "臺灣導報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfTm9yOERKUERPUDNiZ3ZEQjVLdmppVU0wZjhZaldpZzd1dmxDLWhiLVM2dUVwZU42SnF0WndZcS1BVTBZMHVFR21xQWswbVU3YVVibw?oc=5",
+      "sourceLabel": "直達：臺灣導報 原文報導",
       "secondaryLabel": "",
       "secondaryUrl": "",
       "highlights": [
-        "核心事件焦點：LaLaport高雄明年3/4開！263間「獨家美食、韓沈浸式光影展」亮點，高雄人等不及想逛|美食",
+        "核心事件焦點：三井LaLaport 預定明年３月鳳山開幕",
         "區域串連效益：對高雄周邊生活圈與商圈影響",
         "最新工程／開幕時程與官方設計圖亮點",
         "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
@@ -185,7 +731,7 @@
       "faqs": [
         {
           "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「WalkerLand 窩客島」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+          "a": "依「臺灣導報」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -198,25 +744,25 @@
       ]
     },
     {
-      "id": "live-bGFsYXBvcnTpq5jp-2026-11-28",
+      "id": "live-5LiJ5LqVbGFsYXBv-2026-11-28",
       "grade": "S",
       "category": "新百貨商場",
       "region": "高雄",
       "date": "2026-11-28",
       "milestone": "開幕／通車最新進展",
-      "title": "「LaLaport高雄」敲定明年3/4開幕 公布獨家品牌",
+      "title": "三井LaLaport高雄明年3月開幕- 財經要聞- 工商時報",
       "isLive": true,
       "hasRenders": true,
-      "summary": "「LaLaport高雄」敲定明年3/4開幕 公布獨家品牌 &nbsp;&nbsp; 自由時報",
-      "seoTitle": "高雄最新焦點！「LaLaport高雄」敲定明年3/4開幕 公布獨家品牌｜地點、進度與亮點一次看",
+      "summary": "三井LaLaport高雄明年3月開幕- 財經要聞- 工商時報 &nbsp;&nbsp; 中時新聞網",
+      "seoTitle": "高雄最新焦點！三井LaLaport高雄明年3月開幕- 財經要聞- 工商時報｜地點、進度與亮點一次看",
       "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "自由時報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KcmlRTGRGRDVsS2J0M01LVnNWV21EMjh4eVp3NWtpWms2MlM4dGZOa0h3Vk5qRmVDRlc3V2daNnlsVldBaTJQQ29kZ2hXaHBGNmt5bHJHRTNfRTR2NmdYcXNtVkRHOVBPb2fSAWpBVV95cUxOSnJpUUxkRkQ1bEtidDNNS1ZzVldtRDI4eHladzVraVprNjJTOHRmTmtId1ZOakZlQ0ZXN1dnWjZ5bFZXQWkyUENvZGdoV2hwRjZreWxyR0UzX0U0djZnWHFzbVZERzlQT29n?oc=5",
-      "sourceLabel": "直達：自由時報 原文報導",
+      "sourceName": "中時新聞網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aeE1UX1Fza2hQQzBNcUVZTEgwbm5YazhpSy04SmZfZnRzRzdpbk1QdGx5ZzFVTFphbkxlZy1sd0NMREJKUGdkNkY3SVZ1QW5iVWlaRmhKek5JcXFTRFJHdG52a2pDbEphMENv?oc=5",
+      "sourceLabel": "直達：中時新聞網 原文報導",
       "secondaryLabel": "",
       "secondaryUrl": "",
       "highlights": [
-        "核心事件焦點：「LaLaport高雄」敲定明年3/4開幕 公布獨家品牌",
+        "核心事件焦點：三井LaLaport高雄明年3月開幕- 財經要聞- 工商時報",
         "區域串連效益：對高雄周邊生活圈與商圈影響",
         "最新工程／開幕時程與官方設計圖亮點",
         "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
@@ -224,7 +770,7 @@
       "faqs": [
         {
           "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「自由時報」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+          "a": "依「中時新聞網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -237,33 +783,33 @@
       ]
     },
     {
-      "id": "live-6KiO6KuW54mG5ryi-2026-11-28",
+      "id": "live-6auY6ZuEbGFsYXBv-2026-11-28",
       "grade": "S",
-      "category": "國際飯店 Pipeline",
-      "region": "全台",
+      "category": "新百貨商場",
+      "region": "高雄",
       "date": "2026-11-28",
       "milestone": "開幕／通車最新進展",
-      "title": "討論牆 | 漢神洲際購物廣場耀眼開幕 帶動500億經濟動能",
+      "title": "高雄LaLaport明年3/4開幕 5家日本餐飲品牌首度登台",
       "isLive": true,
       "hasRenders": true,
-      "summary": "討論牆 | 漢神洲際購物廣場耀眼開幕 帶動500億經濟動能 &nbsp;&nbsp; LINE TODAY",
-      "seoTitle": "全台最新焦點！討論牆 | 漢神洲際購物廣場耀眼開幕 帶動500億經濟動能｜地點、進度與亮點一次看",
+      "summary": "高雄LaLaport明年3/4開幕 5家日本餐飲品牌首度登台 &nbsp;&nbsp; ETtoday旅遊雲",
+      "seoTitle": "高雄最新焦點！高雄LaLaport明年3/4開幕 5家日本餐飲品牌首度登台｜地點、進度與亮點一次看",
       "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pTGJPOXhDRXQ4WWRwYkFZNzRrOGVoUWYzeHVBdTdHRjYtbklDVFlGcHUxTjRmNGVmMkw5SklWNms5bWExQ1pNRVZjdHRuME0zdWdOQ1ZOXzhxVXNtcWpnc01ZVXg?oc=5",
-      "sourceLabel": "直達：LINE TODAY 原文報導",
+      "sourceName": "ETtoday旅遊雲",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nTEJtaThzS3FLdElQWTQ3YnVvb3F5YTZUeDluUjhna29GaU9pM0JENVFXNkNYNmlrekpvc2MyWURWcURRcG41eHVRaE5qTHfSAU9BVV95cUxOZ0xCbWk4c0txS3RJUFk0N2J1b29xeWE2VHg5blI4Z2tvRmlPaTNCRDVRVzZDWDZpa3pKb3NjMllEVnFEUXBuNXh1UWhOakx3?oc=5",
+      "sourceLabel": "直達：ETtoday旅遊雲 原文報導",
       "secondaryLabel": "",
       "secondaryUrl": "",
       "highlights": [
-        "核心事件焦點：討論牆 | 漢神洲際購物廣場耀眼開幕 帶動500億經濟動能",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "核心事件焦點：高雄LaLaport明年3/4開幕 5家日本餐飲品牌首度登台",
+        "區域串連效益：對高雄周邊生活圈與商圈影響",
         "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台國際飯店 Pipeline相關專題"
+        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
       ],
       "faqs": [
         {
-          "q": "這項全台國際飯店 Pipeline新建設目前最新進度為何？",
-          "a": "依「LINE TODAY」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
+          "a": "依「ETtoday旅遊雲」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -315,6 +861,162 @@
       ]
     },
     {
+      "id": "live-bGFsYXBvcnTpq5jp-2026-11-28",
+      "grade": "S",
+      "category": "新百貨商場",
+      "region": "高雄",
+      "date": "2026-11-28",
+      "milestone": "開幕／通車最新進展",
+      "title": "「LaLaport高雄」敲定明年3/4開幕 公布獨家品牌",
+      "isLive": true,
+      "hasRenders": true,
+      "summary": "「LaLaport高雄」敲定明年3/4開幕 公布獨家品牌 &nbsp;&nbsp; Yahoo新聞",
+      "seoTitle": "高雄最新焦點！「LaLaport高雄」敲定明年3/4開幕 公布獨家品牌｜地點、進度與亮點一次看",
+      "renderNote": "原文高機率含模擬圖或現場進度圖",
+      "sourceName": "Yahoo新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPeWZpcEJNNG9DbHg0aklPSUV2bkhOYTBrcnZIN05MTDgyOHJrYWQ3RTJ3dzVwUnRIdlBFaVFxa3VNLTdYOUhGa2xoU05lYTJDWjFfRHVWQ0xXRlRHQnNPV090QUwweTBCUFJVR1dZOENCTElIdXZSSWpBdVgzTDFPZkN5OU9faXAyR2o3WHlERVl1Zm1seVd5STczdzFkSmRjSWhXSkhFc2tfalVVSk9NNEtIWmQ1Undldjk4OXIwVi1MTy02bk5HZnJ0NFMyWWpzemdWMEZOSlVuNG5waHVWaG1Qdi1KTW9uR1o3U05Bd3UyemRTLTJGWGlWaVNWbXROR0tnTzAyU0dseUpN?oc=5",
+      "sourceLabel": "直達：Yahoo新聞 原文報導",
+      "secondaryLabel": "延伸閱讀：自由時報",
+      "secondaryUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KcmlRTGRGRDVsS2J0M01LVnNWV21EMjh4eVp3NWtpWms2MlM4dGZOa0h3Vk5qRmVDRlc3V2daNnlsVldBaTJQQ29kZ2hXaHBGNmt5bHJHRTNfRTR2NmdYcXNtVkRHOVBPb2fSAWpBVV95cUxOSnJpUUxkRkQ1bEtidDNNS1ZzVldtRDI4eHladzVraVprNjJTOHRmTmtId1ZOakZlQ0ZXN1dnWjZ5bFZXQWkyUENvZGdoV2hwRjZreWxyR0UzX0U0djZnWHFzbVZERzlQT29n?oc=5",
+      "highlights": [
+        "核心事件焦點：「LaLaport高雄」敲定明年3/4開幕 公布獨家品牌",
+        "區域串連效益：對高雄周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
+          "a": "依「Yahoo新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-bGFsYXBvcnTpq5jp-2026-11-28",
+      "grade": "S",
+      "category": "新百貨商場",
+      "region": "高雄",
+      "date": "2026-11-28",
+      "milestone": "每日即時追蹤情報",
+      "title": "LaLaport高雄明年3/4開！263間「獨家美食、韓沈浸式光影展」亮點，高雄人等不及想逛|美食",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "LaLaport高雄明年3/4開！263間「獨家美食、韓沈浸式光影展」亮點，高雄人等不及想逛|美食 &nbsp;&nbsp; WalkerLand 窩客島",
+      "seoTitle": "高雄最新焦點！LaLaport高雄明年3/4開！263間「獨家美食、韓沈浸式光…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "WalkerLand 窩客島",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NLTJnWHlPYWwyWVpJVHBUUkNxV0JObm9nOHpkbF9OLUJHOF9iVTBwSUdaS2l5NjIwN0ZzRkJjOHFsUVVyMENYbHdjNEh6TmtETkwyaXl0VGVkdHZTNUE?oc=5",
+      "sourceLabel": "直達：WalkerLand 窩客島 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：LaLaport高雄明年3/4開！263間「獨家美食、韓沈浸式光影展」亮點，高雄人等不及想逛|美食",
+        "區域串連效益：對高雄周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
+          "a": "依「WalkerLand 窩客島」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5rKW57mp6JCs6LGq-2026-11-28",
+      "grade": "S",
+      "category": "國際飯店 Pipeline",
+      "region": "全台",
+      "date": "2026-11-28",
+      "milestone": "開幕／通車最新進展",
+      "title": "沖繩萬豪麗山度假酒店12月1日開幕 恩納村谷茶灣831間客房",
+      "isLive": true,
+      "hasRenders": true,
+      "summary": "沖繩萬豪麗山度假酒店12月1日開幕 恩納村谷茶灣831間客房 &nbsp;&nbsp; 報新聞 Mega News",
+      "seoTitle": "全台最新焦點！沖繩萬豪麗山度假酒店12月1日開幕 恩納村谷茶灣831間客房｜地點、進度與亮點一次看",
+      "renderNote": "原文高機率含模擬圖或現場進度圖",
+      "sourceName": "報新聞 Mega News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPX1IwQkI5cnFieUIxVHFWNzlBRDhZamtERWpyRUFEWjZqYkRvbkU2N05JZGIzeklHTnZaM1N1Yk5RU0NpRkl4NDVDZkVQNjJxNk9JdW4xUnJiai1KMWVmWWEyMVNtb092YmpvSmQ5VjA2XzE4TzdaZDBybEtjTTF1bGRqNUhPZzJSb2szYUk1TDRTZzNFazI0MXM0NTgwaTFyRDZoNHhXNk84Ny12dkFPNjBBS1VLZ2p1Qk14amlMUkZwNHhFNG4yTjNwSkl1T0x0WWdrX29EV2hpYzYyMVZwNDFXZ3N3Y0dGZmUySzJlYUNLamtPN3p2ZWpDTnhBZXJDaGd1M2Z2aE01UklWeVFsYk9FcUt3RmZvMDFMM2pHbGFKTjRSOWNkUWQ5YXlfaEgyMzFIZlhQdGlxQVpGSFJWZnBtMl9CaVdQNzlIYkNMLXJUc3hkSjdQSnExSHR2OExaVTE4?oc=5",
+      "sourceLabel": "直達：報新聞 Mega News 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：沖繩萬豪麗山度假酒店12月1日開幕 恩納村谷茶灣831間客房",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台國際飯店 Pipeline相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台國際飯店 Pipeline新建設目前最新進度為何？",
+          "a": "依「報新聞 Mega News」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-6auY6ZuE5rSy6Zqb-2026-11-28",
+      "grade": "S",
+      "category": "國際飯店 Pipeline",
+      "region": "高雄",
+      "date": "2026-11-28",
+      "milestone": "每日即時追蹤情報",
+      "title": "高雄洲際酒店摘米其林星鑰！迎五週年推「洲際品鑑家」企劃享刺繡浴袍、舒眠套組等專屬升級服務",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "高雄洲際酒店摘米其林星鑰！迎五週年推「洲際品鑑家」企劃享刺繡浴袍、舒眠套組等專屬升級服務 &nbsp;&nbsp; 上報Up Media",
+      "seoTitle": "高雄最新焦點！高雄洲際酒店摘米其林星鑰！迎五週年推「洲際品鑑家」企劃享刺繡浴袍…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "上報Up Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YTlY1cXRSN1JacUl5dVAyanI5OTVGb3I2TExSdFBveTJmeWtUNUNNRnZiYTVTV1BSZVk3Yml5Rkp0TXdqUHZzSWpFQjVtdFVSWTBPWTd3aDF0WTJfNmc?oc=5",
+      "sourceLabel": "直達：上報Up Media 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：高雄洲際酒店摘米其林星鑰！迎五週年推「洲際品鑑家」企劃享刺繡浴袍、舒眠套組等專屬升級服務",
+        "區域串連效益：對高雄周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有高雄國際飯店 Pipeline相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項高雄國際飯店 Pipeline新建設目前最新進度為何？",
+          "a": "依「上報Up Media」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
       "id": "live-57K16I-c5o6n5b-r-2026-11-28",
       "grade": "S",
       "category": "國際飯店 Pipeline",
@@ -354,25 +1056,25 @@
       ]
     },
     {
-      "id": "live-5rKW57mp6JCs6LGq-2026-11-28",
+      "id": "live-6KiO6KuW54mG5ryi-2026-11-28",
       "grade": "S",
       "category": "國際飯店 Pipeline",
       "region": "全台",
       "date": "2026-11-28",
       "milestone": "開幕／通車最新進展",
-      "title": "沖繩萬豪麗山度假酒店12月1日開幕 恩納村谷茶灣831間客房",
+      "title": "討論牆 | 漢神洲際購物廣場耀眼開幕 帶動500億經濟動能",
       "isLive": true,
       "hasRenders": true,
-      "summary": "沖繩萬豪麗山度假酒店12月1日開幕 恩納村谷茶灣831間客房 &nbsp;&nbsp; 蕃新聞",
-      "seoTitle": "全台最新焦點！沖繩萬豪麗山度假酒店12月1日開幕 恩納村谷茶灣831間客房｜地點、進度與亮點一次看",
+      "summary": "討論牆 | 漢神洲際購物廣場耀眼開幕 帶動500億經濟動能 &nbsp;&nbsp; LINE TODAY",
+      "seoTitle": "全台最新焦點！討論牆 | 漢神洲際購物廣場耀眼開幕 帶動500億經濟動能｜地點、進度與亮點一次看",
       "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "蕃新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41dEw2UGVJTlgwSzV6SEFHVnl3MEd5NVlyU1ZmWXVndjhWeG9adDlUUUN1MExTaThyNExPVjRtMXNXQzhYZ294M29KcXdaUm53anc?oc=5",
-      "sourceLabel": "直達：蕃新聞 原文報導",
+      "sourceName": "LINE TODAY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pTGJPOXhDRXQ4WWRwYkFZNzRrOGVoUWYzeHVBdTdHRjYtbklDVFlGcHUxTjRmNGVmMkw5SklWNms5bWExQ1pNRVZjdHRuME0zdWdOQ1ZOXzhxVXNtcWpnc01ZVXg?oc=5",
+      "sourceLabel": "直達：LINE TODAY 原文報導",
       "secondaryLabel": "",
       "secondaryUrl": "",
       "highlights": [
-        "核心事件焦點：沖繩萬豪麗山度假酒店12月1日開幕 恩納村谷茶灣831間客房",
+        "核心事件焦點：討論牆 | 漢神洲際購物廣場耀眼開幕 帶動500億經濟動能",
         "區域串連效益：對全台周邊生活圈與商圈影響",
         "最新工程／開幕時程與官方設計圖亮點",
         "延伸內鏈：串連站內既有全台國際飯店 Pipeline相關專題"
@@ -380,7 +1082,7 @@
       "faqs": [
         {
           "q": "這項全台國際飯店 Pipeline新建設目前最新進度為何？",
-          "a": "依「蕃新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+          "a": "依「LINE TODAY」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -432,6 +1134,84 @@
       ]
     },
     {
+      "id": "live-5Lit5q2j576p5LiJ-2026-11-28",
+      "grade": "A",
+      "category": "公辦都更與地標",
+      "region": "全台",
+      "date": "2026-11-28",
+      "milestone": "每日即時追蹤情報",
+      "title": "中正義三路公辦都更招商啟動 基隆拚31億元開發量能打造都心新核心",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "中正義三路公辦都更招商啟動 基隆拚31億元開發量能打造都心新核心 &nbsp;&nbsp; 基隆市政府",
+      "seoTitle": "全台最新焦點！中正義三路公辦都更招商啟動 基隆拚31億元開發量能打造都心新核心｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "基隆市政府",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00VHAzd0J5TXNKc0N5anRqOF9jUGE1YU83M0ZvUWt1MEY3S0owYncxWVZHemtzTk9YY1pYbFZXZU5hMkFLbU53VHlzWm5VbG8xMm9BY3NOTUJaUEZ3SFE?oc=5",
+      "sourceLabel": "直達：基隆市政府 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：中正義三路公辦都更招商啟動 基隆拚31億元開發量能打造都心新核心",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台公辦都更與地標相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台公辦都更與地標新建設目前最新進度為何？",
+          "a": "依「基隆市政府」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5Y-w5Y2X5YWs6L6m-2026-11-28",
+      "grade": "A",
+      "category": "公辦都更與地標",
+      "region": "台南",
+      "date": "2026-11-28",
+      "milestone": "每日即時追蹤情報",
+      "title": "台南公辦都更完成8案招商 無償取得1,293戶社宅省200億",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "台南公辦都更完成8案招商 無償取得1,293戶社宅省200億 &nbsp;&nbsp; 蕃新聞",
+      "seoTitle": "台南最新焦點！台南公辦都更完成8案招商 無償取得1,293戶社宅省200億｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "蕃新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43Y1hYa0x5TF9CcHpGQmdIa0xBNmFxM0NJQnpUeTd6RlBNZEZvcXpQMHh0Z045NzlEQmdLXy1sb0k3WU9JQ0Qzc0djcXFXZ09UYnc?oc=5",
+      "sourceLabel": "直達：蕃新聞 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：台南公辦都更完成8案招商 無償取得1,293戶社宅省200億",
+        "區域串連效益：對台南周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有台南公辦都更與地標相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項台南公辦都更與地標新建設目前最新進度為何？",
+          "a": "依「蕃新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
       "id": "live-5aSn6YeM5YyX5bGv-2026-11-28",
       "grade": "A",
       "category": "公辦都更與地標",
@@ -471,72 +1251,33 @@
       ]
     },
     {
-      "id": "live-6YG46IiJ54m55Yil-2026-11-28",
+      "id": "live-NDXokKzluK3miZPp-2026-11-28",
       "grade": "B",
-      "category": "軌道交通",
-      "region": "桃園",
+      "category": "公辦都更與地標",
+      "region": "全台",
       "date": "2026-11-28",
       "milestone": "每日即時追蹤情報",
-      "title": "選舉特別企劃：EP.1辨識虛假訊息",
+      "title": "4.5萬席打造360度優質觀賽視野！台灣超巨蛋引進600億投資 中市府攜手民間打造國際級場館",
       "isLive": true,
       "hasRenders": false,
-      "summary": "選舉特別企劃：EP.1辨識虛假訊息 &nbsp;&nbsp; 桃園市八德區公所",
-      "seoTitle": "桃園最新焦點！選舉特別企劃：EP.1辨識虛假訊息｜地點、進度與亮點一次看",
+      "summary": "4.5萬席打造360度優質觀賽視野！台灣超巨蛋引進600億投資 中市府攜手民間打造國際級場館 &nbsp;&nbsp; 蕃新聞",
+      "seoTitle": "全台最新焦點！4.5萬席打造360度優質觀賽視野！台灣超巨蛋引進600億投資 …｜地點、進度與亮點一次看",
       "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "桃園市八德區公所",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RSTQzYlBHaTRobWVTc0F1OUhKbnp4TDlJRlRQb2ZTVmxVdmNyck9laWFzcjNZWklyd3JtLWs3V0E5ZVRqelQ2SmlXQkFZZVZEZW9EeEdaQndtRFkyTW1GVUEwdDJUT0J4bks2WllUQlBsdGNzdFNQSw?oc=5",
-      "sourceLabel": "直達：桃園市八德區公所 原文報導",
+      "sourceName": "蕃新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95Nzg5U0RLY0haX3Vmc2YxeG5Eb1VidUR3NDZ3TWRFSWhlcEtyMFZTX0E3dlpRTnlRckZ2VkM1dlo0YVBwV3JpbFZfRzZsRnk4REE?oc=5",
+      "sourceLabel": "直達：蕃新聞 原文報導",
       "secondaryLabel": "",
       "secondaryUrl": "",
       "highlights": [
-        "核心事件焦點：選舉特別企劃：EP.1辨識虛假訊息",
-        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "核心事件焦點：4.5萬席打造360度優質觀賽視野！台灣超巨蛋引進600億投資 中市府攜手民間打造國際級場館",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
         "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+        "延伸內鏈：串連站內既有全台公辦都更與地標相關專題"
       ],
       "faqs": [
         {
-          "q": "這項桃園軌道交通新建設目前最新進度為何？",
-          "a": "依「桃園市八德區公所」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5paw5YyX5biC5rGQ-2026-11-28",
-      "grade": "B",
-      "category": "軌道交通",
-      "region": "桃園",
-      "date": "2026-11-28",
-      "milestone": "每日即時追蹤情報",
-      "title": "新北市汐止區已故市民馬瑛君死亡公告",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "新北市汐止區已故市民馬瑛君死亡公告 &nbsp;&nbsp; 桃園市龍潭區公所",
-      "seoTitle": "桃園最新焦點！新北市汐止區已故市民馬瑛君死亡公告｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "桃園市龍潭區公所",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWw0eGNQUEVjUk9ucGZRbTBLbm1QU0ZlNDRmYTVVbE5KWVQ4bXRYazFaY1NhTTNJVUJZUGpJVGdNOGhtYVRxQWxTSWhPNXhWYUZBcTlUMWIwSVdTeTZLVGl0UG9IYVpiS3hMMEhacHREcFNOM2RwOV8xUnhkOWNFNU1R?oc=5",
-      "sourceLabel": "直達：桃園市龍潭區公所 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：新北市汐止區已故市民馬瑛君死亡公告",
-        "區域串連效益：對桃園周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項桃園軌道交通新建設目前最新進度為何？",
-          "a": "依「桃園市龍潭區公所」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+          "q": "這項全台公辦都更與地標新建設目前最新進度為何？",
+          "a": "依「蕃新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -654,747 +1395,6 @@
         {
           "q": "這項雙北軌道交通新建設目前最新進度為何？",
           "a": "依「新北市政府」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5oi_55Si5qmf5o23-2026-11-27",
-      "grade": "S",
-      "category": "軌道交通",
-      "region": "桃園",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "〈房產〉機捷通車10周年 沿線9站周邊宅漲逾5成 以青埔翻倍漲幅最亮眼",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "〈房產〉機捷通車10周年 沿線9站周邊宅漲逾5成 以青埔翻倍漲幅最亮眼 &nbsp;&nbsp; 鉅亨網",
-      "seoTitle": "桃園最新焦點！〈房產〉機捷通車10周年 沿線9站周邊宅漲逾5成 以青埔翻倍漲幅…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "鉅亨網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ncnJrWDFVS0VLdzVkLU52TU84ZjZiM191MjN1VzNSeVZtdkRmWHBsaDdjSllqQWtlTnE1c1BXQ0c5Zk8xdExHUFdzZjdxeWc?oc=5",
-      "sourceLabel": "直達：鉅亨網 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：〈房產〉機捷通車10周年 沿線9站周邊宅漲逾5成 以青埔翻倍漲幅最亮眼",
-        "區域串連效益：對桃園周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項桃園軌道交通新建設目前最新進度為何？",
-          "a": "依「鉅亨網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5qmf5o236YCa6LuK-2026-11-27",
-      "grade": "S",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "機捷通車十年房價翻倍 這站狂漲138%奪冠",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "機捷通車十年房價翻倍 這站狂漲138%奪冠 &nbsp;&nbsp; 好房網News",
-      "seoTitle": "全台最新焦點！機捷通車十年房價翻倍 這站狂漲138%奪冠｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "好房網News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XLWJCZ3pPbEE4bWVaM2FxZDE0SGlTYWt6d0RaN1BKdDlWa1BmWXNvQzBOLTNnNFZ6TU1FRGstR3RvaEJZcEFfNDNZOHNNamhVdEhHZGJmNVhPY3U5QVlMZHlCT3ZaQndfQU54eS1Id0TSAXBBVV95cUxNVy1iQmd6T2xBOG1lWjNhcWQxNEhpU2FrendEWjdQSnQ5VmtQZllzb0MwTi0zZzRWek1NRURrLUd0b2hCWXBBXzQzWThzTWpoVXRIR2RiZjVYT2N1OUFZTGR5Qk92WkJ3X0FOeHktSHdE?oc=5",
-      "sourceLabel": "直達：好房網News 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：機捷通車十年房價翻倍 這站狂漲138%奪冠",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「好房網News」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5qmf5o236YCa6LuK-2026-11-27",
-      "grade": "S",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "機捷通車10週年！永慶房屋盤點沿線9站漲幅逾5成",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "機捷通車10週年！永慶房屋盤點沿線9站漲幅逾5成 &nbsp;&nbsp; Yahoo新聞",
-      "seoTitle": "全台最新焦點！機捷通車10週年！永慶房屋盤點沿線9站漲幅逾5成｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "Yahoo新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORy1zMkZDVkZuZ3lFaDFkWWZ2S3p3eWlNd1VvMzgyNFpJU25iV0taWkduM3h2eUM5NnExNHZXamNJLUpfaXczQi0wRDdBLWFPbTVIcW5ZbG5fOFppRzlIVXUwTUwycjBEZktXWEpORXY2MmoxbUZQT1dlUWxHV2tzWDlFcnRfV3FOcURRM2wwX29ObmhjZTQ3MExpWWxzLTYzdjAzeFJHMm9GRjFCUWJoY2puMldWbWlyMllUenIxSE9LX0wyLXRvMUc2VEQ5aTVEWXVrTjNhTThWOFl3OUdKSGxDSzFOanV0a01DcXZsTTVKMTVfME82ME9UUUc0RXJXMU83NnZCai1pU0hNYWZGM19lWWNnNTRVTWNVbzRqQ2hKTVl5anpkb2U0eGhZQVVrcFJIN2RVb2VDdkw5Q0E?oc=5",
-      "sourceLabel": "直達：Yahoo新聞 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：機捷通車10週年！永慶房屋盤點沿線9站漲幅逾5成",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「Yahoo新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5qmf5o235bCH6L-O-2026-11-27",
-      "grade": "S",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "機捷將迎通車10周年！沿線房價最高漲138.9% 「這站」還有2字頭行情",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "機捷將迎通車10周年！沿線房價最高漲138.9% 「這站」還有2字頭行情 &nbsp;&nbsp; 住展雜誌",
-      "seoTitle": "全台最新焦點！機捷將迎通車10周年！沿線房價最高漲138.9% 「這站」還有2…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "住展雜誌",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqMVpZWUVIdEtQX1VPMXRURTQ5SDZmRGplekR0d1QyVGp1a01GOWtIOFdKUGZQMFNfMWlJeTQyOTVCODVmSVZwTUU2bVllY2ZXa0sxSGx6M3puLXVHRXF1cElScTdqRTZYUU1zdXhNMDAtTzBNNWZpdWxR?oc=5",
-      "sourceLabel": "直達：住展雜誌 原文報導",
-      "secondaryLabel": "延伸閱讀：LINE TODAY",
-      "secondaryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uUkVjeFJOSHNCUFpGOE16QkJCX3BjdjRuRUJsOXdRUzhNZDV4Q3JDbnAxeEVoeHF3aVlKcnk3Z1NCRXg1WWVTWlU3VVdWM3hqYlJZdzBfOGdGWFc5ZHZsd3lCckU?oc=5",
-      "highlights": [
-        "核心事件焦點：機捷將迎通車10周年！沿線房價最高漲138.9% 「這站」還有2字頭行情",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「住展雜誌」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-6KiO6KuW54mG5qmf-2026-11-27",
-      "grade": "S",
-      "category": "軌道交通",
-      "region": "桃園",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "討論牆 | 機捷通車將滿十年！青埔漲幅最驚人 「這一站」2字頭交易稱冠",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "討論牆 | 機捷通車將滿十年！青埔漲幅最驚人 「這一站」2字頭交易稱冠 &nbsp;&nbsp; LINE TODAY",
-      "seoTitle": "桃園最新焦點！討論牆 | 機捷通車將滿十年！青埔漲幅最驚人 「這一站」2字頭交…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtQ0R0NXVOVjJZN1E5RTRzd1g5REJzbWpyd2VDRzJ0X0o4WkFBS3JzV19aZjJpd3ZzWVBzejNtUDBDUmlZX2NrYmN5Z2NOUWZ5SnlvZTl5Q29YVGlLQXYxV1BjTDU?oc=5",
-      "sourceLabel": "直達：LINE TODAY 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：討論牆 | 機捷通車將滿十年！青埔漲幅最驚人 「這一站」2字頭交易稱冠",
-        "區域串連效益：對桃園周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項桃園軌道交通新建設目前最新進度為何？",
-          "a": "依「LINE TODAY」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-55uu5qiZ5bm05bqV-2026-11-27",
-      "grade": "S",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "目標年底通車 桃捷綠線下周多列車測試",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "目標年底通車 桃捷綠線下周多列車測試 &nbsp;&nbsp; 台灣房屋",
-      "seoTitle": "全台最新焦點！目標年底通車 桃捷綠線下周多列車測試｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "台灣房屋",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Zdlp6QlVNOUNsWEVybTR0cDlZYzA1Z2VQblAwdk9UZ09oOTU3YWlhV2JOQ0xoNXVVSk1SemJnYkwzaUh2VEVoUEFHZkpaeEI0Sk12aVpsZUktT1RTSlVFQXJkbW4?oc=5",
-      "sourceLabel": "直達：台灣房屋 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：目標年底通車 桃捷綠線下周多列車測試",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「台灣房屋」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-6auY6ZC15bu25Ly4-2026-11-27",
-      "grade": "S",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "「高鐵延伸宜蘭」政院拍板了！核定後11年完工通車",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "「高鐵延伸宜蘭」政院拍板了！核定後11年完工通車 &nbsp;&nbsp; LINE TODAY",
-      "seoTitle": "全台最新焦點！「高鐵延伸宜蘭」政院拍板了！核定後11年完工通車｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RZ29qVGI2RVJoaEIxbS0yTXJnUzludTdaNWp2WlpvaUtVdVpaN2laOV9Hd2d2bkFkSEhaUmhBbGctd3dPd3FTTnkyaHJPNFJsRUdqV3F5LTlRb1FGeXhqalQ3bFM?oc=5",
-      "sourceLabel": "直達：LINE TODAY 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：「高鐵延伸宜蘭」政院拍板了！核定後11年完工通車",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「LINE TODAY」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-6auY6ZuE55m-6LKo-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "高雄百貨再添新戰力！鳳山LaLaport明年3月開幕 7大品牌首度登台",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "高雄百貨再添新戰力！鳳山LaLaport明年3月開幕 7大品牌首度登台 &nbsp;&nbsp; Yahoo股市",
-      "seoTitle": "高雄最新焦點！高雄百貨再添新戰力！鳳山LaLaport明年3月開幕 7大品牌首…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "Yahoo股市",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOT0hOUjdlWHFOand3cUxjc29aWmdnRndWT1NoN0huWmQ3QXd1WWd2aWRGS0llNmttQ2dLZlVpMWNMc0F3VXN0MFFrUzFrb2hfZ3plNnNsWXhrOEtYTlJPT0dFVXlXd01ON3ZGTlQ4YkFfZ2FpTFdyeGgwUS16TFZoUlJpb2hVall5THlmckwzdWY5TWhGLXBmY0dSb0cwbHM0U1VuV1lueTJSSGxoMTRWWnlHRFJtQTlRSkxLaGljeEFTV1A2YVJXTG1zR2MzMEdOMWVtNFpZM1JXc3RHUE9OOXBfN0NZWU1Ba0Nya3l6bkhaWnNnYU5BUTBjMEcxQVpPeXAyeWhIbVh6cjFHcHRGZG53dVFQd28wdXpOb2lOdUFkQzBYWmVpdk83ZExPTHFEMldWMVMzRm9OZ3dySHNNV2VBemxUSDBLZzdIWjNfUk84QkdyT3pHTm0zeFZUNDRnY2l1aXJGSk94LXVXWXNvc3ZydHE0U3NKa0V4Nm5BU3VCcm92Y041c2NB?oc=5",
-      "sourceLabel": "直達：Yahoo股市 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：高雄百貨再添新戰力！鳳山LaLaport明年3月開幕 7大品牌首度登台",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「Yahoo股市」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5LiJ5LqV5a6j5biD-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "三井宣布LaLaport高雄明年3／4開幕！263間店舖亮點店家一次看",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "三井宣布LaLaport高雄明年3／4開幕！263間店舖亮點店家一次看 &nbsp;&nbsp; ETtoday新聞雲",
-      "seoTitle": "高雄最新焦點！三井宣布LaLaport高雄明年3／4開幕！263間店舖亮點店家…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "ETtoday新聞雲",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02M3VzT2kydmhaZjhnQnMxUTRGNnZieVFwWXJPNEtmcHpWNG90MnlBQkRHWHJoNkpzaER2c3pueFN0dzIzZGg4OVh6TzAxZk14MEE?oc=5",
-      "sourceLabel": "直達：ETtoday新聞雲 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：三井宣布LaLaport高雄明年3／4開幕！263間店舖亮點店家一次看",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「ETtoday新聞雲」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-bGFsYXBvcnTpq5jp-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "LaLaport高雄3/4開幕：必吃餐廳、必逛品牌指南搶先看！",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "LaLaport高雄3/4開幕：必吃餐廳、必逛品牌指南搶先看！ &nbsp;&nbsp; Harper's BAZAAR",
-      "seoTitle": "高雄最新焦點！LaLaport高雄3/4開幕：必吃餐廳、必逛品牌指南搶先看！｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "Harper's BAZAAR",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3J0RW82M2djVkNvWEUzNnJPOXl4bXk5OVBraTczTEE1Ymo2SHBFelBnWHJLVkN6dUhsVklHa000bkRrcEh3c2hZQzVqbU5fdzZNYi10NWh0NWVVWWIyRzFwalRrT2pfSWx1dVFJU21QX3gwbS04U2dZUUxldUFiUXUyOTB1N21rT044bTN0MjFicmJvVGdHN1lR?oc=5",
-      "sourceLabel": "直達：Harper's BAZAAR 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：LaLaport高雄3/4開幕：必吃餐廳、必逛品牌指南搶先看！",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「Harper's BAZAAR」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5LiJ5LqVbGFsYXBv-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "每日即時追蹤情報",
-      "title": "三井LaLaport高雄3月登場！約263家店舖進駐 打造南高雄購物娛樂新據點",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "三井LaLaport高雄3月登場！約263家店舖進駐 打造南高雄購物娛樂新據點 &nbsp;&nbsp; 勁報",
-      "seoTitle": "高雄最新焦點！三井LaLaport高雄3月登場！約263家店舖進駐 打造南高雄…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "勁報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ERnp6Qzc1aUFCX3BNUGc1UUc3OEtxak5iSzBvYjdvSW1WRTgzd1U5LXZtclN4OVppTjBNX3AyVWZfcXg0UERaNkN5bkNoWS1sREJqUzdSd0NCYWtBTVFuVkx6LXRRdlhKMjFfNVNaVQ?oc=5",
-      "sourceLabel": "直達：勁報 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：三井LaLaport高雄3月登場！約263家店舖進駐 打造南高雄購物娛樂新據點",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「勁報」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5YWo5Y-w5pyA5aSn-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "全台最大LaLaport高雄明年3/4開幕！6.2萬坪、263品牌清單一次看",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "全台最大LaLaport高雄明年3/4開幕！6.2萬坪、263品牌清單一次看 &nbsp;&nbsp; NOWnews今日新聞",
-      "seoTitle": "高雄最新焦點！全台最大LaLaport高雄明年3/4開幕！6.2萬坪、263品…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "NOWnews今日新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zbDFBemRILTNqdnIxa20xUjNsTW5rTk5iWGpFUk5fQXFOODZaU3JVLUlObnNBcUpINHdBeXhTdUJmVC1aSnVtX3o1MDNXa0Y4NUHSAVJBVV95cUxOc2wxQXpkSC0zanZyMWttMVIzbE1ua05OYlhqRVJOX0FxTjg2WlNyVS1JTm5zQXFKSDR3QXl4U3VCZlQtWkp1bV96NTAzV2tGODVB?oc=5",
-      "sourceLabel": "直達：NOWnews今日新聞 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：全台最大LaLaport高雄明年3/4開幕！6.2萬坪、263品牌清單一次看",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「NOWnews今日新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-bGFsYXBvcnTpq5jp-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "時程關注：2027年",
-      "title": "「LaLaport高雄」2027年3月開幕！全台首間ARTE MUSEUM、WORKMAN海外首店、獨家品牌&餐飲亮點搶先看",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "「LaLaport高雄」2027年3月開幕！全台首間ARTE MUSEUM、WORKMAN海外首店、獨家品牌&餐飲亮點搶先看 &nbsp;&nbsp; Vogue Taiwan",
-      "seoTitle": "高雄最新焦點！「LaLaport高雄」2027年3月開幕！全台首間ARTE M…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "Vogue Taiwan",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IRTcySmdYdzlfU0xPazNaOFM3U0lYUTE1enJJRUVRVFNsTFRWYzN0NWQ5bzBnY2dUQ2lYWDdURlU0RGZLcVBXcUlvaE5TN0dMRVBVZHdNaFFqaWhFT09ROHlIVktQQkRBUnlSUXkxYU1sYUk?oc=5",
-      "sourceLabel": "直達：Vogue Taiwan 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：「LaLaport高雄」2027年3月開幕！全台首間ARTE MUSEUM、WORKMAN海外首店、獨家品牌&餐飲亮點搶先看",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「Vogue Taiwan」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-6auY6ZuE5Lqu55y8-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "高雄亮眼新地標，南台灣首座區域型購物中心──高雄LaLaport開幕日期曝！",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "高雄亮眼新地標，南台灣首座區域型購物中心──高雄LaLaport開幕日期曝！ &nbsp;&nbsp; 旅遊經",
-      "seoTitle": "高雄最新焦點！高雄亮眼新地標，南台灣首座區域型購物中心──高雄LaLaport…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "旅遊經",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EdWprMzR1cktIdWdtNlp5LXBvNXJkeFZ4eThHZk55VUxENFFwV3phZlN3enF5cVhKRW13UVd3ZzIzbFZwU3UwNnhjOGdZV1c1WXlQV1JCeDIxa0hWOWtiWXRvbF8wX3d5cjNMcFVkNXYzbi1u?oc=5",
-      "sourceLabel": "直達：旅遊經 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：高雄亮眼新地標，南台灣首座區域型購物中心──高雄LaLaport開幕日期曝！",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「旅遊經」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5YWo5Y-w5pyA5aSn-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "全台",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "【全台最大LaLaport 開幕時間公布】 逛起來～ （#豬頭皮）",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "【全台最大LaLaport 開幕時間公布】 逛起來～ （#豬頭皮） &nbsp;&nbsp; Facebook",
-      "seoTitle": "全台最新焦點！【全台最大LaLaport 開幕時間公布】 逛起來～ （#豬頭皮…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOX0VFUktNUVJZVzRMdjJ2UDN0SUVieXNCcXdSU2lsdzdyeGNKR2FZTTNtNHJqV2lka0pwdmdfYklGUm15YUN1ZXA5ZldNVU42Mjh0VXpHaUpKZWR6d0VYU0k5amdFel9reHV2blVRYTV4WW13MHEyQktjMjZtd241SVdNQTVRTGwzU01ncmlzNkZva1B4c3BaMC1lR1N3Q2dua1JwdE5XMEFIWTVmWThMRjQ4QTBqNnVIM1JDaGRKOXotdnM5X00ySGNjeDBJbVRwMkJtOTNuTWRQbEtSci1kSXhTYW5QVXJFVjY1WGNCZDNNVF9BNWV1VHdYa0VUNm9UZXJsZUxYNHpmR3J1ZWlONnRGcHhmUkNEZnNxZVlPcmsxMENKZFVXVFRycDlHMksyc3RvSmN6Yw?oc=5",
-      "sourceLabel": "直達：Facebook 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：【全台最大LaLaport 開幕時間公布】 逛起來～ （#豬頭皮）",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台新百貨商場新建設目前最新進度為何？",
-          "a": "依「Facebook」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5YWo5Y-w5pyA5aSn-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "時程關注：2027年",
-      "title": "全台最大LaLaport高雄2027年3月開幕！集結263店、WORKMAN海外首店、ARTE MUSEUM登場",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "全台最大LaLaport高雄2027年3月開幕！集結263店、WORKMAN海外首店、ARTE MUSEUM登場 &nbsp;&nbsp; XINMEDIA欣傳媒",
-      "seoTitle": "高雄最新焦點！全台最大LaLaport高雄2027年3月開幕！集結263店、W…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "XINMEDIA欣傳媒",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xNWhMangxX3NEQ1UteGRNbTdHb2lOeC1SN3Zsc2haM3Q2ZndaNFNYYkpTenF3THdtaEM1N2pvazdkczJIY3J4bXB6YXk0NFlq?oc=5",
-      "sourceLabel": "直達：XINMEDIA欣傳媒 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：全台最大LaLaport高雄2027年3月開幕！集結263店、WORKMAN海外首店、ARTE MUSEUM登場",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「XINMEDIA欣傳媒」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5YWo5Y-w5pyA5aSn-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "全台最大LaLaport明年3月開幕 三井高雄還有2住宅案曝光",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "全台最大LaLaport明年3月開幕 三井高雄還有2住宅案曝光 &nbsp;&nbsp; 自由時報",
-      "seoTitle": "高雄最新焦點！全台最大LaLaport明年3月開幕 三井高雄還有2住宅案曝光｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "自由時報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TTEVsWGEyYi1VUVpJc29kaWhJcHdBUUJNaGUwYjRaUVVKMW1OcjdGVl9yRnZEYmczZXVKcVExa0xoRm5DemMtc2kxUlFMVUdH?oc=5",
-      "sourceLabel": "直達：自由時報 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：全台最大LaLaport明年3月開幕 三井高雄還有2住宅案曝光",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「自由時報」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-6auY6ZuEbGFsYXBv-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "開幕／通車最新進展",
-      "title": "高雄LaLaport這天開幕！UNIQLO勁敵來台，吃得到名古屋拉麵、新加坡文華雞飯",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "高雄LaLaport這天開幕！UNIQLO勁敵來台，吃得到名古屋拉麵、新加坡文華雞飯 &nbsp;&nbsp; 食尚玩家",
-      "seoTitle": "高雄最新焦點！高雄LaLaport這天開幕！UNIQLO勁敵來台，吃得到名古屋…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "食尚玩家",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrRkRnR1dYX08zSUNJdUlScWhFdnluVzFqaXNxTEh2YWdabWpwcnRfbHZFYlE2Y3p5cTJKQV9SNVhNM19KdkFPclBPWUxzT0RWY05v?oc=5",
-      "sourceLabel": "直達：食尚玩家 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：高雄LaLaport這天開幕！UNIQLO勁敵來台，吃得到名古屋拉麵、新加坡文華雞飯",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「食尚玩家」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-bGFsYXBvcnTpq5jp-2026-11-27",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "高雄",
-      "date": "2026-11-27",
-      "milestone": "時程關注：2027年",
-      "title": "LaLaport 高雄 2027年3月4日開幕 | 產業熱點 | 產業",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "LaLaport 高雄 2027年3月4日開幕 | 產業熱點 | 產業 &nbsp;&nbsp; 經濟日報",
-      "seoTitle": "高雄最新焦點！LaLaport 高雄 2027年3月4日開幕 | 產業熱點 |…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "經濟日報",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5dG9EOVpkZjh2ajdfdElFMGh6dXBSWmhXOVZOcnJ2RXZkOTEyY3Z5S2l3U01xQVgxS0haTnc4Ui1NQjlvVlJSVVNCYTlndC1KV3NzaXQxVlhFUQ?oc=5",
-      "sourceLabel": "直達：經濟日報 原文報導",
-      "secondaryLabel": "延伸閱讀：UDN",
-      "secondaryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ocV9peWZLcVMtemlLMUZsUWIwWXVOVVVpU29jRmtudjB6ZURyVjBGN2wzdllreUxoLUcyN240T0w4aFh2cHl3QjZWOWRqVVh1?oc=5",
-      "highlights": [
-        "核心事件焦點：LaLaport 高雄 2027年3月4日開幕 | 產業熱點 | 產業",
-        "區域串連效益：對高雄周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
-          "a": "依「經濟日報」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
