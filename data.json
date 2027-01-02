@@ -1,7 +1,358 @@
 {
-  "updatedAt": "2027-01-01T13:38:33+08:00",
+  "updatedAt": "2027-01-02T13:01:43+08:00",
   "updateSource": "GitHub Actions 每日 08:00 自動更新（36 則即時＋9 則基準）",
   "items": [
+    {
+      "id": "live-5by15biC5bqc5o23-2027-01-02",
+      "grade": "S",
+      "category": "軌道交通",
+      "region": "全台",
+      "date": "2027-01-02",
+      "milestone": "開幕／通車最新進展",
+      "title": "張市府捷運綠線通車跳票 議員黃家齊質疑市府誠信 網友也酸「年底通車，車沒來」",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "張市府捷運綠線通車跳票 議員黃家齊質疑市府誠信 網友也酸「年底通車，車沒來」 &nbsp;&nbsp; 自由時報",
+      "seoTitle": "全台最新焦點！張市府捷運綠線通車跳票 議員黃家齊質疑市府誠信 網友也酸「年底通…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "自由時報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MUHBBSUJGZFhLYWxMMmtJQUtaU1FOelhDSjVfem85alR6N1VfTnR3bHlfY0NUdkoxVTNlOHd4TjNEWmJmcjVGVTdhd0lobGthLTZmNnRKOU5zZ05COVNkM1dUNy0td1l0enfSAW9BVV95cUxPTEItRDIzbVRObGpDSFZTQW9ka0RVQUU1VGJDUklwOFFzNVJrblBadjA0dVgxRU9lRmgzaEZrZWxXRnRlTDVBOHF6aXlYMlZjUF9CRlg1TWg2akdRUTJrRUtMaDVUUjVhOWlrcEE0UEE?oc=5",
+      "sourceLabel": "直達：自由時報 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：張市府捷運綠線通車跳票 議員黃家齊質疑市府誠信 網友也酸「年底通車，車沒來」",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台軌道交通新建設目前最新進度為何？",
+          "a": "依「自由時報」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5qGD5ZyS5o236YGL-2027-01-02",
+      "grade": "S",
+      "category": "軌道交通",
+      "region": "桃園",
+      "date": "2027-01-02",
+      "milestone": "時程關注：2027上半",
+      "title": "桃園捷運綠線北段7站延到2027上半年 卡在號誌程式 通車前還有哪幾關",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "桃園捷運綠線北段7站延到2027上半年 卡在號誌程式 通車前還有哪幾關 &nbsp;&nbsp; 報新聞 Mega News",
+      "seoTitle": "桃園最新焦點！桃園捷運綠線北段7站延到2027上半年 卡在號誌程式 通車前還有…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "報新聞 Mega News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbkNhMjBqcDlUM3czSlZCYU1JWjdQekpmc25pQ3o5eWEwakhQSlRRTWZ4Y01sekZSRG43Q0x0ZlVSQkZlVmpMMEU1QjJzZ2sweHViMk9yQ3dsQkxSVU1mQzc3cE5scmhtQmljSkZqazlFazgySjcyYnNzeXhJLXkzS1BSQm9hRDBjOGNjSjZVYUtWa0Rham9hSWxIVmE5Nm1z?oc=5",
+      "sourceLabel": "直達：報新聞 Mega News 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：桃園捷運綠線北段7站延到2027上半年 卡在號誌程式 通車前還有哪幾關",
+        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項桃園軌道交通新建設目前最新進度為何？",
+          "a": "依「報新聞 Mega News」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5qGD5o2357ag57ea-2027-01-02",
+      "grade": "S",
+      "category": "軌道交通",
+      "region": "全台",
+      "date": "2027-01-02",
+      "milestone": "開幕／通車最新進展",
+      "title": "桃捷綠線北段7站改拚上半年通車- 其他",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "桃捷綠線北段7站改拚上半年通車- 其他 &nbsp;&nbsp; 旺得富理財網",
+      "seoTitle": "全台最新焦點！桃捷綠線北段7站改拚上半年通車- 其他｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "旺得富理財網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhWEdTS2FJZUFkdDVRamNvZ2NNNGlIXzFxRl9WYTlvSGx6ZUhjSzhsbERPQW9hQTFzNXhjaFNZWmFmVURkLWl6YThrY2kyZWM4RTl3a0VDZlFVQTJVcmo4SWdEczZHTVlPZ3c?oc=5",
+      "sourceLabel": "直達：旺得富理財網 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：桃捷綠線北段7站改拚上半年通車- 其他",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台軌道交通新建設目前最新進度為何？",
+          "a": "依「旺得富理財網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5Y-w5Lit5o236YGL-2027-01-02",
+      "grade": "S",
+      "category": "軌道交通",
+      "region": "台中",
+      "date": "2027-01-02",
+      "milestone": "時程關注：2026年",
+      "title": "台中捷運2026年運量突破1,843萬人次！跨年單日近7.9萬人次創新高 通車累計已達7,832萬",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "台中捷運2026年運量突破1,843萬人次！跨年單日近7.9萬人次創新高 通車累計已達7,832萬 &nbsp;&nbsp; PChome Online 新聞",
+      "seoTitle": "台中最新焦點！台中捷運2026年運量突破1,843萬人次！跨年單日近7.9萬人…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "PChome Online 新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXM5MDBCT0NwTE9ZUTY1OUhuTmtocVJ4dWdjbVBjRzZLNVlMOXU0Zzg0MndXZllCeUdFcXFRVW1qcU54bG5neXZhZU53N2hnaEdER1VWUS0yb0RIeV9jcmEzTkNDYzFwamdlcjFsN2luTndieUtNQlMzLVJPaTdELXZYYXJfZ1Rv?oc=5",
+      "sourceLabel": "直達：PChome Online 新聞 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：台中捷運2026年運量突破1,843萬人次！跨年單日近7.9萬人次創新高 通車累計已達7,832萬",
+        "區域串連效益：對台中周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有台中軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項台中軌道交通新建設目前最新進度為何？",
+          "a": "依「PChome Online 新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5qGD5o2357ag57ea-2027-01-02",
+      "grade": "S",
+      "category": "軌道交通",
+      "region": "全台",
+      "date": "2027-01-02",
+      "milestone": "開幕／通車最新進展",
+      "title": "桃捷綠線北段7站通車跳票！ 議員質疑市府誠信 捷工局揭延宕原因 | 太報",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "桃捷綠線北段7站通車跳票！ 議員質疑市府誠信 捷工局揭延宕原因 | 太報 &nbsp;&nbsp; LINE TODAY",
+      "seoTitle": "全台最新焦點！桃捷綠線北段7站通車跳票！ 議員質疑市府誠信 捷工局揭延宕原因 …｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "LINE TODAY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ubmRicTVuSU5zS05rQWxsT2dFeWJQZW93NGM2c1RLejVqTW1sRm5rWWVlQXY0RVlYMUx2dzFkTWNPbUI3TU1mWjUzQmFvX3VtUlp2TVdFZG9LZVN3bUtlT0hDS0RzTTZuQXlZZlFhXzI3dXNqb3Z5emZuVQ?oc=5",
+      "sourceLabel": "直達：LINE TODAY 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：桃捷綠線北段7站通車跳票！ 議員質疑市府誠信 捷工局揭延宕原因 | 太報",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台軌道交通新建設目前最新進度為何？",
+          "a": "依「LINE TODAY」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-6auY6ZC15bu25Ly4-2027-01-02",
+      "grade": "A",
+      "category": "軌道交通",
+      "region": "全台",
+      "date": "2027-01-02",
+      "milestone": "每日即時追蹤情報",
+      "title": "高鐵延伸宜、屏 拚4個90分鐘環島網 | 自由電子報",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "高鐵延伸宜、屏 拚4個90分鐘環島網 | 自由電子報 &nbsp;&nbsp; LINE TODAY",
+      "seoTitle": "全台最新焦點！高鐵延伸宜、屏 拚4個90分鐘環島網 | 自由電子報｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "LINE TODAY",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05LW5BMW5naXR2b2VQSXoxYUY2RWdoZ2RvTnRVX3lxd0ZWSW01UEZlUzdKRTBNd2tHZzBPb2hWd041OVZUZmE3cnFMSElGWEI0dHY3bEhR?oc=5",
+      "sourceLabel": "直達：LINE TODAY 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：高鐵延伸宜、屏 拚4個90分鐘環島網 | 自由電子報",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台軌道交通新建設目前最新進度為何？",
+          "a": "依「LINE TODAY」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5YyX5o235Y-v6Z2g-2027-01-02",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "雙北",
+      "date": "2027-01-02",
+      "milestone": "每日即時追蹤情報",
+      "title": "北捷可靠度創30年新高 台北公運獲評全球第一",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "北捷可靠度創30年新高 台北公運獲評全球第一 &nbsp;&nbsp; 報新聞 Mega News",
+      "seoTitle": "雙北最新焦點！北捷可靠度創30年新高 台北公運獲評全球第一｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "報新聞 Mega News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNOVJUcnkySVJLanFqRENOYjhJNUJEdzZyUGlaWTF0Z0lhQ2VTS19qT1phdkFyZDl3bVF5dDE4NnVNS05ub1ktak40QjFXMzJpMFZEamxNRHNleVlfX00tSy1MdElqbnVkMEFzc21CZHVQVDlRLVBCTFlod0dzLXUzNWtjcFVnRFpxUi0yU0dXZTBjalJGNWJIMW5aazZocHU0Y2hTT294Q1Z2Q0hNbnBwazg0UjgyQk9jT0FDcFlDc2g5VnVDWkc2ZUdsX3d1Z3RHVUZqWVM3RlVpcnY4Tm5jaXh6WkQ1TldBWFJyc0k3SEgxbDg0X1p2WnlheGtNRnItRFowdnJVelRHWlBSN0dzUDd1Ni00U0JTcGFTbHR4dlluSFpiYTF1ZU9YN2ZiRGZITWhTZzYwVVRXcVUwVG5Cc1J2VmptanlvdWpHcFk0YWlwUQ?oc=5",
+      "sourceLabel": "直達：報新聞 Mega News 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：北捷可靠度創30年新高 台北公運獲評全球第一",
+        "區域串連效益：對雙北周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有雙北軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項雙北軌道交通新建設目前最新進度為何？",
+          "a": "依「報新聞 Mega News」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-6Zuy5p6X5paX5YWt-2027-01-02",
+      "grade": "B",
+      "category": "新百貨商場",
+      "region": "高雄",
+      "date": "2027-01-02",
+      "milestone": "每日即時追蹤情報",
+      "title": "雲林斗六的Retail Park(零售園區)",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "先前我們曾經分別介紹過台東中興路、高雄鳳&#8230;",
+      "seoTitle": "高雄最新焦點！雲林斗六的Retail Park(零售園區)｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "購物中心情報站 RSS",
+      "sourceUrl": "https://sc2100.com/2027/01/02/douliu-retail-park/",
+      "sourceLabel": "直達：購物中心情報站 RSS 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：雲林斗六的Retail Park(零售園區)",
+        "區域串連效益：對高雄周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有高雄新百貨商場相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項高雄新百貨商場新建設目前最新進度為何？",
+          "a": "依「購物中心情報站 RSS」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5paw5Yqg5Z2h6LO8-2027-01-02",
+      "grade": "B",
+      "category": "新百貨商場",
+      "region": "全台",
+      "date": "2027-01-02",
+      "milestone": "每日即時追蹤情報",
+      "title": "新加坡購物中心介紹｜The Shoppes at Marina Bay Sands (一)：結合國際精品、觀光與綜合度假村的頂級購物中心",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "新加坡金沙購物中心 (The Shopp&#8230;",
+      "seoTitle": "全台最新焦點！新加坡購物中心介紹｜The Shoppes at Marina …｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "購物中心情報站 RSS",
+      "sourceUrl": "https://sc2100.com/2027/01/02/marina-bay-sands1/",
+      "sourceLabel": "直達：購物中心情報站 RSS 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：新加坡購物中心介紹｜The Shoppes at Marina Bay Sands (一)：結合國際精品、觀光與綜合度假村的頂級購物中心",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台新百貨商場相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台新百貨商場新建設目前最新進度為何？",
+          "a": "依「購物中心情報站 RSS」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
     {
       "id": "live-5qGD5ZyS5rCR5Luj-2027-01-01",
       "grade": "S",
@@ -42,33 +393,150 @@
       ]
     },
     {
-      "id": "live-5qGD5ZyS5o236YGL-2027-01-01",
+      "id": "live-5paw5YyX5o236YGL-2027-01-01",
       "grade": "S",
       "category": "軌道交通",
-      "region": "桃園",
+      "region": "雙北",
       "date": "2027-01-01",
-      "milestone": "開幕／通車最新進展",
-      "title": "桃園捷運棕線 BR08 桃園車站在哪？三鐵轉乘、車站位置、通車與最新工程進度",
+      "milestone": "時程關注：2026年",
+      "title": "新北捷運運量雙創新高2026年突破3828萬人次跨年夜疏運逾16萬人次另三鶯線通車半年突破420萬人次",
       "isLive": true,
       "hasRenders": false,
-      "summary": "桃園捷運棕線 BR08 桃園車站在哪？三鐵轉乘、車站位置、通車與最新工程進度 &nbsp;&nbsp; 果仁家",
-      "seoTitle": "桃園最新焦點！桃園捷運棕線 BR08 桃園車站在哪？三鐵轉乘、車站位置、通車與…｜地點、進度與亮點一次看",
+      "summary": "新北捷運運量雙創新高2026年突破3828萬人次跨年夜疏運逾16萬人次另三鶯線通車半年突破420萬人次 &nbsp;&nbsp; 民眾新聞網",
+      "seoTitle": "雙北最新焦點！新北捷運運量雙創新高2026年突破3828萬人次跨年夜疏運逾16…｜地點、進度與亮點一次看",
       "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "果仁家",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUNjdnYWxjMi1TZ1hHYjBuTXJjTU0xcXZ1ZVljcTN6bHZUVUhZZ0MtZGZURnp6dk1KMnB1YkFteGg3QTJ5T1Q2Wkt6SXN1VkRna2lJ?oc=5",
-      "sourceLabel": "直達：果仁家 原文報導",
+      "sourceName": "民眾新聞網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBveVY4M1RiQS1TUWZ6dlRBbFJWYUVBdjVYeUpGcXJvV1FadVhlU0xDWlVoQjVMSUZ4aktTVXdsVVFfTlNIOGdkb3p6Tzd5cDh0V2lwTw?oc=5",
+      "sourceLabel": "直達：民眾新聞網 原文報導",
       "secondaryLabel": "",
       "secondaryUrl": "",
       "highlights": [
-        "核心事件焦點：桃園捷運棕線 BR08 桃園車站在哪？三鐵轉乘、車站位置、通車與最新工程進度",
-        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "核心事件焦點：新北捷運運量雙創新高2026年突破3828萬人次跨年夜疏運逾16萬人次另三鶯線通車半年突破420萬人次",
+        "區域串連效益：對雙北周邊生活圈與商圈影響",
         "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+        "延伸內鏈：串連站內既有雙北軌道交通相關專題"
       ],
       "faqs": [
         {
-          "q": "這項桃園軌道交通新建設目前最新進度為何？",
-          "a": "依「果仁家」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+          "q": "這項雙北軌道交通新建設目前最新進度為何？",
+          "a": "依「民眾新聞網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5Y-w5Y2X6ZC16Lev-2027-01-01",
+      "grade": "S",
+      "category": "軌道交通",
+      "region": "台南",
+      "date": "2027-01-01",
+      "milestone": "開幕／通車最新進展",
+      "title": "台南鐵路地下化今晚通車！總統賴清德出席見證歷史：再次向拆遷居民致歉",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "台南鐵路地下化今晚通車！總統賴清德出席見證歷史：再次向拆遷居民致歉 &nbsp;&nbsp; 三立新聞",
+      "seoTitle": "台南最新焦點！台南鐵路地下化今晚通車！總統賴清德出席見證歷史：再次向拆遷居民致…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "三立新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9DYWt2ZHdvSk5TMGhoSzZvZUhfYnZqX2dpMHpreTJvZ25fNmh6TWhWc1NTTjJwM3dUdjF6cFJwdnNDeGE1Z2NtZdIBTEFVX3lxTE9tN0pTdkFtZ0NpVVE1dlZ3Q2VjcEgtVkxYbUQ2Wm8zS1FPTUUwMW5TVHZDa3hYVW1Xb3owdTF3ZHBUYUxfX1ViM2pjbDM?oc=5",
+      "sourceLabel": "直達：三立新聞 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：台南鐵路地下化今晚通車！總統賴清德出席見證歷史：再次向拆遷居民致歉",
+        "區域串連效益：對台南周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有台南軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項台南軌道交通新建設目前最新進度為何？",
+          "a": "依「三立新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5Y-w5Lit6Leo5bm0-2027-01-01",
+      "grade": "S",
+      "category": "軌道交通",
+      "region": "台中",
+      "date": "2027-01-01",
+      "milestone": "開幕／通車最新進展",
+      "title": "台中跨年近8萬人搭中捷 單日運量創通車5年新高",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "台中跨年近8萬人搭中捷 單日運量創通車5年新高 &nbsp;&nbsp; ETtoday新聞雲",
+      "seoTitle": "台中最新焦點！台中跨年近8萬人搭中捷 單日運量創通車5年新高｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "ETtoday新聞雲",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Z3drNDBjT1BKUl9CVURhUmNxOVRRLXpGOVZZRXJlNm1VOUUyX0FGUnByVkxnTDNkYlBwMF9yS1U4a1ZkN0JtSXJXTmZIWkl6YXpPdlZhYmEtNVBWcmfSAUtBVV95cUxOdW1BSjFWTGduY0U2ZTRBSUJuMVc0UFNrOTZuUzJhV1g4RFhRQ2hjNk1pR0pKNGtZLVpUdFdCXzJ5VnloejlQRTdxTWs?oc=5",
+      "sourceLabel": "直達：ETtoday新聞雲 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：台中跨年近8萬人搭中捷 單日運量創通車5年新高",
+        "區域串連效益：對台中周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有台中軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項台中軌道交通新建設目前最新進度為何？",
+          "a": "依「ETtoday新聞雲」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-6Leo5a6M5bm05qGD-2027-01-01",
+      "grade": "S",
+      "category": "軌道交通",
+      "region": "全台",
+      "date": "2027-01-01",
+      "milestone": "開幕／通車最新進展",
+      "title": "跨完年桃捷綠線仍未通車！網翻選舉公報：張善政第一項政見已跳票",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "跨完年桃捷綠線仍未通車！網翻選舉公報：張善政第一項政見已跳票 &nbsp;&nbsp; 自由時報",
+      "seoTitle": "全台最新焦點！跨完年桃捷綠線仍未通車！網翻選舉公報：張善政第一項政見已跳票｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "自由時報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdmVtbUJjamFvQWtOZzZIMnIzd0NZZHV3RWZhVHdBeXhiVHgyc1BqT3JoM1I3QXd0VFpVclhLZkxSSF9kWE9CbjhKemhFQTUxQVJwTFkxVHlRakNuX29GYWRTX3RFT1plc2fSAW9BVV95cUxQTTJYRlNmeC1YRWRMV3d3OGE3RVFqUHJ0eWdJbzhuOGpOSUNaU2RpRVNXUXdySi1jVVB6RGJuSTZQQ2t4MDVlZXdRSFNmZlFTLTlCRFBNRkZ4NFpMUm1ibDk2Y1ZoNE1fVThWUWxyV2c?oc=5",
+      "sourceLabel": "直達：自由時報 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：跨完年桃捷綠線仍未通車！網翻選舉公報：張善政第一項政見已跳票",
+        "區域串連效益：對全台周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有全台軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項全台軌道交通新建設目前最新進度為何？",
+          "a": "依「自由時報」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -120,123 +588,6 @@
       ]
     },
     {
-      "id": "live-5Y-w54Gj55-l5ZCN-2027-01-01",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "全台",
-      "date": "2027-01-01",
-      "milestone": "開幕／通車最新進展",
-      "title": "台灣知名百貨公司正式熄燈！經營51年退場改建、還有5間新開幕， 全台購物中心洗牌名單一次看",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "台灣知名百貨公司正式熄燈！經營51年退場改建、還有5間新開幕， 全台購物中心洗牌名單一次看 &nbsp;&nbsp; 風傳媒",
-      "seoTitle": "全台最新焦點！台灣知名百貨公司正式熄燈！經營51年退場改建、還有5間新開幕， …｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "風傳媒",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rd244eFV4UHVNZzB1SmNnOHpWR0N1OTdIc05lTWM3a3hxWHN5cWxObEkwaU93NUtTOGhsZmhER1BEaUJLc09qakFuSXVrQmNf?oc=5",
-      "sourceLabel": "直達：風傳媒 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：台灣知名百貨公司正式熄燈！經營51年退場改建、還有5間新開幕， 全台購物中心洗牌名單一次看",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台新百貨商場新建設目前最新進度為何？",
-          "a": "依「風傳媒」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5riF6YKB5rSy6Zqb-2027-01-01",
-      "grade": "S",
-      "category": "國際飯店 Pipeline",
-      "region": "全台",
-      "date": "2027-01-01",
-      "milestone": "開幕／通車最新進展",
-      "title": "清邁洲際「蘭納古宅」新開幕！49間客房亮相 推房門直通泳池",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "清邁洲際「蘭納古宅」新開幕！49間客房亮相 推房門直通泳池 &nbsp;&nbsp; ETtoday旅遊雲",
-      "seoTitle": "全台最新焦點！清邁洲際「蘭納古宅」新開幕！49間客房亮相 推房門直通泳池｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "ETtoday旅遊雲",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4SGhjOGotSU1PQWw2bkg0X3NtRWs1V0EtdUE4c2NISE43R2p0RlFIVk5zaUZ0Y1o4Y3FwU1ZVQm52S0NOYUxQNktkRDNQQ2pxRS1QRW1GN0FyZ9IBT0FVX3lxTE9EWEhFSXAwZmlxQ1lFUE8zNHFVb182MTlJRDhnbmJ5NmtvTWpBQ1NETFlIYjRnVl81aFF1ZzdEeFVobWxlamV4c3ZDMlU2RGc?oc=5",
-      "sourceLabel": "直達：ETtoday旅遊雲 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：清邁洲際「蘭納古宅」新開幕！49間客房亮相 推房門直通泳池",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台國際飯店 Pipeline相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台國際飯店 Pipeline新建設目前最新進度為何？",
-          "a": "依「ETtoday旅遊雲」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-6Leo5bm054Sh5Lq6-2027-01-01",
-      "grade": "S",
-      "category": "國際飯店 Pipeline",
-      "region": "全台",
-      "date": "2027-01-01",
-      "milestone": "每日即時追蹤情報",
-      "title": "跨年無人機秀！漢神洲際加碼抽iPhone DUO、球員簽名球",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "跨年無人機秀！漢神洲際加碼抽iPhone DUO、球員簽名球 &nbsp;&nbsp; PChome Online 新聞",
-      "seoTitle": "全台最新焦點！跨年無人機秀！漢神洲際加碼抽iPhone DUO、球員簽名球｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "PChome Online 新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdEJ6T3dFY0h4OWUtWldRYWZxUkRCU1kxV3E2SjhXQ29tcWVkYU5FS2pTR1pHU1M4aUpuNGRuMi1kVU1wS0NZbnpTQTN6VFE5VlZPd2hRSnh3YjZwazdWeEpnR29JVko5aUhLa1E1NkpWSjNqMFhHTkN5NzZtdDlwa2o2WGNmenFBRWU4MjQ1anBtems?oc=5",
-      "sourceLabel": "直達：PChome Online 新聞 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：跨年無人機秀！漢神洲際加碼抽iPhone DUO、球員簽名球",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台國際飯店 Pipeline相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台國際飯店 Pipeline新建設目前最新進度為何？",
-          "a": "依「PChome Online 新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
       "id": "live-5Z-66ZqG5o236YGL-2027-01-01",
       "grade": "A",
       "category": "軌道交通",
@@ -276,25 +627,64 @@
       ]
     },
     {
-      "id": "live-5Lit5o2357ag57ea-2027-01-01",
-      "grade": "A",
+      "id": "live-5paw5YyX5o236YGL-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "雙北",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "新北捷運運量創新高！跨年夜疏運逾16萬人次",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "新北捷運運量創新高！跨年夜疏運逾16萬人次 &nbsp;&nbsp; 勁報",
+      "seoTitle": "雙北最新焦點！新北捷運運量創新高！跨年夜疏運逾16萬人次｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "勁報",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53VzlvU3dWRDBTOGIydmE0Rm1Ibi0zQ0lOZVdFQjRjRE1lZ193eDBrNGtnNnU0a0U1bC1TdkNFU0k5djdPYWNxTm1nQXNXNmNqX1BRdWkxSDdlWDZMcjNacg?oc=5",
+      "sourceLabel": "直達：勁報 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：新北捷運運量創新高！跨年夜疏運逾16萬人次",
+        "區域串連效益：對雙北周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有雙北軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項雙北軌道交通新建設目前最新進度為何？",
+          "a": "依「勁報」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5Lit5o236Leo5bm0-2027-01-01",
+      "grade": "B",
       "category": "軌道交通",
       "region": "全台",
       "date": "2027-01-01",
-      "milestone": "每日即時追蹤情報",
-      "title": "中捷綠線延伸大坑、彰化環評初審過關| 中彰投| 地方",
+      "milestone": "時程關注：2026年",
+      "title": "中捷跨年運量近7.9萬人次創新高2026年全年運量突破1843萬人次- 社會新聞",
       "isLive": true,
       "hasRenders": false,
-      "summary": "中捷綠線延伸大坑、彰化環評初審過關| 中彰投| 地方 &nbsp;&nbsp; UDN",
-      "seoTitle": "全台最新焦點！中捷綠線延伸大坑、彰化環評初審過關| 中彰投| 地方｜地點、進度與亮點一次看",
+      "summary": "中捷跨年運量近7.9萬人次創新高2026年全年運量突破1843萬人次- 社會新聞 &nbsp;&nbsp; PChome Online 新聞",
+      "seoTitle": "全台最新焦點！中捷跨年運量近7.9萬人次創新高2026年全年運量突破1843萬…｜地點、進度與亮點一次看",
       "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55MzhFb3hJMS1JWU5mY0I2NmpRYzQ2bXlubFJucGFCS1JXSERUblBLOTlvS3hKcGJ4bnJ5ZDg4d3ZIdGJxeFVUMGx0NW5WSGM0?oc=5",
-      "sourceLabel": "直達：UDN 原文報導",
-      "secondaryLabel": "延伸閱讀：自由時報",
-      "secondaryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9meEppMFQtVFFYTkY3SGVvT1kxak0zYnNaSXNQMzN6UlVYY3Z4ZkNmNHNoS0YyTDhPa3g2dXNGbVQxRFlqY180eWNQWE5HdGlBNFBpZXBpN00yS3J4YnJKSkxFOFbSAWpBVV95cUxPNWJYQXRQSm4tWThSeV94azBxeGREcm5Wa3VSNGIzMFgtMVNVcjFJNUl6UFlLMW5wMzJHeV84bUUtR25fdURnX21HeldRNkVWREozZjNwLVRla096bEx5NFg3aG1GSlBQQVRR?oc=5",
+      "sourceName": "PChome Online 新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZElJQUQxRjRFZm1WNFR5STV4Q2hNOS1jb2R5NDdvWUVvVC0xTUpvNUhGdVJER2R1SFhzOTc5Q1hDNURVdHdrUlN2OXBlMFlIcDF0RS1mYzktN3dEV3IzOHpnR2pmc0VubGlrTzN1UTFPYlV2VEZ5VmNIQWc2d0JwVWtUTjlYTzRHMWF1QQ?oc=5",
+      "sourceLabel": "直達：PChome Online 新聞 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
       "highlights": [
-        "核心事件焦點：中捷綠線延伸大坑、彰化環評初審過關| 中彰投| 地方",
+        "核心事件焦點：中捷跨年運量近7.9萬人次創新高2026年全年運量突破1843萬人次- 社會新聞",
         "區域串連效益：對全台周邊生活圈與商圈影響",
         "最新工程／開幕時程與官方設計圖亮點",
         "延伸內鏈：串連站內既有全台軌道交通相關專題"
@@ -302,7 +692,7 @@
       "faqs": [
         {
           "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「UDN」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+          "a": "依「PChome Online 新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -324,12 +714,12 @@
       "title": "新北捷運跨年夜破16萬人次 2026總運量也創新高",
       "isLive": true,
       "hasRenders": false,
-      "summary": "新北捷運跨年夜破16萬人次 2026總運量也創新高 &nbsp;&nbsp; Rti 中央廣播電臺",
+      "summary": "新北捷運跨年夜破16萬人次 2026總運量也創新高 &nbsp;&nbsp; 信吉衛視+",
       "seoTitle": "雙北最新焦點！新北捷運跨年夜破16萬人次 2026總運量也創新高｜地點、進度與亮點一次看",
       "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "Rti 中央廣播電臺",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NYXdLWFBHRlBUNXFUVXBhdTN3TmRFQXJJa1JMX096UzRRdG9OeWoxRFNBWEp5VFptX0dmRVA5M1ptX254RUZiWTFNb0JnZFBPakF4NkNaRU8?oc=5",
-      "sourceLabel": "直達：Rti 中央廣播電臺 原文報導",
+      "sourceName": "信吉衛視+",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZTHFLQzJ4ekpPMFR2Qmc4a2EtanB1N1hRUm9SSTFmc0ZFTEV3eGdBTFNManRhaFEzRmJpTTRnQWoxd0g3Q24yV1gzeUx3U2hF?oc=5",
+      "sourceLabel": "直達：信吉衛視+ 原文報導",
       "secondaryLabel": "",
       "secondaryUrl": "",
       "highlights": [
@@ -341,124 +731,7 @@
       "faqs": [
         {
           "q": "這項雙北軌道交通新建設目前最新進度為何？",
-          "a": "依「Rti 中央廣播電臺」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5paw5YyX5o236YGL-2027-01-01",
-      "grade": "B",
-      "category": "軌道交通",
-      "region": "雙北",
-      "date": "2027-01-01",
-      "milestone": "時程關注：2026",
-      "title": "新北捷運2026運量年增2成7 日均破10萬人次跨年夜16萬雙創新高| 大台北| 地方",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "新北捷運2026運量年增2成7 日均破10萬人次跨年夜16萬雙創新高| 大台北| 地方 &nbsp;&nbsp; UDN",
-      "seoTitle": "雙北最新焦點！新北捷運2026運量年增2成7 日均破10萬人次跨年夜16萬雙創…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mTXlqNlZNRWhXNHJIVDZlQk1JM29VSWEzSHMtbUNkNzBSUmpKVC1rMlE0cFRoUUM2cW9DY2YxMk1VSTFTVVZ0NWluZ2dFU0g0?oc=5",
-      "sourceLabel": "直達：UDN 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：新北捷運2026運量年增2成7 日均破10萬人次跨年夜16萬雙創新高| 大台北| 地方",
-        "區域串連效益：對雙北周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有雙北軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項雙北軌道交通新建設目前最新進度為何？",
-          "a": "依「UDN」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5paw5YyX5o236YGL-2027-01-01",
-      "grade": "B",
-      "category": "軌道交通",
-      "region": "雙北",
-      "date": "2027-01-01",
-      "milestone": "時程關注：2026年",
-      "title": "新北捷運全年運量創新高！2026年突破3828萬人次- 尋夢新聞網",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "新北捷運全年運量創新高！2026年突破3828萬人次- 尋夢新聞網 &nbsp;&nbsp; 尋夢園聊天室",
-      "seoTitle": "雙北最新焦點！新北捷運全年運量創新高！2026年突破3828萬人次- 尋夢新聞…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "尋夢園聊天室",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTV09jSmZWRi1mLUVSbEo0WmZtRGlFU0ZVSWlkbG9mOTRCWTlzR0ZIQ3poZ1V2Sy01OS1NenNZU2xpSy1YZXBfWFI2akpfd2ZJSk9xblpzallUQQ?oc=5",
-      "sourceLabel": "直達：尋夢園聊天室 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：新北捷運全年運量創新高！2026年突破3828萬人次- 尋夢新聞網",
-        "區域串連效益：對雙北周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有雙北軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項雙北軌道交通新建設目前最新進度為何？",
-          "a": "依「尋夢園聊天室」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5b2x6Z-z6YeR5puy-2027-01-01",
-      "grade": "B",
-      "category": "國際飯店 Pipeline",
-      "region": "台南",
-      "date": "2027-01-01",
-      "milestone": "每日即時追蹤情報",
-      "title": "影音／金曲歌后艾怡良台南開唱！翻唱艾美懷絲經典 靈魂嗓音全場尖叫",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "影音／金曲歌后艾怡良台南開唱！翻唱艾美懷絲經典 靈魂嗓音全場尖叫 &nbsp;&nbsp; TVBS新聞",
-      "seoTitle": "台南最新焦點！影音／金曲歌后艾怡良台南開唱！翻唱艾美懷絲經典 靈魂嗓音全場尖叫｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "TVBS新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLOTJZNVJ6OWY2TlFJSDRRck9ZRS1Ubm1pWHlXSzdaRF94cFE4eS16OUhSR1hiNE9mMkJGMWRsTDdEcEZvOC1haWEzbHhKamtfS3dXWWVIQ2FEdw?oc=5",
-      "sourceLabel": "直達：TVBS新聞 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：影音／金曲歌后艾怡良台南開唱！翻唱艾美懷絲經典 靈魂嗓音全場尖叫",
-        "區域串連效益：對台南周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有台南國際飯店 Pipeline相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項台南國際飯店 Pipeline新建設目前最新進度為何？",
-          "a": "依「TVBS新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+          "a": "依「信吉衛視+」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -510,6 +783,201 @@
       ]
     },
     {
+      "id": "live-5qGD5ZyS5YWD5pem-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "桃園",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "桃園元旦升旗八德登場 張市長：全力推動4捷運與市立醫院",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "桃園元旦升旗八德登場 張市長：全力推動4捷運與市立醫院 &nbsp;&nbsp; 桃園市政府",
+      "seoTitle": "桃園最新焦點！桃園元旦升旗八德登場 張市長：全力推動4捷運與市立醫院｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "桃園市政府",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40RXFQRnkyZ1N3MnhyTWstS1I5aFBTY2NhUGNKbl9vM0REZVRvaE9kdU0yUEl5dktZMmxCUVp5bFZHY244OUtlT1BDM3dsbHBxVklNMEhENjFXYkloQzE1T0xQb1A4YmhCbjJoZg?oc=5",
+      "sourceLabel": "直達：桃園市政府 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：桃園元旦升旗八德登場 張市長：全力推動4捷運與市立醫院",
+        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項桃園軌道交通新建設目前最新進度為何？",
+          "a": "依「桃園市政府」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5Lit5o236Leo5bm0-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "台中",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "中捷跨年運量近7.9萬人次再創歷史新高！115年全年運量突破1843萬人次",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "中捷跨年運量近7.9萬人次再創歷史新高！115年全年運量突破1843萬人次 &nbsp;&nbsp; 臺中垃圾清運大車隊",
+      "seoTitle": "台中最新焦點！中捷跨年運量近7.9萬人次再創歷史新高！115年全年運量突破18…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "臺中垃圾清運大車隊",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mcnBCUl84YW40bkZFQU1LOFcwdUpJYXNzbTZjSERxV1Y4WWVXeFVpRUFGdWhqTWpyN25aZ2F0bTlVNnlIQ0FuNjRNUUtCQW8xbW01R3FxeEtEYmdqSklBZmRmUXRMMnFQV09Xcg?oc=5",
+      "sourceLabel": "直達：臺中垃圾清運大車隊 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：中捷跨年運量近7.9萬人次再創歷史新高！115年全年運量突破1843萬人次",
+        "區域串連效益：對台中周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有台中軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項台中軌道交通新建設目前最新進度為何？",
+          "a": "依「臺中垃圾清運大車隊」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-6Leo5bm05Lqk6YCa-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "台中",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "跨年交通順暢！中市「捷運＋接駁」奏效 散場人潮1小時內疏運完畢",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "跨年交通順暢！中市「捷運＋接駁」奏效 散場人潮1小時內疏運完畢 &nbsp;&nbsp; 臺中市政府全球資訊網",
+      "seoTitle": "台中最新焦點！跨年交通順暢！中市「捷運＋接駁」奏效 散場人潮1小時內疏運完畢｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "臺中市政府全球資訊網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmYXF0cWVIbWo1aVQtdXFjalJuMWtTYXR4WWtFLXJHd1FCdnlMUEN1S0hRTDgtWmFicGQzbW1nOEZPbGJRZWNRRGFGb0RHVDMtVnphUTJDVHpwZDd2MzBv?oc=5",
+      "sourceLabel": "直達：臺中市政府全球資訊網 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：跨年交通順暢！中市「捷運＋接駁」奏效 散場人潮1小時內疏運完畢",
+        "區域串連效益：對台中周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有台中軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項台中軌道交通新建設目前最新進度為何？",
+          "a": "依「臺中市政府全球資訊網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5b-D57Sv5LqG5bCx-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "桃園",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "心累了，就靠站休息！ 桃園衛生局「心情轉運站」 陪通勤族在趕車路上關照自己的心情",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "心累了，就靠站休息！ 桃園衛生局「心情轉運站」 陪通勤族在趕車路上關照自己的心情 &nbsp;&nbsp; 桃園市政府",
+      "seoTitle": "桃園最新焦點！心累了，就靠站休息！ 桃園衛生局「心情轉運站」 陪通勤族在趕車路…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "桃園市政府",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEcjkyR09QSko2MDJuVXFUbFZsMVdyUzIwMmg4bXFsMEQ0VG4zdWl1eGJpWnZOOWthSkFnbGQ4YWlzdkFCZW9PSHMwRG5vUExIYk9YZzE5ZEI5QzVtZ3ZESzRnellVdWZiVG42akQ5SndtZEMydlE4?oc=5",
+      "sourceLabel": "直達：桃園市政府 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：心累了，就靠站休息！ 桃園衛生局「心情轉運站」 陪通勤族在趕車路上關照自己的心情",
+        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項桃園軌道交通新建設目前最新進度為何？",
+          "a": "依「桃園市政府」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-MTE15bm05bqm5qGD-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "桃園",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "115年度桃園市政府都市發展局工程品質督導小組督導「桃園市桃園區正光路警察宿舍公辦都市更新重建工程」",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "115年度桃園市政府都市發展局工程品質督導小組督導「桃園市桃園區正光路警察宿舍公辦都市更新重建工程」 &nbsp;&nbsp; 桃園市政府",
+      "seoTitle": "桃園最新焦點！115年度桃園市政府都市發展局工程品質督導小組督導「桃園市桃園區…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "桃園市政府",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yZGstQzJuNEs0NXgwRFhmekdCcXR6aUZHdnRjVGwzQmhwZV9hMmZZUFZSeFFoUThGQTFGRGcxekMxel9xZ0VoNXJnTHI4aGlMeDJTU1N4WHRhV3N6bXRiMEFKNE90WndfWkZxSkttSmdkU0RqdkJXVQ?oc=5",
+      "sourceLabel": "直達：桃園市政府 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：115年度桃園市政府都市發展局工程品質督導小組督導「桃園市桃園區正光路警察宿舍公辦都市更新重建工程」",
+        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項桃園軌道交通新建設目前最新進度為何？",
+          "a": "依「桃園市政府」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
       "id": "live-5YWs6Lev5a6i6YGL-2027-01-01",
       "grade": "B",
       "category": "軌道交通",
@@ -537,6 +1005,201 @@
         {
           "q": "這項雙北軌道交通新建設目前最新進度為何？",
           "a": "依「竹塹交通資訊網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5bGP5p2x57ij6ZW3-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "桃園",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "屏東縣長治鄉鄉民陳清長死亡公告",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "屏東縣長治鄉鄉民陳清長死亡公告 &nbsp;&nbsp; 桃園市龍潭區公所",
+      "seoTitle": "桃園最新焦點！屏東縣長治鄉鄉民陳清長死亡公告｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "桃園市龍潭區公所",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsNF9qWWFHTGhyT2o0dFZuWmZvcVkxRzUxR3h5WXRaM1k1YTQ5U0ZBMk1ReUxvcHdZRWl6NjBOR2pObGszZWlBMTV3OUJ5SkhDNkxkR1p4MkZkTGZ2bERpcG9rN1d0WElidWlWTHZKTTc0a2tJ?oc=5",
+      "sourceLabel": "直達：桃園市龍潭區公所 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：屏東縣長治鄉鄉民陳清長死亡公告",
+        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項桃園軌道交通新建設目前最新進度為何？",
+          "a": "依「桃園市龍潭區公所」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5qGD5ZyS5biC5YWr-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "桃園",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "桃園市八德區已故市民許家瑋死亡公告",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "桃園市八德區已故市民許家瑋死亡公告 &nbsp;&nbsp; 桃園市龍潭區公所",
+      "seoTitle": "桃園最新焦點！桃園市八德區已故市民許家瑋死亡公告｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "桃園市龍潭區公所",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UemJoWmlReFZNYXUtSTJlMnB2OEtZWEdYMnJoaU0tUWdkUnJLTnZ2WWYzemt6SVJCdVBQa09fTXVwekZ3TU9abWRTaExTTlBtNWt5UnB1M282cG5Pcmx2Wm1Rcmt0dkNQZEpWcVdCWHpXR1pI?oc=5",
+      "sourceLabel": "直達：桃園市龍潭區公所 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：桃園市八德區已故市民許家瑋死亡公告",
+        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項桃園軌道交通新建設目前最新進度為何？",
+          "a": "依「桃園市龍潭區公所」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-6KGb55Sf56aP5Yip-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "桃園",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "衛生福利部115年12月22日公告修正「食品中污染物質及毒素衛生標準」第6條及第3條附表一",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "衛生福利部115年12月22日公告修正「食品中污染物質及毒素衛生標準」第6條及第3條附表一 &nbsp;&nbsp; 桃園市龜山區公所",
+      "seoTitle": "桃園最新焦點！衛生福利部115年12月22日公告修正「食品中污染物質及毒素衛生…｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "桃園市龜山區公所",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PS3B4Qjh3Mjk1enpBb3hUYUlLaF9JTVVaaXV5VTFTbzFwOGxLRjVlVWJJSjI5QXY2XzdlTHJ6UEtqeVRTRGZycnU3SWRlc2ZkY0FIYXg4OGhFU2VtT1VZR0J3ZjdSM1JvS3ZiRE5uV1lsWUp5?oc=5",
+      "sourceLabel": "直達：桃園市龜山區公所 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：衛生福利部115年12月22日公告修正「食品中污染物質及毒素衛生標準」第6條及第3條附表一",
+        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項桃園軌道交通新建設目前最新進度為何？",
+          "a": "依「桃園市龜山區公所」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5qqU5LiN5L2P55qE-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "桃園",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "「檔不住的好奇心－桃園藝文場館的前世今生」檔案應用展",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "「檔不住的好奇心－桃園藝文場館的前世今生」檔案應用展 &nbsp;&nbsp; 桃園市龜山區公所",
+      "seoTitle": "桃園最新焦點！「檔不住的好奇心－桃園藝文場館的前世今生」檔案應用展｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "桃園市龜山區公所",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sMzZQQmZjRFNOalB1Y3Jnei1hU2xzX2JOdDFuaVpKNnozWlNxejd6ZGpFSkVodDRMUjkwVmVqRmF3STBRbDQ0SkI2UWRKdGtvR2JXWlRWOFN6UUVXRDFiMmh2WHN4bWhkTWpib2F3TUhFcDc1?oc=5",
+      "sourceLabel": "直達：桃園市龜山區公所 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：「檔不住的好奇心－桃園藝文場館的前世今生」檔案應用展",
+        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項桃園軌道交通新建設目前最新進度為何？",
+          "a": "依「桃園市龜山區公所」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-56We5piO5Lmf5L6G-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "台中",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "神明也來站導護！台中首創Q版神明行人燈 陪你安心過馬路",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "神明也來站導護！台中首創Q版神明行人燈 陪你安心過馬路 &nbsp;&nbsp; 臺中市政府全球資訊網",
+      "seoTitle": "台中最新焦點！神明也來站導護！台中首創Q版神明行人燈 陪你安心過馬路｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "臺中市政府全球資訊網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tN0FpeGpmdTJ0R3Q3elZ1LVpKMzlYMl9qNXdPSTVWNE1HLW56Q1VYb2Q0aHhMZmVOQk84U25qUlRwNFRUcnpLbXlJNVhrQ2t5SUE?oc=5",
+      "sourceLabel": "直達：臺中市政府全球資訊網 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：神明也來站導護！台中首創Q版神明行人燈 陪你安心過馬路",
+        "區域串連效益：對台中周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有台中軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項台中軌道交通新建設目前最新進度為何？",
+          "a": "依「臺中市政府全球資訊網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
@@ -588,6 +1251,84 @@
       ]
     },
     {
+      "id": "live-MTE15bm0MTHmnIgx-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "桃園",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "115年11月10日桃稅蘆字第1154419506號公告",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "115年11月10日桃稅蘆字第1154419506號公告 &nbsp;&nbsp; 桃園市政府地方稅務局",
+      "seoTitle": "桃園最新焦點！115年11月10日桃稅蘆字第1154419506號公告｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "桃園市政府地方稅務局",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2RFZnZWxGSWJBY0V0bTM3dVFEMGVNVlh2Q2pfWVJCVWhta3ducUttTzFqNmdDZy1pNlZxajQ5WnBvWDlwTFBrUVpBS1owbkltdmY1YnJlLWtwbHlCWlJtNGROcEt4T184OU5UMDVJQmFyRnhOWGlJbWRB?oc=5",
+      "sourceLabel": "直達：桃園市政府地方稅務局 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：115年11月10日桃稅蘆字第1154419506號公告",
+        "區域串連效益：對桃園周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有桃園軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項桃園軌道交通新建設目前最新進度為何？",
+          "a": "依「桃園市政府地方稅務局」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
+      "id": "live-5rib6LyV56S-5Y2A-2027-01-01",
+      "grade": "B",
+      "category": "軌道交通",
+      "region": "台中",
+      "date": "2027-01-01",
+      "milestone": "每日即時追蹤情報",
+      "title": "減輕社區負擔 中市家戶廚餘進焚化廠免收費延至115年底",
+      "isLive": true,
+      "hasRenders": false,
+      "summary": "減輕社區負擔 中市家戶廚餘進焚化廠免收費延至115年底 &nbsp;&nbsp; 臺中市政府全球資訊網",
+      "seoTitle": "台中最新焦點！減輕社區負擔 中市家戶廚餘進焚化廠免收費延至115年底｜地點、進度與亮點一次看",
+      "renderNote": "文字進度情報（建議搭配官方圖庫）",
+      "sourceName": "臺中市政府全球資訊網",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13NHhaRmJDRzhKc1hnSi1FN3RuNVdPUzVEWVNkaklsRk0xNm5mNzY4cWlhWjZ1dDhqU0tNU29DRjB1eFFXcnZ0dV9jWWlVMFBsc0liM0k3M0szbm0xdFZXdUljazBkOUlrV0lPRnhaRG82Zk1IOE9YNWYzZGowQQ?oc=5",
+      "sourceLabel": "直達：臺中市政府全球資訊網 原文報導",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "highlights": [
+        "核心事件焦點：減輕社區負擔 中市家戶廚餘進焚化廠免收費延至115年底",
+        "區域串連效益：對台中周邊生活圈與商圈影響",
+        "最新工程／開幕時程與官方設計圖亮點",
+        "延伸內鏈：串連站內既有台中軌道交通相關專題"
+      ],
+      "faqs": [
+        {
+          "q": "這項台中軌道交通新建設目前最新進度為何？",
+          "a": "依「臺中市政府全球資訊網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
+        },
+        {
+          "q": "開發案會串連周邊哪些交通或商業機能？",
+          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
+        },
+        {
+          "q": "要從哪裡追蹤後續官方公告？",
+          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
+        }
+      ]
+    },
+    {
       "id": "live-MjAyN-ahg-Wckui3-2027-01-01",
       "grade": "B",
       "category": "軌道交通",
@@ -627,45 +1368,6 @@
       ]
     },
     {
-      "id": "live-5rC05rmz6Leo5bm0-2027-01-01",
-      "grade": "B",
-      "category": "軌道交通",
-      "region": "台中",
-      "date": "2027-01-01",
-      "milestone": "時程關注：2027",
-      "title": "水湳跨年湧30萬人次！180秒煙火秀璀璨迎新 何市長：2027嶄新台中 新年快樂",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "水湳跨年湧30萬人次！180秒煙火秀璀璨迎新 何市長：2027嶄新台中 新年快樂 &nbsp;&nbsp; 臺中市政府全球資訊網",
-      "seoTitle": "台中最新焦點！水湳跨年湧30萬人次！180秒煙火秀璀璨迎新 何市長：2027嶄…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "臺中市政府全球資訊網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaZWx0Uk9aYmZEZmhjQkZ3SXJhRkZyVVczbzFtdG5yWEd5ak0wanQwS3FtcUs1dkVfLU5ySFM4NHh1TTBTYTgzTkZlWGVqZGt1Ylcyb1pvOVdkcXlBYi1v?oc=5",
-      "sourceLabel": "直達：臺中市政府全球資訊網 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：水湳跨年湧30萬人次！180秒煙火秀璀璨迎新 何市長：2027嶄新台中 新年快樂",
-        "區域串連效益：對台中周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有台中軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項台中軌道交通新建設目前最新進度為何？",
-          "a": "依「臺中市政府全球資訊網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
       "id": "live-5Y-w54Gj5Y-I5pyJ-2026-12-31",
       "grade": "S",
       "category": "軌道交通",
@@ -693,708 +1395,6 @@
         {
           "q": "這項全台軌道交通新建設目前最新進度為何？",
           "a": "依「風傳媒」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-55uu5qiZMjAzNOW5-2026-12-31",
-      "grade": "S",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "時程關注：2034年通車",
-      "title": "目標2034年通車！高捷黃線Y8站南側啟動前置工程 全線進度一次看",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "目標2034年通車！高捷黃線Y8站南側啟動前置工程 全線進度一次看 &nbsp;&nbsp; 好房網News",
-      "seoTitle": "全台最新焦點！目標2034年通車！高捷黃線Y8站南側啟動前置工程 全線進度一次…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "好房網News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pTkVRTEFLcGtwMmdxNjFiYUV4eFpFM2JicWhYbGxjX1B2NkdtczM2MldBY2RBN21qYTlzdHJORFJnV2VfcEVtT0hfTVBBRklvcHQtMlczejVqbU1zWHBfTVUyU1FESlhHOFd30gFwQVVfeXFMTW9qcmluQzJBaXVrUHFkQkl3U3p1a21JbW9neEtyZ2M3ZlZod19CeTBQa0xIbmEza21aeXIzZ09jUWxQQXpzOEZsOFBrUDluMF9XNk9SNllMY1BOTmMyTTlYX2hYVURuRE5HV2dLZ1VhNA?oc=5",
-      "sourceLabel": "直達：好房網News 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：目標2034年通車！高捷黃線Y8站南側啟動前置工程 全線進度一次看",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「好房網News」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-c3RhbmRvaWzlj7Dn-2026-12-31",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "雙北",
-      "date": "2026-12-31",
-      "milestone": "開幕／通車最新進展",
-      "title": "STAND OIL 台灣第二間門市插旗信義區！進駐新光三越 A11，開幕優惠、滿額抽獎一次看",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "STAND OIL 台灣第二間門市插旗信義區！進駐新光三越 A11，開幕優惠、滿額抽獎一次看 &nbsp;&nbsp; Marie Claire 美麗佳人",
-      "seoTitle": "雙北最新焦點！STAND OIL 台灣第二間門市插旗信義區！進駐新光三越 A1…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "Marie Claire 美麗佳人",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNa2JfX1BMVV9EY1BJQzlLLXZMb1I5N0JQdktwY1p0cC1UbzBoNGtNUnVqR2FJUkt3X0Exdkp0QmlZYm90MkhHd1h6cS1GZTRHNDZoUTY1d0tiLWZlV1E?oc=5",
-      "sourceLabel": "直達：Marie Claire 美麗佳人 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：STAND OIL 台灣第二間門市插旗信義區！進駐新光三越 A11，開幕優惠、滿額抽獎一次看",
-        "區域串連效益：對雙北周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有雙北新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項雙北新百貨商場新建設目前最新進度為何？",
-          "a": "依「Marie Claire 美麗佳人」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5pC25pS75pyq5L6G-2026-12-31",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "開幕／通車最新進展",
-      "title": "搶攻未來十年新世代商機！新光三越A11「HYPERBASE 盛大開幕",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "搶攻未來十年新世代商機！新光三越A11「HYPERBASE 盛大開幕 &nbsp;&nbsp; 理財周刊",
-      "seoTitle": "全台最新焦點！搶攻未來十年新世代商機！新光三越A11「HYPERBASE 盛大…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "理財周刊",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gVBVV95cUxPVHBqVm1ZUi1MSmpINktfQ19FS1d1MnZhTzRURFJadlJpdjl0VHcyMi1sV3VDc2pvbzZ4RGhORmp3dkZTOW9YZG1rMGlEVEM0S2pXVkdOemQ3VWZVYzFqQkZQeF9QUWo3SHZhbzR0TDFxUU9WNXBxX0RUc3duckhieFZVSlc3OXd5d0hhQkFjbWZPNzJ3QjZyc0lWQXNGWTAyMHJsa2Q4OG5JdjA1SFhmb1dldmsxdlBsZUJINHVuOWQzUHhuVHppVEdOYzk3MDBnbmFCYUV2ajhKTU1YckJpZEo2WWNhVGY2RS1Ld0lCY1JQQkVweXYwYnJUYnBwMDRLVENzRzVzOEwzZ1hvcjJCTFkxSGNsM3k3T2VjNFdyZklob3BOdW1sQ1hFRVJ1OFFORndCVzI5ZFNmbkI4cm92VUZsdFdpZzVGUy1DLUxNTUpqYzQtdnYtejczUjYya3Z6N2Q3ZVlsaVhidklKRExLbzJkblZYdllXYmNFVlVsRHlSMUxKd3c1OWtzUjhvZm83aU9SRUFnOWJVSjEwZUt6anBITWZSRkNqLVl4WnhrQzBvLWpqdG8xVWJYNnp3Q1FRNGRERno3Mk5ERFNadzhiRHhkRU03WENpSEgzQm1YVU4wR1NRRVl5aVQzZkZFRGRYeXUzLWZWTURHRE54SjVnVVkydUYxeVNBTjRBOFU2V3VxRjlfbmRYZ3NTYk1OeE1UcjlDRUcydlFSb2JYSmhmYUk4b1JORGlVNUtPVUVXc0xnUXQ4bXpJZ3AxdU5ZaVBEekNHeXBBd2RwdUcwWDFSZGZwWHNKeFZiRmlzQ0ZEZExESER3UmVmVFJQNWY5QnVtM3ZBOGpxdEtyaWJaUE1aUTZBVEVpZUpPbGYyRnY0eUFnUTd5OTVYNVBYS2dWZEt6c1RFbVhFZlpvMkFKQVRPTkZ0d3ZMUWdwUnBaY2xuZnRKY19TNHg1WFJHRmdTcUY2MHc?oc=5",
-      "sourceLabel": "直達：理財周刊 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：搶攻未來十年新世代商機！新光三越A11「HYPERBASE 盛大開幕",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台新百貨商場新建設目前最新進度為何？",
-          "a": "依「理財周刊」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5oqK6aaW54i-6IGW-2026-12-31",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "雙北",
-      "date": "2026-12-31",
-      "milestone": "開幕／通車最新進展",
-      "title": "把首爾聖水洞的逛街體驗帶進信義區！新光三越A11 B1 HYPERBASE 新世代潮流磁場盛大開幕",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "把首爾聖水洞的逛街體驗帶進信義區！新光三越A11 B1 HYPERBASE 新世代潮流磁場盛大開幕 &nbsp;&nbsp; JUKSY 街星",
-      "seoTitle": "雙北最新焦點！把首爾聖水洞的逛街體驗帶進信義區！新光三越A11 B1 HYPE…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "JUKSY 街星",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjTDgwOXBMME1TOEt4QWZadzhaUkVvUllMR2h5TGtqQ2F6XzJoV3h0NjVRTEFLQ0tkZ0pWMXVHRFRRNUlvaEg4aXd1Mnc?oc=5",
-      "sourceLabel": "直達：JUKSY 街星 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：把首爾聖水洞的逛街體驗帶進信義區！新光三越A11 B1 HYPERBASE 新世代潮流磁場盛大開幕",
-        "區域串連效益：對雙北周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有雙北新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項雙北新百貨商場新建設目前最新進度為何？",
-          "a": "依「JUKSY 街星」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-6Z-T5ZyL5YyF5YyF-2026-12-31",
-      "grade": "S",
-      "category": "新百貨商場",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "開幕／通車最新進展",
-      "title": "韓國包包品牌STAND OIL進駐新光三越A11！台灣首間百貨門市開幕優惠、5款人氣包鞋推薦一次看- 文章",
-      "isLive": true,
-      "hasRenders": true,
-      "summary": "韓國包包品牌STAND OIL進駐新光三越A11！台灣首間百貨門市開幕優惠、5款人氣包鞋推薦一次看- 文章 &nbsp;&nbsp; Dream & Hunter",
-      "seoTitle": "全台最新焦點！韓國包包品牌STAND OIL進駐新光三越A11！台灣首間百貨門…｜地點、進度與亮點一次看",
-      "renderNote": "原文高機率含模擬圖或現場進度圖",
-      "sourceName": "Dream & Hunter",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcElvcjVrbUh2aGJJbDVnMDFxbGxBc2lvUXhTS2ZwWkZkUlhyMTNtSlNlSFZsbnlmRlJYUUdUOTNxbTV1NDlZTXFHcWY4eDZiaDlIQmZLVjZ0bHpjQUllVlVpWHVJMEs0RmVuRVJTZ25CYXE4RWgwNzJYVXRMV0lyaA?oc=5",
-      "sourceLabel": "直達：Dream & Hunter 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：韓國包包品牌STAND OIL進駐新光三越A11！台灣首間百貨門市開幕優惠、5款人氣包鞋推薦一次看- 文章",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台新百貨商場相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台新百貨商場新建設目前最新進度為何？",
-          "a": "依「Dream & Hunter」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5Y-w5Lit55m-6LKo-2026-12-31",
-      "grade": "S",
-      "category": "國際飯店 Pipeline",
-      "region": "台中",
-      "date": "2026-12-31",
-      "milestone": "每日即時追蹤情報",
-      "title": "台中百貨首推跨年無人機秀 漢神洲際攜手國際級光舞迎新年",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "台中百貨首推跨年無人機秀 漢神洲際攜手國際級光舞迎新年 &nbsp;&nbsp; 壹蘋新聞網",
-      "seoTitle": "台中最新焦點！台中百貨首推跨年無人機秀 漢神洲際攜手國際級光舞迎新年｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "壹蘋新聞網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvTFltd0pXMmkwb3k2THplU2ZWM1FZRU5Tcl9HTnhBOG1DcjBkOGp0QnpUTGNtQ2E5ZmVnUEpJeExlSl9pa052b1E1YVczUEgwZjhWQUkxLW1Mek5ISDZBX0pla3pOV0RtYVBia2FMa3JHa1RXTV9ZVlVVVXJjdw?oc=5",
-      "sourceLabel": "直達：壹蘋新聞網 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：台中百貨首推跨年無人機秀 漢神洲際攜手國際級光舞迎新年",
-        "區域串連效益：對台中周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有台中國際飯店 Pipeline相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項台中國際飯店 Pipeline新建設目前最新進度為何？",
-          "a": "依「壹蘋新聞網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-6Iqx6JOu6YGg6ZuE-2026-12-31",
-      "grade": "S",
-      "category": "國際飯店 Pipeline",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "每日即時追蹤情報",
-      "title": "花蓮遠雄悅來加入洲際酒店集團！全台首家洲至奢選 山海美景迎國際旅客 | 鏡新聞",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "花蓮遠雄悅來加入洲際酒店集團！全台首家洲至奢選 山海美景迎國際旅客 | 鏡新聞 &nbsp;&nbsp; LINE TODAY",
-      "seoTitle": "全台最新焦點！花蓮遠雄悅來加入洲際酒店集團！全台首家洲至奢選 山海美景迎國際旅…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "LINE TODAY",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8taHJiQmktdjlscG14SmlXU05XUzZNZl9ZQndSZzdkbkdkOERSR05YdmhPNzkzUlotUTdCaGVRMUpVUk1jdlJhUWR1VFM5R2M2YmZhbV93?oc=5",
-      "sourceLabel": "直達：LINE TODAY 原文報導",
-      "secondaryLabel": "延伸閱讀：鏡週刊Mirror Media",
-      "secondaryUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xODZUeklYbFp1ZGd4MnI0UXkzeUZSVnpIelZZOEZOdmw4c1dFaEpRRWtlUk9adFJKU1VQckZtY3c1UjhTR2dSczRnVTZtWGR5a19jZHpCQnctUzFwYS1vT1VrazFMSW8?oc=5",
-      "highlights": [
-        "核心事件焦點：花蓮遠雄悅來加入洲際酒店集團！全台首家洲至奢選 山海美景迎國際旅客 | 鏡新聞",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台國際飯店 Pipeline相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台國際飯店 Pipeline新建設目前最新進度為何？",
-          "a": "依「LINE TODAY」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-MjAyN-WPsOWMl-i3-2026-12-31",
-      "grade": "S",
-      "category": "國際飯店 Pipeline",
-      "region": "雙北",
-      "date": "2026-12-31",
-      "milestone": "時程關注：2027 ",
-      "title": "2027 台北跨年餐廳優惠一次看！湊湊火鍋、臺北洲際酒店邊吃邊賞101 煙火青花驕開到元旦凌晨3 點",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "2027 台北跨年餐廳優惠一次看！湊湊火鍋、臺北洲際酒店邊吃邊賞101 煙火青花驕開到元旦凌晨3 點 &nbsp;&nbsp; 上報Up Media",
-      "seoTitle": "雙北最新焦點！2027 台北跨年餐廳優惠一次看！湊湊火鍋、臺北洲際酒店邊吃邊賞…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "上報Up Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBReEU3b1ZsbjdhNGZoTU55RXRPemdubm01SU95Sm1CR2lhSm1pdHM4ZzRUalNVWkNwLUpMZER3RjhFUTZZZFd1NmEzQnVENlpvalJiakZCM0hiUXc?oc=5",
-      "sourceLabel": "直達：上報Up Media 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：2027 台北跨年餐廳優惠一次看！湊湊火鍋、臺北洲際酒店邊吃邊賞101 煙火青花驕開到元旦凌晨3 點",
-        "區域串連效益：對雙北周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有雙北國際飯店 Pipeline相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項雙北國際飯店 Pipeline新建設目前最新進度為何？",
-          "a": "依「上報Up Media」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5Z-66ZqG5Zub5aSn-2026-12-31",
-      "grade": "A",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "正式動工推進",
-      "title": "基隆四大施政藍圖出爐 捷運一階動工二階接棒 實價登錄透露反差訊號",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "基隆四大施政藍圖出爐 捷運一階動工二階接棒 實價登錄透露反差訊號 &nbsp;&nbsp; 好房網News",
-      "seoTitle": "全台最新焦點！基隆四大施政藍圖出爐 捷運一階動工二階接棒 實價登錄透露反差訊號｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "好房網News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16czNXZVhZQ3Z2YjA1Rk1xNVdLYVZTZkpZeTB5R01yYVhVZkd4T3N2bjBwQUxBMlA3enlndTMtbHY4akZoWXFNdXBDbnJfM3hwQmZiZENkdXB1bWRMNktTMktLWF8wSWlXbHRZ0gFwQVVfeXFMTmJVTlFPNEFLWDlQeVRBUzctTVJiU1dmalVTWnFSdnEyWkpXMmxReWxvcUh4V2RxR1ZKTnN1RFBhc0JCSUxqMXFqOUltSlB3ZUJmWEktamxobk9MOXY1dnRCN0ROVE5JYW1KM05LSl9KZQ?oc=5",
-      "sourceLabel": "直達：好房網News 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：基隆四大施政藍圖出爐 捷運一階動工二階接棒 實價登錄透露反差訊號",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「好房網News」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5Z-66ZqG5biC5bqc-2026-12-31",
-      "grade": "A",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "審查核定最新進度",
-      "title": "基隆市府爭取捷運二階計畫 提報中央核定",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "基隆市府爭取捷運二階計畫 提報中央核定 &nbsp;&nbsp; Yahoo新聞",
-      "seoTitle": "全台最新焦點！基隆市府爭取捷運二階計畫 提報中央核定｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "Yahoo新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNQ3pfeFJYYlpPQUh0cHN5UzhFR0RRenBnek0wNXlOQVZKbG40amU2a2xzcTFoT0lMaG1keXRhQ3VJNjhGSVZhem56R242NUFqYWR0Q1doTE9UUkMydGR4ZzU3R0pBVEhWam9EZUtabUZLdHIzVWl1Q3h2b1FiMk8wUTJvOFZERGNVcmppWWZPVGxDX1VnOU1sQXBTckhYZUw0bDM4Q1I1TS02UkpEUndXZ0Y2N2lYeEJpQnU2c1gybzhMQjNGMlJIU19ZbnZIWEQ4VGlvWjJJWWJwTTRBZHR0eDR5MTY5QTBqSkRyNjZhVXB0WVBRZGNzMzJUb1Y3alhhN3ZfZ3JJSGcwd1JJNEduVlI2TDhFMDhDR1NHWjR5Qy1BSnVEYWpjZVR4RnM?oc=5",
-      "sourceLabel": "直達：Yahoo新聞 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：基隆市府爭取捷運二階計畫 提報中央核定",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「Yahoo新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5Lit5o2357ag57ea-2026-12-31",
-      "grade": "A",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "審查核定最新進度",
-      "title": "中捷綠線延伸環評初審過關 續提大會審議拚加速核定 - 全國廣播M",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "中捷綠線延伸環評初審過關 續提大會審議拚加速核定 &nbsp;&nbsp; 全國廣播M-Radio",
-      "seoTitle": "全台最新焦點！中捷綠線延伸環評初審過關 續提大會審議拚加速核定 - 全國廣播M｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "全國廣播M-Radio",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQS1TbVh5MzdPYmxRYW9sLWZ1NzdSOVdEcTFGaWwweldYTDdYRWtJRXRDbllURjI3TGlldHNhVHI4dERBd2tzcEUxdi11d2IzckJiUlN2eUpvMTIwZF9tWVg2dWhObEhCaUR3TGpNVUp1NFo5Qkt2clR4OG9zdmhGN3ljanJyTVAtd2ZoTlBLTGdHZk9kUE9zWDNjRHNMVVli?oc=5",
-      "sourceLabel": "直達：全國廣播M-Radio 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：中捷綠線延伸環評初審過關 續提大會審議拚加速核定 - 全國廣播M",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「全國廣播M-Radio」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5Z-65o235LqM6ZqO-2026-12-31",
-      "grade": "A",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "審查核定最新進度",
-      "title": "基捷二階「麥金路方案」 今送中央審議謝國樑繼續爭取計畫核定",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "基捷二階「麥金路方案」 今送中央審議謝國樑繼續爭取計畫核定 &nbsp;&nbsp; 匯流新聞網",
-      "seoTitle": "全台最新焦點！基捷二階「麥金路方案」 今送中央審議謝國樑繼續爭取計畫核定｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "匯流新聞網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUV25zcTVMaXI5TzRESWFmLVg5SjdiWUVPeDF6RHppMzJkOUZidkVoSzhCRkhMTy1LR1pwamMyNmJ3eEotYkJHUk53?oc=5",
-      "sourceLabel": "直達：匯流新聞網 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：基捷二階「麥金路方案」 今送中央審議謝國樑繼續爭取計畫核定",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「匯流新聞網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5ZyW6Kej5Y-w54Gj-2026-12-31",
-      "grade": "A",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "每日即時追蹤情報",
-      "title": "圖解》台灣高鐵未來會延伸到哪裡？從宜蘭到屏東，現有車站、 新站規劃與路線一次看",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "圖解》台灣高鐵未來會延伸到哪裡？從宜蘭到屏東，現有車站、 新站規劃與路線一次看 &nbsp;&nbsp; 風傳媒",
-      "seoTitle": "全台最新焦點！圖解》台灣高鐵未來會延伸到哪裡？從宜蘭到屏東，現有車站、 新站規…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "風傳媒",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fSlpJLUVwMVZEaE1hLW91RTVFckFFdUppLUVLMHR4Vl9oblpfZTFneDh1N1R0SllBZ3o4TENxVjdYRDNNQmJCbGRDNVJQa3hF?oc=5",
-      "sourceLabel": "直達：風傳媒 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：圖解》台灣高鐵未來會延伸到哪裡？從宜蘭到屏東，現有車站、 新站規劃與路線一次看",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「風傳媒」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5Lit5o2357ag57ea-2026-12-31",
-      "grade": "A",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "時程關注：2030動工",
-      "title": "中捷綠線延伸彰化拚2030動工 彰東擴大都計先劃24公頃用地送審",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "中捷綠線延伸彰化拚2030動工 彰東擴大都計先劃24公頃用地送審 &nbsp;&nbsp; UDN",
-      "seoTitle": "全台最新焦點！中捷綠線延伸彰化拚2030動工 彰東擴大都計先劃24公頃用地送審｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "UDN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WcHRLZ0Jfb1NQcDVyWmI1cE9DR2ppV2I0MWdNelV3ZDNjcGdtd2JMRDJaQlViWkhId05lMGd5cEUwM0UxQVd3eVcwY2VncF840gFWQVVfeXFMUHQ1M3kzdVdKX2VGS1FQNFhiTWdZNVd3MkV4ZG1rNThTZGg2d0FzZGpRRDhrVTVrMlViY0JKUjdZdkJ6TlBpemVCZ1JSeWU3bTB2YUVUalE?oc=5",
-      "sourceLabel": "直達：UDN 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：中捷綠線延伸彰化拚2030動工 彰東擴大都計先劃24公頃用地送審",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「UDN」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5Z-65o23MumajuWP-2026-12-31",
-      "grade": "A",
-      "category": "軌道交通",
-      "region": "全台",
-      "date": "2026-12-31",
-      "milestone": "審查核定最新進度",
-      "title": "基捷2階可行性研究報告送審",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "基捷2階可行性研究報告送審 &nbsp;&nbsp; Yahoo新聞",
-      "seoTitle": "全台最新焦點！基捷2階可行性研究報告送審｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "Yahoo新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZXZTbWpHMFJWNUpKN282Tl80Y241bnNsTFNrVG1OOGVmRW9rWHRkTWtCOXc1R1NUSVNFYTh5eE5iaURGaUx3VkV1VWdibEctdnhReTZ4VWdlMl8tUTcyV1haMmR0RlB5a21nM3Q3ZUtxQ1hUZFJjWjg2U25SU0dRdV8tSGQyODBfNmQ1WEl3OGxvMWo3anlWUFZBVlI0dXdCdF96ZFpEREdSc3lrV0dQTU5IVldZVlc4dVkzeHM3QmdkR19sVEk1ZWstLXNVbnd0WmhmMnBFdmZSaTY5dnV1dnNUOEo?oc=5",
-      "sourceLabel": "直達：Yahoo新聞 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：基捷2階可行性研究報告送審",
-        "區域串連效益：對全台周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有全台軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項全台軌道交通新建設目前最新進度為何？",
-          "a": "依「Yahoo新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5L2V5qyj57SU6aaW-2026-12-31",
-      "grade": "A",
-      "category": "軌道交通",
-      "region": "台中",
-      "date": "2026-12-31",
-      "milestone": "審查核定最新進度",
-      "title": "何欣純首赴行政院會提建設清單 爭取中捷路網核定＋臺中國際機場升級＋巨蛋經費支持",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "何欣純首赴行政院會提建設清單 爭取中捷路網核定＋臺中國際機場升級＋巨蛋經費支持 &nbsp;&nbsp; LIFE 生活網",
-      "seoTitle": "台中最新焦點！何欣純首赴行政院會提建設清單 爭取中捷路網核定＋臺中國際機場升級…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "LIFE 生活網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipANBVV95cUxOVGtEcUMwLVZLZzQ2dFg0a1k5cUFlenNZS0dXZ2RQV0Z2cXhOeEozU0dNQUlZNGE1LWx4SGxwNXJPSGJoWERMLUFYZzJ0MnNrSGlPaE9QTGxrUktUaGtsR21BOGh1aHBVVXVPX25UT2NPOF92dmN1OThnOXZNV3pEWk5FdVd5OGN5WlNMYk5CcVZhdXZhQ3RoNGZRdm5tNllyMlFfdUs4ZmVndG1RMEdPcUVGQ0l5M0tjU0xtRGRsY0dFRmhxM1ZjNFR2U0xrWWFMX0NTSG85SzY0T2hrUEFfbnliMTdGQktsZmhtUkNQbzNZcVhITW1oaWFMcFhueXVuYThOcjVZSjdGWGdNR2hBMmJYUWhUZHFmc0hpY1FTV2twUnJ5Z2V4S051WUZXdF9xVE5Sc003SzNUb0VDZVJhUVZwZGZSc2FrdDB0OUpEeTJ0eFROZkZYbEY1M1BUeG1BaHdpdnhuMkZfTlliWUtxdVdvUWZVNXRVZW9aU1ZNT3dDMHR4Q2FWR0Vrb0pUSGhCUDdyY3I3N25kb01wYWhuRnl2VGI?oc=5",
-      "sourceLabel": "直達：LIFE 生活網 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：何欣純首赴行政院會提建設清單 爭取中捷路網核定＋臺中國際機場升級＋巨蛋經費支持",
-        "區域串連效益：對台中周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有台中軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項台中軌道交通新建設目前最新進度為何？",
-          "a": "依「LIFE 生活網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5L2V5biC6ZW36aaW-2026-12-31",
-      "grade": "A",
-      "category": "軌道交通",
-      "region": "台中",
-      "date": "2026-12-31",
-      "milestone": "審查核定最新進度",
-      "title": "何市長首赴行政院會提「建設清單」 爭取中捷路網核定、台中大機場計畫等多項建設",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "何市長首赴行政院會提「建設清單」 爭取中捷路網核定、台中大機場計畫等多項建設 &nbsp;&nbsp; LIFE 生活網",
-      "seoTitle": "台中最新焦點！何市長首赴行政院會提「建設清單」 爭取中捷路網核定、台中大機場計…｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "LIFE 生活網",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOY1B2WVZScV9UQ1liYXc5cU1vV3JYRy1RRVpEZXpVSTh4bVloZWJPN0JISmJtdE1aa3Zhb3NabkticVJ5N2ZSVDdIYTJJZE5wT3FrX0RTd3RoU2VWaFBBeU1iVmdKSHdSM1NmU19CbHpOSGVjQTJCNy01SG5sNXRaT05rbFVOSkdhZmdYQ2Ztc1IxeFpKREVsWTJyY0dZVno3LTMtQVFuOVpzdHJOWkFxLUxhN1pJeWFyeGxZblY1bm9jUEg1ZloxUFNaa1ZrYTNKZ1UySm9za0RUUmpBdjdaNUVHNTQ0dlpDSEVpTGFWWHlMTE96dWdCa28zOG43UGlBVkhiSUpXQ2dydnZqYjJYOTlqcE5aRzRtalJWREFiVElhSGlVbWlwdWNvMnRfR0RNTmQ1dGJ2RlpxWHdVVGxWLWdsRW01Sm5sVnE1UU1DYXhyaGN2NVFrR0hJOUhpck9NRDRlVC05WDhNdXNqRWpoT18wV0dYM3RtYWRFQXV3TFlQeFJ5bWliZVNFc1FQSGc?oc=5",
-      "sourceLabel": "直達：LIFE 生活網 原文報導",
-      "secondaryLabel": "延伸閱讀：臺中市政府全球資訊網",
-      "secondaryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPMXlDcFEtQ3YteDVvd0xreGNFWHk0UGFfTGhvbDd2dFNGMHA4VkUyeXBVV0hsZTRpQWN3dW9QeWVPUGRvYkRBMFozcWQ1blZIZHc?oc=5",
-      "highlights": [
-        "核心事件焦點：何市長首赴行政院會提「建設清單」 爭取中捷路網核定、台中大機場計畫等多項建設",
-        "區域串連效益：對台中周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有台中軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項台中軌道交通新建設目前最新進度為何？",
-          "a": "依「LIFE 生活網」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
-        },
-        {
-          "q": "開發案會串連周邊哪些交通或商業機能？",
-          "a": "撰寫時建議補入最近捷運／台鐵站點步行距離與鄰近商圈。"
-        },
-        {
-          "q": "要從哪裡追蹤後續官方公告？",
-          "a": "請點選本卡片「直達來源」或右側官方傳送門查核。"
-        }
-      ]
-    },
-    {
-      "id": "live-5Y-w5Lit5o236YGL-2026-12-31",
-      "grade": "A",
-      "category": "軌道交通",
-      "region": "台中",
-      "date": "2026-12-31",
-      "milestone": "每日即時追蹤情報",
-      "title": "台中捷運綠線延伸環評初審獲建議通過 續送環評大會審議",
-      "isLive": true,
-      "hasRenders": false,
-      "summary": "台中捷運綠線延伸環評初審獲建議通過 續送環評大會審議 &nbsp;&nbsp; 蕃新聞",
-      "seoTitle": "台中最新焦點！台中捷運綠線延伸環評初審獲建議通過 續送環評大會審議｜地點、進度與亮點一次看",
-      "renderNote": "文字進度情報（建議搭配官方圖庫）",
-      "sourceName": "蕃新聞",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJV2JHc1ZYNHFHWTFHRnhIOGNMYWRwZVdKaGJKWnVkVWp2VnNpOEQ5eWdwR05sRHRTQVBiRkZCalZDZzkyaXhid0pRUEV5SjhLMlE?oc=5",
-      "sourceLabel": "直達：蕃新聞 原文報導",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "highlights": [
-        "核心事件焦點：台中捷運綠線延伸環評初審獲建議通過 續送環評大會審議",
-        "區域串連效益：對台中周邊生活圈與商圈影響",
-        "最新工程／開幕時程與官方設計圖亮點",
-        "延伸內鏈：串連站內既有台中軌道交通相關專題"
-      ],
-      "faqs": [
-        {
-          "q": "這項台中軌道交通新建設目前最新進度為何？",
-          "a": "依「蕃新聞」最新資訊，案件已進入新階段，確切時程以主管機關公告為準。"
         },
         {
           "q": "開發案會串連周邊哪些交通或商業機能？",
